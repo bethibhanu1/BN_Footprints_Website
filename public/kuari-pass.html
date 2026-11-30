@@ -1,0 +1,723 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuari Pass Trek | BN_Footprints</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f0;
+    color: #52646a;
+    line-height: 1.8;
+}
+
+:root {
+    --green: #183f32;
+    --sage: #849b78;
+    --gold: #dfa83e;
+    --white: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background:
+        linear-gradient(rgba(10,30,25,0.48), rgba(10,30,25,0.58)),
+        url("https://images.prismic.io/indiahike/Z41DLZbqstJ99nSb_KuariPass_KP_ValayBhatt-AscentfromKularatoKuariPasscopy.jpg")
+        center 48% / cover no-repeat;
+    color: white;
+}
+
+.hero-tag {
+    color: var(--sage);
+    letter-spacing: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+   color: #ffffff;
+text-shadow: 2px 3px 8px rgba(0,0,0,0.6);
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 21px;
+    color: white;
+text-shadow: 1px 2px 5px rgba(0,0,0,0.5);
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    text-align: center;
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 45px 0 30px;
+}
+
+/* DAY CARDS */
+
+.itinerary {
+    padding-bottom: 30px;
+}
+
+.day-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    background: var(--white);
+    border-left: 7px solid var(--sage);
+    border-radius: 25px;
+    padding: 35px;
+    margin-bottom: 30px;
+    box-shadow: 0 12px 35px rgba(25, 55, 40, 0.08);
+}
+
+.day-card.reverse .day-image {
+    order: 2;
+}
+
+.day-card.reverse .day-content {
+    order: 1;
+}
+
+.day-image {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 17px;
+    display: block;
+    background: #e5e9e2;
+}
+
+.day-number {
+    color: var(--sage);
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.day-content h2 {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 36px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.day-content ul {
+    padding-left: 25px;
+}
+
+.day-content li {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.day-content li::marker {
+    color: var(--sage);
+}
+
+/* INFORMATION CARDS */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 40px auto;
+}
+
+.info-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    border-top: 5px solid var(--sage);
+    box-shadow: 0 10px 30px rgba(25, 55, 40, 0.06);
+}
+
+.info-card h2 {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.info-card ul {
+    padding-left: 22px;
+}
+
+.info-card li {
+    margin-bottom: 9px;
+}
+
+/* PICKUP AND DROP */
+
+.travel-details {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    margin: 35px auto;
+    border-left: 7px solid var(--sage);
+    box-shadow: 0 10px 30px rgba(25, 55, 40, 0.06);
+}
+
+.travel-details h2 {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.travel-details p {
+    margin: 8px 0;
+    font-size: 17px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    padding: 25px 0 60px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    background: #e5e9e2;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.02);
+}
+
+/* BOOKING */
+
+.booking-section {
+    padding: 30px 0 80px;
+}
+
+
+/* STYLISH OVERLAPPING BOOKING GALLERY */
+
+.booking-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.booking-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 180px 180px;
+    gap: 15px;
+    padding: 15px;
+    position: relative;
+}
+
+.booking-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 7px solid white;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.16);
+    transition: transform 0.35s ease;
+}
+
+.booking-gallery img:first-child {
+    grid-column: 1 / 3;
+    transform: rotate(-2deg);
+    z-index: 2;
+}
+
+.booking-gallery img:nth-child(2) {
+    transform: rotate(-3deg);
+    z-index: 3;
+}
+
+.booking-gallery img:nth-child(3) {
+    transform: rotate(3deg);
+    z-index: 2;
+}
+
+.booking-gallery img:hover {
+    transform: scale(1.04) rotate(0deg);
+    z-index: 5;
+}
+
+@media (max-width: 800px) {
+    .booking-card {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-gallery {
+        grid-template-rows: 150px 150px;
+    }
+}
+
+
+
+
+.booking-card h2 {
+    color: var(--green);
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.booking-details p {
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.booking-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 35px;
+    background: var(--gold);
+    color: #17251e;
+    text-decoration: none;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.booking-btn:hover {
+    background: #c99028;
+    transform: translateY(-2px);
+}
+
+/* IMAGE LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 42px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--green);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .container {
+        width: 92%;
+        
+    }
+    .booking-card {
+    grid-template-columns: 1fr;
+    padding: 25px;
+}
+
+.booking-gallery {
+    grid-template-rows: 160px 130px;
+}
+
+    .day-card {
+        grid-template-columns: 1fr;
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .day-card.reverse .day-image,
+    .day-card.reverse .day-content {
+        order: initial;
+    }
+
+    .day-image {
+        height: 260px;
+    }
+
+    .day-content h2 {
+        font-size: 29px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .gallery-grid img {
+        height: 200px;
+    }
+
+    .booking-card {
+        padding: 30px 25px;
+    }
+
+    .booking-card h2 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 240px;
+    }
+
+    .hero {
+        padding-top: 45px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="hero-tag">EXPLORE THE HIMALAYAS</div>
+    <h1>Kuari Pass Trek</h1>
+    <p>Discover breathtaking Himalayan views with BN_Footprints.</p>
+</section>
+
+<!-- ITINERARY -->
+
+<section class="container itinerary">
+
+    <h2 class="section-title">Your Trek Itinerary</h2>
+
+    <!-- DAY 01 -->
+
+    <div class="day-card">
+        <img class="day-image"
+        src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+        alt="Himalayan mountain landscape">
+
+        <div class="day-content">
+            <div class="day-number">DAY 01</div>
+            <h2>Arrival at Joshimath</h2>
+            <ul>
+                <li>Arrival at Joshimath.</li>
+                <li>Meet the trekking team and complete registration.</li>
+                <li>Briefing about the trek and safety instructions.</li>
+                <li>Rest and overnight stay at Joshimath.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- DAY 02 -->
+
+    <div class="day-card reverse">
+        <img class="day-image"
+        src="https://images.unsplash.com/photo-1551632811-561732d1e306"
+        alt="Trekking through mountain trails">
+
+        <div class="day-content">
+            <div class="day-number">DAY 02</div>
+            <h2>Day 02 – Tugasi to Gulling Top</h2>
+            <ul>
+                <li>Trek from Tugasi village to Gulling Top.</li>
+                <li>Trek distance: approximately 3–4 km.</li>
+                <li>Trek duration: approximately 3–3.5 hours.</li>
+                <li>Walk through rhododendron and oak forests with views of Dronagiri Peak.</li>
+                <li>Overnight stay at Gulling campsite.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- DAY 03 -->
+
+    <div class="day-card">
+        <img class="day-image"
+        src="https://images.unsplash.com/photo-1519681393784-d120267933ba"
+        alt="Snow covered Himalayan mountains">
+
+        <div class="day-content">
+            <div class="day-number">DAY 03</div>
+            <h2>Gulling Top to Khullara</h2>
+            <ul>
+                <li>Breakfast at the campsite.</li>
+                <li>Continue the trek towards Khullara.</li>
+                <li>Enjoy beautiful forest trails and mountain scenery.</li>
+                <li>Experience panoramic Himalayan views along the route.</li>
+                <li>Overnight stay at Khullara campsite.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- DAY 04 -->
+
+    <div class="day-card reverse">
+        <img class="day-image"
+        src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606"
+        alt="Snowy mountain peaks">
+
+        <div class="day-content">
+            <div class="day-number">DAY 04</div>
+            <h2>Kuari Pass Summit</h2>
+            <ul>
+                <li>Early morning start for Kuari Pass.</li>
+                <li>Experience spectacular views of Himalayan peaks.</li>
+                <li>Enjoy the snow-covered mountain landscape.</li>
+                <li>Spend time at the pass for photographs and views.</li>
+                <li>Return to the campsite for an overnight stay.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- DAY 05 -->
+
+    <div class="day-card">
+        <img class="day-image"
+        src="https://images.unsplash.com/photo-1464278533981-50106e6176b1"
+        alt="Mountain trekking landscape">
+
+        <div class="day-content">
+            <div class="day-number">DAY 05</div>
+            <h2>Return Trek to Tugasi</h2>
+            <ul>
+                <li>Breakfast at the campsite.</li>
+                <li>Begin the return trek towards Tugasi village.</li>
+                <li>Enjoy the final views of the Himalayan landscape.</li>
+                <li>Reach the village and transfer towards Joshimath as arranged.</li>
+                <li>Overnight stay at Joshimath.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- DAY 06 -->
+
+    <div class="day-card reverse">
+        <img class="day-image"
+        src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+        alt="Mountain valley landscape">
+
+        <div class="day-content">
+            <div class="day-number">DAY 06</div>
+            <h2>Departure</h2>
+            <ul>
+                <li>Breakfast at the hotel.</li>
+                <li>Check out from the accommodation.</li>
+                <li>Departure from Joshimath.</li>
+                <li>Tour concludes with unforgettable trekking memories.</li>
+            </ul>
+        </div>
+    </div>
+
+</section>
+
+<!-- INCLUDES AND EXCLUDES -->
+
+<section class="container">
+
+    <h2 class="section-title">Package Information</h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <h2>Package Includes</h2>
+            <ul>
+                <li>Accommodation during the trek.</li>
+                <li>Meals as per the trek package.</li>
+                <li>Experienced trek leader and support team.</li>
+                <li>Camping arrangements.</li>
+                <li>Basic first-aid support.</li>
+                <li>Trek coordination and assistance.</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h2>Package Excludes</h2>
+            <ul>
+                <li>Personal expenses.</li>
+                <li>Travel to and from the starting point unless specified.</li>
+                <li>Personal trekking equipment.</li>
+                <li>Additional meals and beverages.</li>
+                <li>Expenses caused by unforeseen circumstances.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PICKUP AND DROP -->
+
+<section class="container">
+    <div class="travel-details">
+        <h2>Pickup & Drop Details</h2>
+        <p><strong>Starting Point:</strong> Joshimath / Tugasi as per final trek arrangement.</p>
+        <p><strong>Ending Point:</strong> Joshimath.</p>
+        <p><strong>Duration:</strong> 6 Days / 5 Nights.</p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="container gallery-section">
+
+    <h2 class="section-title">Kuari Pass Gallery</h2>
+
+    <div class="gallery-grid">
+
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+        alt="Himalayan mountain view" onclick="openImage(this)">
+
+        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306"
+        alt="Mountain trekking" onclick="openImage(this)">
+
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba"
+        alt="Snow mountain landscape" onclick="openImage(this)">
+
+        <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606"
+        alt="Himalayan peaks" onclick="openImage(this)">
+
+        <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1"
+        alt="Mountain trail" onclick="openImage(this)">
+
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+        alt="Mountain valley" onclick="openImage(this)">
+
+    </div>
+
+</section>
+
+
+<!-- BOOKING SECTION -->
+<section class="container booking-section">
+    <div class="booking-card">
+
+        <div class="booking-info">
+            <div class="day-number">BN_FOOTPRINTS GROUP TRIPS</div>
+
+            <h2>Book Your Kuari Pass Trek</h2>
+
+            <h3>6 Days / 5 Nights</h3>
+
+            <div class="booking-details">
+                <p><strong>Package:</strong> Kuari Pass Trek</p>
+                <p><strong>Price:</strong> ₹7,500 per person</p>
+                <p><strong>Duration:</strong> 6 Days / 5 Nights</p>
+            </div>
+
+            <a class="booking-btn"
+               href="https://wa.me/91XXXXXXXXXX?text=Hi%20BN_Footprints%2C%20I%20am%20interested%20in%20Kuari%20Pass%20Trek"
+               target="_blank">
+                Enquire / Book Now ↗
+            </a>
+        </div>
+
+        <div class="booking-gallery">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+                 alt="Himalayan mountain landscape">
+
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606"
+                 alt="Snow covered Himalayan peaks">
+
+            <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1"
+                 alt="Mountain trekking adventure">
+        </div>
+
+    </div>
+</section>
+
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-image" src="" alt="Kuari Pass gallery image">
+</div>
+
+<footer class="footer">
+    <p>© BN_Footprints | Explore More. Travel More. Live More.</p>
+</footer>
+
+<script>
+function openImage(image) {
+    document.getElementById("lightbox").style.display = "flex";
+    document.getElementById("lightbox-image").src = image.src;
+}
+
+function closeImage() {
+    document.getElementById("lightbox").style.display = "none";
+}
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closeImage();
+    }
+});
+</script>
+
+</body>
+</html>

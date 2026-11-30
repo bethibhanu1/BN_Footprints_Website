@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kedarnath &amp; Badrinath Yatra | BN_Footprints</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f2f1e9;
+  color: #18372c;
+  font-family: Arial, sans-serif;
+}
+
+.manali-hero {
+  min-height: 500px;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(8,30,25,.48), rgba(8,30,25,.58)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Kedarnath_Temple_and_himalayas.jpg")
+    center/cover no-repeat;
+}
+
+.hero-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 220px 180px;
+  gap: 14px;
+  width: 48%;
+}
+
+.hero-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+  transition: transform 0.3s ease;
+}
+
+.hero-gallery img:hover { transform: scale(1.04); }
+.hero-gallery img:first-child { grid-column: span 2; }
+
+@media (max-width: 768px) {
+  .hero-gallery {
+    width: 100%;
+    grid-template-rows: 180px 130px;
+  }
+}
+
+.hero-content { max-width: 900px; }
+
+.hero-tag {
+  color: #c3d0a9;
+  letter-spacing: 5px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.manali-hero h1 {
+  font: bold clamp(42px, 7vw, 76px) Georgia, serif;
+  margin: 20px 0;
+  color: #fff;
+}
+
+.manali-hero p {
+  font-size: 20px;
+  line-height: 1.7;
+  color: #f0f2ed;
+}
+
+.hero-info {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.manali-container {
+  max-width: 1250px;
+  width: 92%;
+  margin: auto;
+  padding: 65px 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 35px;
+  color: #18372c;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.section-title {
+  text-align: center;
+  font: bold 42px Georgia, serif;
+  color: #18372c;
+  margin: 0 0 50px;
+}
+
+/* ITINERARY CARDS */
+.manali-day {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 35px;
+  align-items: center;
+  background: white;
+  padding: 28px;
+  border-radius: 30px;
+  margin-bottom: 30px;
+  border-left: 8px solid #829875;
+  box-shadow: 0 15px 40px rgba(25,55,43,.07);
+  overflow: hidden;
+}
+
+.manali-day:nth-of-type(even) .day-image {
+  order: 2;
+}
+
+.day-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.day-content {
+  padding: 15px 20px;
+  min-width: 0;
+}
+
+.day-label {
+  color: #829875;
+  font-weight: bold;
+  letter-spacing: 4px;
+  font-size: 14px;
+}
+
+.manali-day h2 {
+  font: bold 32px Georgia, serif;
+  color: #18372c;
+  margin: 15px 0 20px;
+}
+
+.manali-day ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.manali-day li {
+  color: #64736a;
+  line-height: 2;
+  font-size: 16px;
+}
+
+.day-stay {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e5e9e2;
+  color: #18372c;
+  font-weight: bold;
+}
+
+/* GROUP CARD */
+.group-card {
+  background: white;
+  border-left: 8px solid #829875;
+  border-radius: 30px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  box-shadow: 0 15px 40px rgba(25,55,43,.07);
+  margin-top: 55px;
+}
+
+.group-card h2 {
+  font: bold 38px Georgia, serif;
+  color: #18372c;
+  margin: 15px 0;
+}
+
+.group-card h3 {
+  font-size: 25px;
+  color: #315c49;
+}
+
+.group-card p {
+  color: #64736a;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.group-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.group-images img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+
+.group-images img:first-child {
+  grid-column: span 2;
+  height: 210px;
+}
+
+.manali-book {
+  display: inline-block;
+  background: #176047;
+  color: white;
+  text-decoration: none;
+  padding: 19px 34px;
+  border-radius: 17px;
+  font-size: 19px;
+  font-weight: 700;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.manali-book:hover {
+  background: #dca936;
+  color: #18372c;
+  transform: translateY(-4px);
+}
+
+/* MEMORIES GALLERY */
+.memory-album {
+  padding: 65px 20px;
+  text-align: center;
+  background: #101b19;
+  color: white;
+}
+
+.memory-album h2 {
+  font: bold 40px Georgia, serif;
+  margin-bottom: 10px;
+}
+
+.memory-album p {
+  color: #c5d2ca;
+  margin-bottom: 35px;
+}
+
+.memory-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.memory-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform .3s;
+}
+
+.memory-grid img:hover { transform: scale(1.04); }
+
+/* BOOKING SECTION */
+.manali-booking-card {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 55px;
+  background: #fff;
+  padding: 55px 60px;
+  margin: 70px 0;
+  border-radius: 38px;
+  border-left: 10px solid #879d79;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.booking-content .day-label {
+  color: #879d79;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.booking-content h2 {
+  font-family: Georgia, serif;
+  color: #18372c;
+  font-size: clamp(34px, 4vw, 49px);
+  margin: 0 0 22px;
+}
+
+.booking-content h3 {
+  color: #315e4d;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.booking-content p {
+  color: #65746d;
+  font-size: 19px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+/* THREE IMAGE COLLAGE */
+.manali-booking-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 12px;
+}
+
+.booking-image {
+  position: relative;
+  height: 185px;
+  overflow: hidden;
+  border: 8px solid white;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  transition: transform 0.35s ease;
+}
+
+.booking-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.booking-image:hover {
+  transform: rotate(0deg) scale(1.04);
+  z-index: 2;
+}
+
+.image-one {
+  grid-column: span 2;
+  height: 230px;
+  transform: rotate(-1.5deg);
+}
+
+.image-two { transform: rotate(2deg); }
+.image-three { transform: rotate(-2deg); }
+
+.booking-image span {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  background: rgba(20, 48, 37, 0.85);
+  color: white;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* PHOTO VIEWER */
+#photoViewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.95);
+  z-index: 99999;
+  align-items: center;
+  justify-content: center;
+}
+
+#largePhoto {
+  max-width: 82%;
+  max-height: 80%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.viewer-btn {
+  position: absolute;
+  border: none;
+  background: rgba(255,255,255,.15);
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+#closePhoto { top: 25px; right: 30px; }
+#prevPhoto { left: 25px; }
+#nextPhoto { right: 25px; }
+
+#photoCount {
+  position: absolute;
+  bottom: 20px;
+  color: white;
+  font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media(max-width:800px) {
+  .manali-day,
+  .group-card,
+  .manali-booking-card {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .manali-day:nth-of-type(even) .day-image {
+    order: 0;
+  }
+
+  .day-image { height: 250px; }
+  .day-content { padding: 10px 5px; }
+  .manali-day h2 { font-size: 27px; }
+  .section-title { font-size: 34px; }
+  .group-card h2 { font-size: 31px; }
+  .manali-booking-gallery { padding: 5px; gap: 12px; }
+  .image-one { height: 180px; }
+  .booking-image { height: 145px; }
+}
+
+@media(max-width:500px) {
+  .manali-hero { min-height: 420px; padding: 65px 15px; }
+  .manali-hero p { font-size: 16px; }
+  .hero-tag { letter-spacing: 3px; }
+  .memory-grid { grid-template-columns: repeat(2, 1fr); }
+  .memory-grid img { height: 180px; }
+}
+
+/* ORIGINAL KEDARNATH PHOTO AND VIDEO GALLERY */
+.kedar-gallery {
+  max-width: 1150px;
+  margin: 30px auto 0;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.kedar-gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform .3s ease;
+}
+
+.kedar-gallery img:hover { transform: scale(1.03); }
+
+.kedar-videos {
+  max-width: 1150px;
+  margin: 30px auto 0;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 15px;
+}
+
+.kedar-videos video {
+  width: 100%;
+  max-height: 300px;
+  border-radius: 12px;
+  background: #000;
+}
+
+@media(max-width:600px) {
+  .kedar-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 15px;
+    gap: 10px;
+  }
+
+  .kedar-gallery img { height: 180px; }
+  .kedar-videos {
+    grid-template-columns: 1fr;
+    padding: 0 15px;
+  }
+}
+/* DAY 02 - FIXED LAYOUT */
+.manali-day.day-02 {
+    display: block !important;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.manali-day.day-02 .day-label {
+    display: block;
+    margin-bottom: 25px;
+}
+
+.manali-day.day-02 .day-content {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    width: 100%;
+}
+
+.manali-day.day-02 .day-image-box {
+    width: 100%;
+}
+
+.manali-day.day-02 .day-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 22px;
+}
+
+.manali-day.day-02 .day-details {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .manali-day.day-02 .day-content {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="manali-hero" style='background-image:linear-gradient(rgba(8,30,25,.48),rgba(8,30,25,.58)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Kedarnath_Temple_and_himalayas.jpg");'>
+  <div class="hero-content">
+    <div class="hero-tag">SACRED HIMALAYAN PILGRIMAGE</div>
+    <h1>Kedarnath &amp; Badrinath Yatra</h1>
+    <p>Seek blessings at two sacred Dhams with BN_Footprints.</p>
+    <div class="hero-info">10 Days / 9 Nights &nbsp; | &nbsp; ₹16,000 / Person</div>
+  </div>
+</section>
+
+<main class="manali-container">
+<a class="back-link" href="/">← Back to all packages</a>
+<h2 class="section-title">Your Kedarnath &amp; Badrinath Itinerary</h2>
+
+<!-- DAY 01 -->
+<section class="manali-day">
+ <img
+  class="day-image"
+  src="https://c.ndtvimg.com/2025-07/in20h83k_new-train-for-madhya-pradesh-maharashta-raipur-ayodhya_625x300_31_July_25.jpg?im=FeatureCrop%2Calgorithm%3Ddnn%2Cwidth%3D1200%2Cheight%3D738"
+  alt="Indian Railways passenger express train"
+  loading="lazy"
+>
+  <div class="day-content">
+    <div class="day-label">DAY 01</div>
+    <h2>Secunderabad to New Delhi</h2>
+    <ul>
+      <li>Assemble at Secunderabad Railway Station.</li>
+      <li>Board the train to New Delhi.</li>
+      <li>Enjoy the overnight train journey.</li>
+    </ul>
+    <div class="day-stay">Night: Overnight train journey</div>
+  </div>
+</section>
+<!-- DAY 02 -->
+<section class="manali-day">
+  <img
+    class="day-image"
+    src="https://www.vermatourandtravels.com/assets/images/gallery/13.jpg"
+    alt="White Force Tempo Traveller for group travel"
+    loading="lazy"
+  >
+
+  <div class="day-content">
+    <div class="day-label">DAY 02</div>
+
+    <h2>Delhi Sightseeing to Haridwar</h2>
+
+    <ul>
+      <li>Arrive in Delhi and freshen up.</li>
+      <li>Visit Akshardham Temple, Lotus Temple and India Gate.</li>
+      <li>Travel towards Haridwar in the evening by private vehicle.</li>
+    </ul>
+
+    <div class="day-stay">
+      Night: Journey / arrival at Haridwar
+    </div>
+  </div>
+</section>
+
+      
+
+<!-- DAY 03 -->
+<section class="manali-day">
+  <img class="day-image" src="https://media2.thrillophilia.com/images/photos/000/400/603/original/1764675371_Triveni_Ghat.jpg?dpr=1.5&h=450&w=753" alt="Ganga Aarti at Triveni Ghat">
+  <div class="day-content">
+    <div class="day-label">DAY 03</div>
+    <h2>Haridwar &amp; Rishikesh</h2>
+    <ul>
+      <li>Early morning Ganga Aarti at Har Ki Pauri.</li>
+      <li>Proceed to Rishikesh and explore local attractions.</li>
+      <li>Attend the evening Ganga Aarti at Triveni Ghat.</li>
+    </ul>
+    <div class="day-stay">Overnight Stay: Rishikesh</div>
+  </div>
+</section>
+
+<!-- DAY 04 -->
+<section class="manali-day">
+  <img class="day-image" src="https://staticimg.amarujala.com/assets/images/2023/05/22/sanaparayaga-ma-raka-gae-yatara_1684766812.jpeg?dpr=1.0&w=750"
+alt="Sonprayag market shopping road">
+  <div class="day-content">
+    <div class="day-label">DAY 04</div>
+    <h2>Rishikesh to Sonprayag</h2>
+    <ul>
+      <li>Start early for the scenic drive to Sonprayag.</li>
+      <li>Approximate journey time: 8 hours, subject to road and traffic conditions.</li>
+      <li>Visit Dhari Devi Temple and Devprayag en route, subject to timing.</li>
+    </ul>
+    <div class="day-stay">Overnight Stay: Sonprayag</div>
+  </div>
+</section>
+
+<!-- DAY 05 -->
+<section class="manali-day">
+  <img class="day-image" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kedarnath_Trail_at_Gaurikund_Hamlet.jpg" alt="Gaurikund to Kedarnath trekking trail">
+  <div class="day-content">
+    <div class="day-label">DAY 05</div>
+    <h2>Sonprayag to Kedarnath Trek</h2>
+    <ul>
+      <li>Transfer from Sonprayag to Gaurikund as per local transport rules.</li>
+      <li>Begin the trek to Kedarnath.</li>
+      <li>Trek duration may take around 8–10 hours depending on pace, weather and crowd.</li>
+    </ul>
+    <div class="day-stay">Overnight Stay: Kedarnath camp / lodge</div>
+  </div>
+</section>
+
+<!-- DAY 06 -->
+<section class="manali-day">
+  <img class="day-image" src="https://miro.medium.com/v2/resize:fit:1400/1*x5oUxxQtHqh0YDy6__q91w.jpeg" alt="Full front view of Shri Kedarnath Temple with Himalayan mountains">
+  <div class="day-content">
+    <div class="day-label">DAY 06</div>
+    <h2>Kedarnath Darshan to Sonprayag</h2>
+    <ul>
+      <li>Early morning darshan at Shri Kedarnath Temple.</li>
+      <li>Spend time around the temple, subject to darshan and weather conditions.</li>
+      <li>Trek back to Gaurikund and return to Sonprayag.</li>
+    </ul>
+    <div class="day-stay">Overnight Stay: Sonprayag</div>
+  </div>
+</section>
+
+<!-- DAY 07 -->
+<section class="manali-day">
+  <img class="day-image" src="https://commons.wikimedia.org/wiki/Special:FilePath/Badrinath_Temple-_Uttarakhand.jpg" alt="Badrinath Temple in Uttarakhand">
+  <div class="day-content">
+    <div class="day-label">DAY 07</div>
+    <h2>Sonprayag to Badrinath</h2>
+    <ul>
+      <li>Early morning departure towards Badrinath.</li>
+      <li>Enjoy the Himalayan valleys and river views along the route.</li>
+      <li>Approximate journey time: 9 hours, depending on road conditions.</li>
+    </ul>
+    <div class="day-stay">Overnight Stay: Badrinath</div>
+  </div>
+</section>
+
+<!-- DAY 08 -->
+<section class="manali-day">
+  <img class="day-image" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mana_Village.jpg" alt="Mana Village near Badrinath">
+  <div class="day-content">
+    <div class="day-label">DAY 08</div>
+    <h2>Badrinath Darshan &amp; Mana Village</h2>
+    <ul>
+      <li>Early morning darshan at Shri Badrinath Temple.</li>
+      <li>Visit Mana Village, subject to available time and local conditions.</li>
+      <li>Begin the return journey towards Delhi.</li>
+    </ul>
+    <div class="day-stay">Night: Journey towards Delhi</div>
+  </div>
+</section>
+
+<!-- DAY 09 -->
+<section class="manali-day">
+  <img class="day-image" src="https://upload.wikimedia.org/wikipedia/commons/f/fd/New_Delhi_Railway_Station_Entry.jpg"
+alt="New Delhi Railway Station entrance">
+  <div class="day-content">
+    <div class="day-label">DAY 09</div>
+    <h2>Delhi Arrival &amp; Train to Secunderabad</h2>
+    <ul>
+      <li>Reach Delhi from Badrinath by road.</li>
+      <li>Proceed to the railway station for the scheduled train.</li>
+      <li>Board the train to Secunderabad for the overnight journey.</li>
+    </ul>
+    <div class="day-stay">Night: Overnight train journey</div>
+  </div>
+</section>
+
+<!-- DAY 10 -->
+<section class="manali-day">
+  <div class="day-content">
+    <div class="day-label">DAY 10</div>
+    <h2>Secunderabad Arrival</h2>
+
+    <ul>
+      <li>Arrive at Secunderabad Railway Station as per train schedule.</li>
+      <li>Yatra concludes with divine memories and blessings.</li>
+      <li>Thank you for travelling with BN_Footprints.</li>
+    </ul>
+
+    <div class="day-stay">See You on Your Next Journey! 🙏</div>
+  </div>
+
+  <img
+    class="day-image"
+    src="https://files.prokerala.com/news/photos/imgs/1024/a-aerial-view-of-tank-bund-hyderabad-file-photo-390929.jpg"
+    alt="Tank Bund and Hussain Sagar Lake, Hyderabad"
+    loading="lazy"
+  >
+</section>
+<!-- GROUP REQUIREMENT & BOOKING -->
+<section class="manali-booking-card">
+  <div class="booking-content">
+    <div class="day-label">BN_FOOTPRINTS · GROUP PILGRIMAGE</div>
+    <h2>Minimum Group Size</h2>
+    <h3>6 Members Required</h3>
+    <p>Join BN_Footprints for the sacred Kedarnath and Badrinath Yatra. Contact us for batch dates, availability and booking details.</p>
+    <a class="manali-book" href="https://wa.me/919014646548?text=Hi%20BN_Footprints%2C%20I%20am%20interested%20in%20Kedarnath%20%26%20Badrinath%20Yatra." target="_blank" rel="noopener">Enquire / Book Now ↗</a>
+  </div>
+
+  <div class="manali-booking-gallery">
+    <div class="booking-image image-one">
+      <img  src="https://miro.medium.com/v2/resize:fit:1400/1*x5oUxxQtHqh0YDy6__q91w.jpeg" alt="Full front view of Shri Kedarnath Temple with Himalayan mountains">
+      <span>Kedarnath Dham</span>
+    </div>
+    <div class="booking-image image-two">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Badrinath_Temple-_Uttarakhand.jpg" alt="Badrinath Temple">
+      <span>Badrinath Dham</span>
+    </div>
+    <div class="booking-image image-three">
+      <img src="https://media2.thrillophilia.com/images/photos/000/400/603/original/1764675371_Triveni_Ghat.jpg?dpr=1.5&h=450&w=753" alt="Ganga Aarti at Triveni Ghat">
+      <span>Ganga Aarti</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ORIGINAL KEDARNATH PHOTO GALLERY: paths unchanged -->
+<section class="memory-album">
+  <h2>Kedarnath Yatra – Photo Gallery 📸</h2>
+  <p>Original Kedarnath memories shared by BN_Footprints</p>
+  <div class="kedar-gallery">
+    <img src="kedernath%20images/kedar-photo%20(1).jpeg" alt="Kedarnath memory 1">
+    <img src="kedernath%20images/kedar-photo%20(2).jpeg" alt="Kedarnath memory 2">
+    <img src="kedernath%20images/kedar-photo%20(3).jpeg" alt="Kedarnath memory 3">
+    <img src="kedernath%20images/kedar-photo%20(4).jpeg" alt="Kedarnath memory 4">
+    <img src="kedernath%20images/kedar-photo%20(5).jpeg" alt="Kedarnath memory 5">
+    <img src="kedernath%20images/kedar-photo%20(6).jpeg" alt="Kedarnath memory 6">
+    <img src="kedernath%20images/kedar-photo%20(7).jpeg" alt="Kedarnath memory 7">
+    <img src="kedernath%20images/kedar-photo%20(8).jpeg" alt="Kedarnath memory 8">
+    <img src="kedernath%20images/kedar-photo%20(9).jpeg" alt="Kedarnath memory 9">
+    <img src="kedernath%20images/kedar-photo%20(10).jpeg" alt="Kedarnath memory 10">
+    <img src="kedernath%20images/kedar-photo%20(11).jpeg" alt="Kedarnath memory 11">
+    <img src="kedernath%20images/kedar-photo%20(12).jpeg" alt="Kedarnath memory 12">
+    <img src="kedernath%20images/kedar-photo%20(13).jpeg" alt="Kedarnath memory 13">
+    <img src="kedernath%20images/kedar-photo%20(14).jpeg" alt="Kedarnath memory 14">
+  </div>
+</section>
+
+<!-- ORIGINAL KEDARNATH VIDEO GALLERY: paths unchanged -->
+<section class="memory-album">
+  <h2>Kedarnath Yatra – Video Gallery 🎥</h2>
+  <p>Original videos shared by BN_Footprints</p>
+  <div class="kedar-videos">
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(1).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(2).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(3).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(4).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(5).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(6).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(7).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(8).mp4"></video>
+    <video controls playsinline preload="metadata" src="kedernath%20images/kedar%20video%20(9).mp4"></video>
+  </div>
+</section>
+
+<!-- PHOTO LIGHTBOX -->
+<div id="photoViewer">
+  <button class="viewer-btn" id="closePhoto" aria-label="Close photo">×</button>
+  <button class="viewer-btn" id="prevPhoto" aria-label="Previous photo">❮</button>
+  <img id="largePhoto" alt="Kedarnath memory">
+  <button class="viewer-btn" id="nextPhoto" aria-label="Next photo">❯</button>
+  <p id="photoCount"></p>
+</div>
+
+<script>
+const kedarPhotos = Array.from(document.querySelectorAll(".kedar-gallery img"));
+let currentKedarPhoto = 0;
+const kedarViewer = document.getElementById("photoViewer");
+const largeKedarPhoto = document.getElementById("largePhoto");
+
+function showKedarPhoto(index) {
+  if (!kedarPhotos.length) return;
+
+  currentKedarPhoto = (index + kedarPhotos.length) % kedarPhotos.length;
+  largeKedarPhoto.src = kedarPhotos[currentKedarPhoto].src;
+
+  document.getElementById("photoCount").textContent =
+    `${currentKedarPhoto + 1} / ${kedarPhotos.length}`;
+
+  kedarViewer.style.display = "flex";
+}
+
+kedarPhotos.forEach((photo, index) => {
+  photo.addEventListener("click", () => showKedarPhoto(index));
+});
+
+document.getElementById("closePhoto").addEventListener("click", () => {
+  kedarViewer.style.display = "none";
+});
+
+document.getElementById("prevPhoto").addEventListener("click", () => {
+  showKedarPhoto(currentKedarPhoto - 1);
+});
+
+document.getElementById("nextPhoto").addEventListener("click", () => {
+  showKedarPhoto(currentKedarPhoto + 1);
+});
+
+document.addEventListener("keydown", event => {
+  if (kedarViewer.style.display !== "flex") return;
+
+  if (event.key === "Escape") kedarViewer.style.display = "none";
+  if (event.key === "ArrowRight") showKedarPhoto(currentKedarPhoto + 1);
+  if (event.key === "ArrowLeft") showKedarPhoto(currentKedarPhoto - 1);
+});
+
+// Original Kedarnath video fullscreen behaviour
+document.querySelectorAll(".kedar-videos video").forEach(video => {
+  video.addEventListener("dblclick", async () => {
+    if (video.requestFullscreen) await video.requestFullscreen();
+    else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+  });
+});
+</script>
+
+</body>
+</html>

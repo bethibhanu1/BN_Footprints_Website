@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishikesh - Mussoorie | BN_Footprints</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+  --green: #173d32;
+  --sage: #819b78;
+  --cream: #f0f1e8;
+  --white: #ffffff;
+  --text: #52675e;
+  --gold: #e9b83f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--green);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.hero {
+  min-height: 480px;
+  padding: 100px 7%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(8,35,29,.85), rgba(8,35,29,.25)),
+    url('https://www.girikand.com/Uploads/TourBannerImages/87df390c-7efb-4612-8153-2058beb5d13e.jpg') center/cover;
+  color: white;
+}
+
+.hero-content { max-width: 750px; }
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.05;
+  margin: 22px 0;
+}
+
+.hero h1 em { color: #eac24f; }
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.trip-tag {
+  display: inline-block;
+  padding: 12px 22px;
+  background: white;
+  color: var(--green);
+  border-radius: 30px;
+  font-weight: 800;
+  margin-top: 15px;
+}
+
+.container {
+  width: min(1250px, 90%);
+  margin: auto;
+}
+
+section { padding: 75px 0; }
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 46px);
+  margin: 0 0 35px;
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.overview-card {
+  background: white;
+  padding: 27px;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(20,50,40,.06);
+}
+
+.overview-card h3 {
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+.overview-card p {
+  color: #405b50;
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Day-wise itinerary */
+
+.day-section { padding-top: 35px; }
+
+.day-card {
+  background: white;
+  border-radius: 28px;
+  padding: 32px;
+  margin-bottom: 28px;
+  display: grid;
+  grid-template-columns: .9fr 1.3fr;
+  gap: 35px;
+  align-items: center;
+  box-shadow: 0 14px 40px rgba(20,50,40,.06);
+  border-left: 8px solid var(--sage);
+}
+
+.day-card:nth-child(even) {
+  grid-template-columns: 1.3fr .9fr;
+}
+
+.day-card:nth-child(even) .day-photo { order: 2; }
+
+.day-photo {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+.day-label {
+  color: var(--sage);
+  font-size: 15px;
+  letter-spacing: 5px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.day-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(27px, 3vw, 38px);
+  line-height: 1.2;
+  margin: 0 0 22px;
+}
+
+.day-info ul {
+  padding-left: 22px;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.day-info li { margin-bottom: 7px; }
+
+.stay {
+  border-top: 1px solid #e5e9e2;
+  margin-top: 22px;
+  padding-top: 18px;
+  font-weight: 800;
+}
+
+/* Photo gallery */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 20px;
+  background: white;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s;
+}
+
+.gallery-item:hover img { transform: scale(1.04); }
+
+.gallery-item p {
+  padding: 15px 18px;
+  margin: 0;
+  font-weight: 800;
+}
+
+/* Price and highlights */
+
+.price-card {
+  background: var(--green);
+  color: white;
+  border-radius: 28px;
+  padding: 40px;
+  text-align: center;
+  margin: 25px 0 45px;
+}
+
+.price-card small {
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.price-card h2 {
+  color: var(--gold);
+  font-size: clamp(36px, 6vw, 55px);
+  margin: 15px 0;
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.info-card {
+  background: white;
+  padding: 30px;
+  border-radius: 22px;
+}
+
+.info-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+}
+
+.info-card li {
+  color: var(--text);
+  line-height: 2;
+}
+
+.total-distance {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #f8e8ad;
+  border-radius: 20px;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+.book-section {
+  background: #173d32;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+  margin-top: 60px;
+}
+
+.book-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+}
+
+.book-btn {
+  display: inline-block;
+  background: #1eae6d;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 800;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--text);
+}
+
+/* Mobile */
+
+@media(max-width: 850px) {
+  .overview-grid { grid-template-columns: repeat(2, 1fr); }
+  .day-card,
+  .day-card:nth-child(even) {
+    grid-template-columns: 1fr;
+  }
+  .day-card:nth-child(even) .day-photo { order: 0; }
+  .day-photo { height: 280px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 550px) {
+  .hero { padding: 75px 6%; min-height: 390px; }
+  section { padding: 48px 0; }
+  .overview-grid,
+  .gallery-grid,
+  .bottom-grid { grid-template-columns: 1fr; }
+  .overview-card { padding: 23px; }
+  .day-card { padding: 20px; }
+  .day-photo { height: 230px; }
+  .day-info ul { font-size: 15px; }
+  .price-card { padding: 30px 15px; }
+}
+/* FIX DAY-WISE ITINERARY IMAGE SIZE */
+.day-card {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    align-items: center !important;
+    gap: 35px !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+}
+
+.day-card > .day-image {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 350px !important;
+    object-fit: cover !important;
+    display: block !important;
+    border-radius: 20px !important;
+}
+
+.day-card > .day-info {
+    min-width: 0 !important;
+    width: 100% !important;
+}
+
+@media (max-width: 768px) {
+    .day-card {
+        grid-template-columns: 1fr !important;
+    }
+
+    .day-card > .day-image {
+        height: 250px !important;
+    }
+}
+/* Premium destination image styling */
+.day-image,
+.gallery img,
+.destination-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(20, 50, 40, 0.16);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Hover animation */
+.day-image:hover,
+.gallery img:hover,
+.destination-image:hover {
+    transform: scale(1.035);
+    box-shadow: 0 16px 35px rgba(20, 50, 40, 0.25);
+}
+
+/* Responsive images */
+@media (max-width: 768px) {
+    .day-image,
+    .gallery img,
+    .destination-image {
+        height: 210px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content">
+    <div class="brand">BN_FOOTPRINTS · TRAVEL | YATRA | ADVENTURE</div>
+    <h1>Rishikesh – <em>Mussoorie</em></h1>
+    <p>Explore the spiritual beauty of Rishikesh and the scenic mountain charm of Mussoorie.</p>
+    <div class="trip-tag">3 Nights / 4 Days</div>
+  </div>
+</header>
+
+<main>
+
+<!-- YOUR TRIP OVERVIEW - SAME FOUR CARDS -->
+<section class="container">
+  <h2 class="section-title">Your Trip Overview</h2>
+
+  <div class="overview-grid">
+
+    <div class="overview-card">
+      <h3>📍 Route</h3>
+      <p>Delhi → Rishikesh → Mussoorie → Delhi</p>
+    </div>
+
+    <div class="overview-card">
+      <h3>🏨 Stay Plan</h3>
+      <p>1 Night Rishikesh + 2 Nights Mussoorie</p>
+    </div>
+
+    <div class="overview-card">
+      <h3>🍽️ Meals</h3>
+      <p>Breakfast + Lunch + Dinner at hotel</p>
+    </div>
+
+    <div class="overview-card">
+      <h3>🚌 Journey</h3>
+      <p>Group road trip</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- DAY WISE ITINERARY -->
+<section class="container day-section">
+  <h2 class="section-title">Day-wise Itinerary</h2>
+
+  <!-- DAY 1 -->
+  <article class="day-card">
+    <img
+  class="day-image"
+ src="https://media1.thrillophilia.com/filestore/hnttf0iqtmioi4bbfmcwwbpzbehf_1587022695_shutterstock_1005613216.jpg"
+  alt="Ganga Aarti at Triveni Ghat, Rishikesh"
+>
+
+    <div class="day-info">
+      <div class="day-label">DAY 01</div>
+      <h3>Delhi to Rishikesh</h3>
+      <ul>
+        <li>Early morning departure from Delhi.</li>
+        <li>Breakfast on the way.</li>
+        <li>Reach Rishikesh (approximately 5.5 – 6 hours | 250 km).</li>
+        <li>Hotel check-in and lunch.</li>
+        <li>Visit Ram Jhula and Lakshman Jhula.</li>
+        <li>Explore Parmarth Niketan.</li>
+        <li>Evening Ganga Aarti at Triveni Ghat.</li>
+        <li>Dinner and overnight stay at Rishikesh.</li>
+      </ul>
+      <div class="stay">Night: Overnight stay at Rishikesh</div>
+    </div>
+  </article>
+
+  <!-- DAY 2 -->
+  <article class="day-card">
+    <img class="day-photo"
+      src="https://assets.cntraveller.in/photos/60ba2160bfe773a828a46df3/4%3A3/w_1024%2Ch_768%2Cc_limit/Rishikesh-1366x768.jpg"
+      alt="Real river rafting adventure in Rishikesh">
+
+    <div class="day-info">
+      <div class="day-label">DAY 02</div>
+      <h3>Rishikesh Activities to Mussoorie</h3>
+      <ul>
+        <li>Breakfast at the hotel.</li>
+        <li>Enjoy river rafting (9 km / 16 km, as included in the package).</li>
+        <li>Optional activities: Bungee jumping, giant swing and zipline at additional cost.</li>
+        <li>Hotel checkout and lunch.</li>
+        <li>Departure to Mussoorie.</li>
+        <li>Reach Mussoorie (approximately 3 – 3.5 hours | 75 km).</li>
+        <li>Hotel check-in and dinner.</li>
+      </ul>
+      <div class="stay">Night: Overnight stay at Mussoorie</div>
+    </div>
+  </article>
+
+  <!-- DAY 3 -->
+  <article class="day-card">
+    <img class="day-photo"
+      src="https://www.girikand.com/Uploads/TourBannerImages/87df390c-7efb-4612-8153-2058beb5d13e.jpg"
+      alt="Real Kempty Falls in Mussoorie">
+
+    <div class="day-info">
+      <div class="day-label">DAY 03</div>
+      <h3>Mussoorie Local Sightseeing</h3>
+      <ul>
+        <li>Breakfast at the hotel.</li>
+        <li>Visit Kempty Falls.</li>
+        <li>Explore Company Garden.</li>
+        <li>Head to George Everest Peak.</li>
+        <li>Return to hotel for lunch.</li>
+        <li>Visit Gun Hill Point (ropeway optional).</li>
+        <li>Explore Mall Road and local market.</li>
+        <li>Dinner and overnight stay at Mussoorie.</li>
+      </ul>
+      <div class="stay">Night: Overnight stay at Mussoorie</div>
+    </div>
+  </article>
+
+  <!-- DAY 4 -->
+  <article class="day-card">
+    <img class="day-photo"
+      src="https://media1.thrillophilia.com/filestore/8g04nqjtiivm7nglko8db34bygwd_shutterstock_2365470931%20%281%29.jpg"
+      alt="Mussoorie Mall Road">
+
+    <div class="day-info">
+      <div class="day-label">DAY 04</div>
+      <h3>Mussoorie to Delhi</h3>
+      <ul>
+        <li>Breakfast at the hotel.</li>
+        <li>Check out from the hotel.</li>
+        <li>Depart for Delhi.</li>
+        <li>Lunch on the way.</li>
+        <li>Reach Delhi by evening (approximately 6.5 – 7.5 hours | 280 km).</li>
+        <li>Trip concludes with wonderful memories.</li>
+      </ul>
+      <div class="stay">See You on Your Next Journey! 🙏</div>
+    </div>
+  </article>
+
+</section>
+
+<!-- REAL PHOTO GALLERY -->
+<section class="container">
+  <h2 class="section-title">Explore the Destinations</h2>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item">
+      <img src="https://rishikeshcity.com/wp-content/uploads/2020/03/triveni.jpg"
+        alt="Ganga Aarti at Triveni Ghat">
+      <p>Ganga Aarti – Triveni Ghat</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://assets.cntraveller.in/photos/60ba2160bfe773a828a46df3/4%3A3/w_1024%2Ch_768%2Cc_limit/Rishikesh-1366x768.jpg"
+        alt="River rafting in Rishikesh">
+      <p>River Rafting – Rishikesh</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://www.girikand.com/Uploads/TourBannerImages/87df390c-7efb-4612-8153-2058beb5d13e.jpg"
+        alt="Kempty Falls">
+      <p>Kempty Falls – Mussoorie</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://www.bikatadventures.com/images/BlogspotContents/BlogspotImageUrl80250-Bikat-Adventures.png"
+        alt="George Everest Peak">
+      <p>George Everest Peak</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://media1.thrillophilia.com/filestore/8g04nqjtiivm7nglko8db34bygwd_shutterstock_2365470931%20%281%29.jpg"
+        alt="Mall Road Mussoorie">
+      <p>Mall Road – Mussoorie</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://www.eckohotels.com/_next/image?q=75&url=https%3A%2F%2Fwww.eckohotels.com%2Fimg%2Fpost%2Fimage_2025-10-21-07-37-17_68f7382dca046.jpg&w=1920"
+        alt="Ganga Aarti evening">
+      <p>Evening Ganga Aarti</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PRICE -->
+<section class="container">
+  <div class="price-card">
+    <small>BN_FOOTPRINTS · TRIP COST</small>
+    <h2>₹15,500/-</h2>
+    <p>Per Person</p>
+    <p>3 Nights / 4 Days · Rishikesh – Mussoorie</p>
+  </div>
+
+  <div class="bottom-grid">
+
+    <div class="info-card">
+      <h3>🛣️ Travel Distance & Time</h3>
+      <ul>
+        <li>Delhi → Rishikesh: 250 km | 5.5 – 6 hrs</li>
+        <li>Rishikesh → Mussoorie: 75 km | 3 – 3.5 hrs</li>
+        <li>Mussoorie → Delhi: 280 km | 6.5 – 7.5 hrs</li>
+      </ul>
+      <div class="total-distance">Total Distance: Approximately 605 km</div>
+    </div>
+
+    <div class="info-card">
+      <h3>⭐ Trip Highlights</h3>
+      <ul>
+        <li>Ganga Aarti at Triveni Ghat</li>
+        <li>River Rafting in Rishikesh</li>
+        <li>Bungee Jumping and Zipline (Optional)</li>
+        <li>Kempty Falls and Company Garden</li>
+        <li>George Everest Peak</li>
+        <li>Gun Hill and Mall Road</li>
+        <li>Beautiful Himalayan Views</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book-section">
+  <div class="container">
+    <h2>Ready for Your Himalayan Journey?</h2>
+    <p>Travel together. Explore deeper. Create unforgettable memories.</p>
+    <a class="book-btn"
+       href="https://wa.me/919014646548?text=Hi%20BN_Footprints%2C%20I%20am%20interested%20in%20the%20Rishikesh%20Mussoorie%20package."
+       target="_blank">
+       Enquire / Book via WhatsApp ↗
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 BN_Footprints · Travel | Yatra | Adventure
+</footer>
+
+</body>
+</html>

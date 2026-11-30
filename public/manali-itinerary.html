@@ -1,0 +1,727 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manali Escape | BN_Footprints</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f2f1e9;
+  color: #18372c;
+  font-family: Arial, sans-serif;
+}
+
+.manali-hero {
+  min-height: 500px;
+  padding: 90px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(8,30,25,.48), rgba(8,30,25,.58)),
+    url("https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=2000&q=85")
+    center/cover no-repeat;
+}
+.hero-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 220px 180px;
+    gap: 14px;
+    width: 48%;
+}
+
+.hero-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    transition: transform 0.3s ease;
+}
+
+.hero-gallery img:hover {
+    transform: scale(1.04);
+}
+
+.hero-gallery img:first-child {
+    grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+    .hero-gallery {
+        width: 100%;
+        grid-template-rows: 180px 130px;
+    }
+}
+
+.hero-content { max-width: 900px; }
+
+.hero-tag {
+  color: #c3d0a9;
+  letter-spacing: 5px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.manali-hero h1 {
+  font: bold clamp(42px, 7vw, 76px) Georgia, serif;
+  margin: 20px 0;
+  color: #fff;
+}
+
+.manali-hero p {
+  font-size: 20px;
+  line-height: 1.7;
+  color: #f0f2ed;
+}
+
+.hero-info {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: 1px solid rgba(255,255,255,.7);
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.manali-container {
+  max-width: 1250px;
+  width: 92%;
+  margin: auto;
+  padding: 65px 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 35px;
+  color: #18372c;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.section-title {
+  text-align: center;
+  font: bold 42px Georgia, serif;
+  color: #18372c;
+  margin: 0 0 50px;
+}
+
+.manali-day {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  background: white;
+  padding: 28px;
+  border-radius: 30px;
+  margin-bottom: 30px;
+  border-left: 8px solid #829875;
+  box-shadow: 0 15px 40px rgba(25,55,43,.07);
+}
+
+.manali-day:nth-of-type(even) .day-image {
+  order: 2;
+}
+
+.day-image {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.day-content { padding: 15px 20px; }
+
+.day-label {
+  color: #829875;
+  font-weight: bold;
+  letter-spacing: 4px;
+  font-size: 14px;
+}
+
+.manali-day h2 {
+  font: bold 32px Georgia, serif;
+  color: #18372c;
+  margin: 15px 0 20px;
+}
+
+.manali-day ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.manali-day li {
+  color: #64736a;
+  line-height: 2;
+  font-size: 16px;
+}
+
+.day-stay {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e5e9e2;
+  color: #18372c;
+  font-weight: bold;
+}
+
+.group-card {
+  background: white;
+  border-left: 8px solid #829875;
+  border-radius: 30px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  box-shadow: 0 15px 40px rgba(25,55,43,.07);
+  margin-top: 55px;
+}
+
+.group-card h2 {
+  font: bold 38px Georgia, serif;
+  color: #18372c;
+  margin: 15px 0;
+}
+
+.group-card h3 {
+  font-size: 25px;
+  color: #315c49;
+}
+
+.group-card p {
+  color: #64736a;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.group-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.group-images img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+
+.group-images img:first-child {
+  grid-column: span 2;
+  height: 210px;
+}
+
+.manali-book {
+  display: inline-block;
+  background: #155b45;
+  color: white;
+  padding: 17px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: .3s;
+}
+
+.manali-book:hover {
+  background: #18372c;
+  transform: translateY(-3px);
+}
+
+/* MEMORIES GALLERY */
+
+.memory-album {
+  padding: 65px 20px;
+  text-align: center;
+  background: #101b19;
+  color: white;
+}
+
+.memory-album h2 {
+  font: bold 40px Georgia, serif;
+  margin-bottom: 10px;
+}
+
+.memory-album p {
+  color: #c5d2ca;
+  margin-bottom: 35px;
+}
+
+.memory-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.memory-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform .3s;
+}
+
+.memory-grid img:hover {
+  transform: scale(1.04);
+}
+
+/* PHOTO VIEWER */
+
+#photoViewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.95);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+}
+
+#largePhoto {
+  max-width: 82%;
+  max-height: 80%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.viewer-btn {
+  position: absolute;
+  border: none;
+  background: rgba(255,255,255,.15);
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+#closePhoto { top: 25px; right: 30px; }
+#prevPhoto { left: 25px; }
+#nextPhoto { right: 25px; }
+
+#photoCount {
+  position: absolute;
+  bottom: 20px;
+  color: white;
+  font-size: 16px;
+}
+
+@media(max-width:800px) {
+  .manali-day,
+  .group-card {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .manali-day:nth-of-type(even) .day-image {
+    order: 0;
+  }
+
+  .day-image { height: 250px; }
+  .day-content { padding: 10px 5px; }
+  .manali-day h2 { font-size: 27px; }
+  .section-title { font-size: 34px; }
+  .group-card h2 { font-size: 31px; }
+}
+
+@media(max-width:500px) {
+  .manali-hero { min-height: 420px; padding: 65px 15px; }
+  .manali-hero p { font-size: 16px; }
+  .hero-tag { letter-spacing: 3px; }
+  .memory-grid { grid-template-columns: repeat(2, 1fr); }
+  .memory-grid img { height: 180px; }
+}
+
+/* MANALI BOOKING SECTION */
+.manali-booking-card {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    align-items: center;
+    gap: 55px;
+    background: #fff;
+    padding: 55px 60px;
+    margin: 70px 0;
+    border-radius: 38px;
+    border-left: 10px solid #879d79;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.booking-content .day-label {
+    color: #879d79;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.booking-content h2 {
+    font-family: Georgia, serif;
+    color: #18372c;
+    font-size: clamp(34px, 4vw, 49px);
+    margin: 0 0 22px;
+}
+
+.booking-content h3 {
+    color: #315e4d;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.booking-content p {
+    color: #65746d;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.manali-book {
+    display: inline-block;
+    background: #176047;
+    color: white;
+    text-decoration: none;
+    padding: 19px 34px;
+    border-radius: 17px;
+    font-size: 19px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.manali-book:hover {
+    background: #dca936;
+    color: #18372c;
+    transform: translateY(-4px);
+}
+
+/* THREE IMAGE COLLAGE */
+.manali-booking-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 12px;
+}
+
+.booking-image {
+    position: relative;
+    height: 185px;
+    overflow: hidden;
+    border: 8px solid white;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    transition: transform 0.35s ease;
+}
+
+.booking-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.booking-image:hover {
+    transform: rotate(0deg) scale(1.04);
+    z-index: 2;
+}
+
+.image-one {
+    grid-column: span 2;
+    height: 230px;
+    transform: rotate(-1.5deg);
+}
+
+.image-two {
+    transform: rotate(2deg);
+}
+
+.image-three {
+    transform: rotate(-2deg);
+}
+
+.booking-image span {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    background: rgba(20, 48, 37, 0.85);
+    color: white;
+    padding: 9px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+    .manali-booking-card {
+        grid-template-columns: 1fr;
+        padding: 30px 22px;
+        gap: 25px;
+    }
+
+    .manali-booking-gallery {
+        padding: 5px;
+        gap: 12px;
+    }
+
+    .image-one {
+        height: 180px;
+    }
+
+    .booking-image {
+        height: 145px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="manali-hero">
+  <div class="hero-content">
+    <div class="hero-tag">EXPLORE THE HIMALAYAS</div>
+    <h1>Manali Escape</h1>
+    <p>Discover the beauty of Manali, Solang Valley, Sissu & Kasol with BN_Footprints.</p>
+    <div class="hero-info">5 Days / 4 Nights &nbsp; | &nbsp; ₹7,500 / Person</div>
+  </div>
+</section>
+
+<main class="manali-container">
+
+<a class="back-link" href="/">← Back to all packages</a>
+
+<h2 class="section-title">Your Manali Itinerary</h2>
+
+<!-- DAY 01 -->
+<section class="manali-day">
+  <img class="day-image"
+    src="https://www.onlinetempotraveller.com/images-optimized/manali-mountains-himachal-trip-from-delhi.jpg"
+    alt="Himalayan mountain journey">
+
+  <div class="day-content">
+    <div class="day-label">DAY 01</div>
+    <h2>Pickup & Journey</h2>
+    <ul>
+      <li>Pickup from the NEW DELHI railway station.</li>
+      <li>Meet the trip coordinator and driver.</li>
+      <li>Board the vehicle and start towards Manali.</li>
+      <li>Enjoy the overnight journey towards the Himalayas.</li>
+    </ul>
+    <div class="day-stay">Night: Overnight Travel</div>
+  </div>
+</section>
+
+<!-- DAY 02 -->
+<section class="manali-day">
+  <img class="day-image"
+   src="https://himachalmedia.in/wp-content/uploads/2019/12/hidimba.png"
+    alt="Manali town and mountains">
+
+  <div class="day-content">
+    <div class="day-label">DAY 02</div>
+    <h2>Manali Local Sightseeing</h2>
+    <ul>
+      <li>Reach Manali around 11:00 AM.</li>
+      <li>Hotel check-in, fresh-up, lunch and rest.</li>
+      <li>Visit Hadimba Temple.</li>
+      <li>Explore Mall Road and local shopping.</li>
+      <li>Enjoy DJ Night and Bonfire.</li>
+    </ul>
+    <div class="day-stay">Overnight Stay: Manali</div>
+  </div>
+</section>
+
+<!-- DAY 03 -->
+<section class="manali-day">
+  <img class="day-image"
+    src="https://cdn1.tripoto.com/media/filter/tst/img/2150829/Image/1657040133_atal.jpg.webp"
+    alt="Snow covered Himalayan mountains">
+
+  <div class="day-content">
+    <div class="day-label">DAY 03</div>
+    <h2>Solang Valley, Atal Tunnel & Sissu</h2>
+    <ul>
+      <li>Breakfast at the hotel.</li>
+      <li>Visit the beautiful Solang Valley.</li>
+      <li>Explore Atal Tunnel.</li>
+      <li>Visit Sissu and Himalayan viewpoints.</li>
+      <li>Return to Manali around 5:30 PM.</li>
+      <li>Dinner and Bonfire.</li>
+    </ul>
+    <div class="day-stay">Overnight Stay: Manali</div>
+  </div>
+</section>
+
+<!-- DAY 04 -->
+<section class="manali-day">
+  <img class="day-image"
+   src="https://res.cloudinary.com/purnesh/image/upload/w_1080%2Cf_auto/sports990.jpg"
+    alt="Mountain valley landscape">
+
+  <div class="day-content">
+    <div class="day-label">DAY 04</div>
+    <h2>Kullu, Kasol & Manikaran</h2>
+    <ul>
+      <li>Breakfast and hotel checkout.</li>
+      <li>Visit Kullu.</li>
+      <li>River rafting – Free.</li>
+      <li>Paragliding – Additional cost.</li>
+      <li>Visit Manikaran Sahib and temple.</li>
+      <li>Start overnight journey towards Delhi around 6 PM.</li>
+    </ul>
+    <div class="day-stay">Night: Overnight Journey</div>
+  </div>
+</section>
+
+<!-- DAY 05 -->
+<section class="manali-day">
+  <img class="day-image"
+   src="https://fitnests.in/images/delhi.jpg"
+    alt="Himalayan mountain scenery">
+
+  <div class="day-content">
+    <div class="day-label">DAY 05</div>
+    <h2>Delhi Arrival & Trip Ends</h2>
+    <ul>
+      <li>Reach Delhi in the early morning.</li>
+      <li>Trip concludes with beautiful memories!</li>
+      <li>Thank you for travelling with BN_Footprints.</li>
+    </ul>
+    <div class="day-stay">See You on Your Next Adventure! ❤️</div>
+  </div>
+</section>
+
+
+<!-- GROUP REQUIREMENT & BOOKING -->
+<section class="manali-booking-card">
+
+    <div class="booking-content">
+        <div class="day-label">BN_FOOTPRINTS · GROUP TRIPS</div>
+
+        <h2>Minimum Group Size</h2>
+        <h3>6 Members Required</h3>
+
+        <p>
+            Ready for an unforgettable Manali adventure?
+            Gather your friends and join our next batch!
+        </p>
+
+        <a class="manali-book" 
+           href="https://wa.me/919014646548?text=Hi%20BN_Footprints%2C%20I%20am%20interested%20in%20Manali%20trip."
+           target="_blank">
+            Enquire / Book Now ↗
+        </a>
+    </div>
+
+    <div class="manali-booking-gallery">
+
+        <div class="booking-image image-one">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85" alt="Mountain landscape">
+            <span>Explore Manali</span>
+        </div>
+
+        <div class="booking-image image-two">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=85" alt="Snow covered Himalayan mountains">
+            <span>Himalayan Views</span>
+        </div>
+
+        <div class="booking-image image-three">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=85" alt="Mountain lake scenery">
+            <span>Nature Escape</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+</main>
+
+<!-- MEMORIES GALLERY -->
+<section class="memory-album">
+  <h2>Our Manali Memories 📸</h2>
+  <p>Beautiful moments captured with BN_Footprints</p>
+
+  <div class="memory-grid">
+    <img src="images/kasol.jpeg" alt="Kasol memories">
+    <img src="images/riverrafting.jpeg" alt="River rafting">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.45.18 PM.jpeg" alt="Manali trip">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.45.18 PM (1).jpeg" alt="Manali trip">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.45.19 PM.jpeg" alt="Manali trip">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.45.19 PM (1).jpeg" alt="Manali trip">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.45.20 PM.jpeg" alt="Manali trip">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.35 PM.jpeg" alt="Group memories">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.35 PM (1).jpeg" alt="Group memories">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.35 PM (2).jpeg" alt="Group memories">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.36 PM.jpeg" alt="Manali memories">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.37 PM.jpeg" alt="Manali memories">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.39 PM.jpeg" alt="Manali memories">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.39 PM (1).jpeg" alt="Manali memories">
+    <img src="images/WhatsApp Image 2026-11-12 at 11.57.40 PM.jpeg" alt="Manali memories">
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="photoViewer">
+  <button class="viewer-btn" id="closePhoto">×</button>
+  <button class="viewer-btn" id="prevPhoto">❮</button>
+  <img id="largePhoto" alt="Manali memory">
+  <button class="viewer-btn" id="nextPhoto">❯</button>
+  <p id="photoCount"></p>
+</div>
+
+<script>
+const photos = Array.from(document.querySelectorAll(".memory-grid img"));
+let currentPhoto = 0;
+
+const viewer = document.getElementById("photoViewer");
+const largePhoto = document.getElementById("largePhoto");
+
+function showPhoto(index) {
+  currentPhoto = (index + photos.length) % photos.length;
+  largePhoto.src = photos[currentPhoto].src;
+  document.getElementById("photoCount").textContent =
+    `${currentPhoto + 1} / ${photos.length}`;
+  viewer.style.display = "flex";
+}
+
+photos.forEach((photo, index) => {
+  photo.addEventListener("click", () => showPhoto(index));
+});
+
+document.getElementById("closePhoto").onclick = () => {
+  viewer.style.display = "none";
+};
+
+document.getElementById("prevPhoto").onclick = () => {
+  showPhoto(currentPhoto - 1);
+};
+
+document.getElementById("nextPhoto").onclick = () => {
+  showPhoto(currentPhoto + 1);
+};
+
+document.addEventListener("keydown", (event) => {
+  if (viewer.style.display === "flex") {
+    if (event.key === "Escape") viewer.style.display = "none";
+    if (event.key === "ArrowRight") showPhoto(currentPhoto + 1);
+    if (event.key === "ArrowLeft") showPhoto(currentPhoto - 1);
+  }
+});
+</script>
+
+</body>
+</html>
