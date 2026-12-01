@@ -2582,5 +2582,485 @@ padding: 65px 80px;
     width: 100%;
     max-width: 100%;
   }
+/* Mobile packages: 2 cards per row */
+#packages .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 14px;
+align-items: stretch;
+}
 
+#packages .card {
+    min-width: 0;
+    width: 100%;
+}
+
+#packages .card img,
+#packages .card .photo {
+    width: 100%;
+}
+
+#packages .cardbody {
+    padding: 12px;
+}
+}
+
+/* ==========================================
+   BN_FOOTPRINTS - MOBILE LAYOUT UPGRADE
+   Existing desktop design remains unchanged
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  /* Top announcement */
+  .topline {
+    padding: 9px 10px;
+    font-size: 10px;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+
+  /* Header */
+  .header.wrap {
+    min-height: 68px;
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    gap: 10px;
+  }
+
+  .logo {
+    min-width: 0;
+    max-width: calc(100% - 55px);
+  }
+
+  .logo b {
+    font-size: 14px;
+  }
+
+  .logo small {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .menu {
+    display: block;
+    flex-shrink: 0;
+    font-size: 24px;
+    padding: 8px;
+  }
+
+  #nav {
+    z-index: 1000;
+    max-width: 100%;
+  }
+
+  #nav a {
+    display: block;
+    padding: 12px 16px;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 540px;
+    height: auto;
+    background-position: center;
+  }
+
+  .hero-content {
+    padding-top: 90px;
+    padding-bottom: 45px;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 10vw, 52px);
+    line-height: 1.08;
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 100%;
+  }
+
+  .hero .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .hero .btn {
+    min-height: 46px;
+    padding: 13px 16px;
+    font-size: 13px;
+  }
+
+  .hero-foot {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  /* Intro */
+  .intro {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .intro h2,
+  .section-head h2 {
+    font-size: clamp(29px, 8vw, 40px);
+    line-height: 1.15;
+  }
+
+  .intro > p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* Section headings */
+  .section-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .section-head > p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* Package cards */
+  #packages .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  #packages .card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  #packages .card .photo {
+    width: 100%;
+    min-height: 130px;
+    height: 130px;
+    background-position: center;
+    background-size: cover;
+  }
+
+  #packages .cardbody {
+    padding: 12px;
+  }
+
+  #packages .cardbody > small {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  #packages .cardbody h3 {
+    font-size: 15px;
+    line-height: 1.3;
+    margin: 8px 0;
+  }
+
+  #packages .cardbody p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  #packages .cardfoot {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  #packages .cardfoot b {
+    font-size: 16px;
+  }
+
+  #packages .cardfoot button,
+  #packages .itinerary-link {
+    font-size: 11px;
+  }
+
+  #packages .cardfoot button {
+    width: 100%;
+    min-height: 38px;
+  }
+
+  #packages .itinerary-link {
+    display: inline-block;
+    margin-top: 12px;
+  }
+
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 380px) {
+
+  .wrap {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  #packages .cards {
+    gap: 9px;
+  }
+
+  #packages .cardbody {
+    padding: 9px;
+  }
+
+  #packages .cardbody h3 {
+    font-size: 13px;
+  }
+
+  #packages .cardbody p {
+    font-size: 11px;
+  }
+
+}
+/* Fix mobile package cards layout */
+@media screen and (max-width: 768px) {
+  #packages .cards {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+
+  #packages .card {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+  #packages .card .photo {
+    height: 125px !important;
+    min-height: 125px !important;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  #packages .cards {
+    gap: 8px !important;
+  }
+}
+@media screen and (max-width: 768px) {
+  section#packages .wrap > .cards {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    align-items: start !important;
+  }
+
+  section#packages .wrap > .cards > .card {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+}
+
+/* =================================
+   BN_FOOTPRINTS PREMIUM MOBILE
+   PACKAGE CARDS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+  #packages {
+    padding: 42px 0 32px;
+  }
+
+  #packages .wrap {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  #packages .section-head {
+    margin-bottom: 24px;
+  }
+
+  #packages .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  #packages .card {
+    width: 100%;
+    min-width: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.09);
+    border: 1px solid rgba(23, 63, 50, 0.10);
+  }
+
+  #packages .card .photo {
+    height: 210px;
+    overflow: hidden;
+  }
+
+  #packages .card .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  #packages .card > * {
+    max-width: 100%;
+  }
+
+  .floatwa {
+    right: 14px;
+    bottom: 16px;
+    z-index: 999;
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #packages .cards {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px;
+  }
+
+  #packages .card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  #packages .card .photo {
+    height: 135px;
+  }
+
+  #packages .card .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+/* =========================================
+   BN_FOOTPRINTS - PREMIUM MOBILE PACKAGE GRID
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+  #packages .wrap {
+    width: 100%;
+    padding-left: 14px;
+    padding-right: 14px;
+    box-sizing: border-box;
+  }
+
+  #packages .cards {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 14px !important;
+  }
+
+  #packages .card {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 100% !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    border-radius: 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  #packages .card .photo {
+    width: 100% !important;
+    height: 145px !important;
+    min-height: 145px !important;
+    flex-shrink: 0 !important;
+    overflow: hidden !important;
+  }
+
+  #packages .card .photo img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
+
+  #packages .cardbody {
+    display: flex !important;
+    flex: 1 !important;
+    flex-direction: column !important;
+    padding: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  #packages .cardbody h3 {
+    font-size: 17px !important;
+    line-height: 1.3 !important;
+    min-height: 44px;
+  }
+
+  #packages .cardbody p {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+  }
+
+  #packages .cardbody .price,
+  #packages .cardbody .actions {
+    margin-top: auto !important;
+  }
+
+}
+
+@media screen and (max-width: 380px) {
+  #packages .cards {
+    gap: 10px !important;
+  }
+
+  #packages .card .photo {
+    height: 125px !important;
+    min-height: 125px !important;
+  }
+
+  #packages .cardbody {
+    padding: 10px !important;
+  }
 }
