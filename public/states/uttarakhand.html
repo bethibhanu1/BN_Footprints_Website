@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Uttarakhand Trips | BN_FOOTPRINTS</title>
+
+<link rel="stylesheet" href="/styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+.state-page {
+  background: #f4f6f0;
+  color: #17372b;
+}
+
+.state-hero {
+  min-height: 380px;
+  display: flex;
+  align-items: end;
+  background:
+    linear-gradient(90deg,rgba(5,25,19,.8),rgba(5,25,19,.15)),
+    url("https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.state-hero-content {
+  max-width: 1150px;
+  width: 90%;
+  margin: auto;
+  padding: 60px 0;
+  color: white;
+}
+
+.state-hero h1 {
+  font: 800 clamp(40px,6vw,70px) 'Playfair Display',serif;
+  margin: 12px 0;
+}
+
+.state-hero p {
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.state-count {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #d9a52e;
+  color: #102b24;
+  border-radius: 10px;
+  font-weight: 800;
+}
+
+.state-container {
+  max-width: 1150px;
+  width: 90%;
+  margin: auto;
+  padding: 55px 0 80px;
+}
+
+.state-heading {
+  margin-bottom: 25px;
+}
+
+.state-heading h2 {
+  font: 700 38px 'Playfair Display',serif;
+  margin: 8px 0;
+}
+
+.state-heading p {
+  color: #718078;
+}
+
+.state-filters {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-bottom: 25px;
+  padding-bottom: 8px;
+}
+
+.state-filter {
+  border: 1px solid #d5ded4;
+  background: white;
+  color: #17372b;
+  border-radius: 30px;
+  padding: 11px 18px;
+  white-space: nowrap;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.state-filter.active {
+  background: #17372b;
+  color: white;
+}
+
+.state-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 22px;
+}
+
+.state-card {
+  background: white;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,.07);
+}
+
+.state-card[hidden] {
+  display: none;
+}
+
+.state-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.state-card-content {
+  padding: 20px;
+}
+
+.state-card-content small {
+  color: #8b967e;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.state-card h3 {
+  font: 700 23px 'Playfair Display',serif;
+  margin: 10px 0;
+}
+
+.state-card p {
+  color: #748078;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.state-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 20px;
+  border-top: 1px solid #edf0e9;
+  padding-top: 16px;
+}
+
+.state-price {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.state-link {
+  background: #17372b;
+  color: white;
+  padding: 10px 13px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.state-link:hover {
+  background: #c99b36;
+}
+
+@media(max-width:850px) {
+  .state-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:600px) {
+  .state-hero {
+    min-height: 320px;
+  }
+
+  .state-container {
+    width: 92%;
+    padding-top: 35px;
+  }
+
+  .state-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .state-card img {
+    height: 195px;
+  }
+
+  .state-heading h2 {
+    font-size: 30px;
+  }
+}
+</style>
+</head>
+
+<body class="state-page">
+
+<div class="topline">
+  BN_FOOTPRINTS · TRAVEL TOGETHER, EXPLORE DEEPER
+</div>
+
+<header class="header wrap">
+  <a class="logo" href="/">
+    <span>BN</span>
+    <b>BN_FOOTPRINTS
+      <small>JOURNEYS WORTH REMEMBERING</small>
+    </b>
+  </a>
+
+  <button class="menu" id="menu">☰</button>
+
+  <nav id="nav">
+    <a href="/">Home</a>
+    <a href="/#packages">Packages</a>
+    <a href="/#about">About</a>
+    <a href="/#booking">Book a trip</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="state-hero">
+  <div class="state-hero-content">
+    <small>EXPLORE INDIA WITH BN_FOOTPRINTS</small>
+
+    <h1>Uttarakhand Trips</h1>
+
+    <p>
+      Discover sacred pilgrimages, Himalayan trekking trails
+      and unforgettable mountain adventures.
+      Explore Uttarakhand with BN_FOOTPRINTS.
+    </p>
+
+    <div class="state-count">
+      <span id="tripCount">3</span> Trips Available
+    </div>
+  </div>
+</section>
+
+<section class="state-container">
+
+  <div class="state-heading">
+    <small>FIND YOUR HIMALAYAN JOURNEY</small>
+    <h2>Explore Uttarakhand Packages</h2>
+    <p>
+      Choose your travel experience and explore
+      our available itineraries.
+    </p>
+  </div>
+
+  <div class="state-filters">
+
+    <button class="state-filter active" data-filter="all">
+      All Trips
+    </button>
+
+    <button class="state-filter" data-filter="pilgrimage">
+      Pilgrimage
+    </button>
+
+    <button class="state-filter" data-filter="trek">
+      Trekking
+    </button>
+
+    <button class="state-filter" data-filter="adventure">
+      Adventure
+    </button>
+
+  </div>
+
+  <div class="state-grid">
+
+    <!-- KEDARNATH -->
+    <article class="state-card" data-category="pilgrimage">
+
+      <img
+        src="https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=900&q=85"
+        alt="Kedarnath Himalayan pilgrimage">
+
+      <div class="state-card-content">
+
+        <small>PILGRIMAGE · 10 DAYS / 9 NIGHTS</small>
+
+        <h3>Kedarnath & Badrinath Yatra</h3>
+
+        <p>
+          Seek divine blessings at Kedarnath and Badrinath
+          amidst the majestic Himalayas.
+        </p>
+
+        <div class="state-card-bottom">
+          <span class="state-price">₹16,000</span>
+
+          <a href="/kedarnath-itinerary.html" class="state-link">
+            View Itinerary ↗
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- KUARI PASS -->
+    <article class="state-card" data-category="trek">
+
+      <img
+        src="https://blogs.tripzygo.in/wp-content/uploads/2025/03/kuari-pass-trek-1024x683.jpg"
+        alt="Kuari Pass group snow trekking">
+
+      <div class="state-card-content">
+
+        <small>HIMALAYAN TREK · 6 DAYS</small>
+
+        <h3>Kuari Pass Trek</h3>
+
+        <p>
+          Experience beautiful Himalayan trails,
+          snowy landscapes and guided group trekking.
+        </p>
+
+        <div class="state-card-bottom">
+          <span class="state-price">₹7,500</span>
+
+          <a href="/kuari-pass.html" class="state-link">
+            View Itinerary ↗
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- RISHIKESH MUSSOORIE -->
+    <article class="state-card" data-category="adventure">
+
+      <img
+        src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=85"
+        alt="Uttarakhand mountain landscape">
+
+      <div class="state-card-content">
+
+        <small>ADVENTURE · 4 DAYS / 3 NIGHTS</small>
+
+        <h3>Rishikesh – Mussoorie</h3>
+
+        <p>
+          Enjoy Ganga Aarti, river rafting, Kempty Falls
+          and Mussoorie Mall Road.
+        </p>
+
+        <div class="state-card-bottom">
+          <span class="state-price">₹15,500</span>
+
+          <a href="/rishikesh-mussoorie.html" class="state-link">
+            View Itinerary ↗
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+  </div>
+
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="/">
+        <span>BN</span>
+        <b>BN_FOOTPRINTS
+          <small>JOURNEYS WORTH REMEMBERING</small>
+        </b>
+      </a>
+      <p>Find your people. Find your place. Find your footprints.</p>
+    </div>
+
+    <div>
+      <a href="/">Home</a>
+      <a href="/#packages">Packages</a>
+      <a href="/#booking">Contact</a>
+      <a href="https://wa.me/919014646548">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/app.js"></script>
+
+<script>
+const filterButtons = document.querySelectorAll(".state-filter");
+const tripCards = document.querySelectorAll(".state-card");
+const tripCount = document.getElementById("tripCount");
+
+filterButtons.forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    const category = button.dataset.filter;
+    let visibleCount = 0;
+
+    tripCards.forEach(card => {
+
+      const show =
+        category === "all" ||
+        card.dataset.category === category;
+
+      card.hidden = !show;
+
+      if (show) visibleCount++;
+
+    });
+
+    tripCount.textContent = visibleCount;
+
+    filterButtons.forEach(btn =>
+      btn.classList.remove("active")
+    );
+
+    button.classList.add("active");
+
+  });
+
+});
+</script>
+
+</body>
+</html>

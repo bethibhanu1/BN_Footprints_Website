@@ -19,15 +19,66 @@
 
 <body>
     <div class="topline">BN_FOOTPRINTS · TRAVEL TOGETHER, EXPLORE DEEPER</div>
-    <header class="header wrap"><a class="logo" href="#"><span>BN</span><b>BN_FOOTPRINTS<small>JOURNEYS WORTH
-                    REMEMBERING</small></b></a><button class="menu" id="menu">☰</button>
-        <nav id="nav"><a href="#packages">Packages</a><a href="#about">About</a><a href="#booking">Book a trip</a><a
-                href="https://www.instagram.com/bn_footprints/" target="_blank" rel="noopener">Instagram ↗</a></nav>
-    </header>
+   
+<header class="header wrap">
+    <a class="logo" href="/">
+        <span>BN</span>
+        <b>BN_FOOTPRINTS
+            <small>JOURNEYS WORTH REMEMBERING</small>
+        </b>
+    </a>
+
+    <!-- Search bar -->
+    <div class="header-search">
+        <form id="packageSearchForm" role="search">
+            <span class="search-symbol">⌕</span>
+            <input
+                type="search"
+                id="packageSearch"
+                placeholder="Search destinations..."
+                autocomplete="off"
+                aria-label="Search travel packages"
+            >
+            <button type="submit">Search</button>
+        </form>
+        <div id="packageSearchResults" class="search-results" hidden></div>
+    </div>
+
+    <!-- Header actions -->
+    <div class="header-actions">
+        <a class="header-whatsapp"
+   href="https://wa.me/919014646548"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact BN Footprints on WhatsApp">
+   <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.8 12.8 0 1 0 16 3.2Z"
+        fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M12 9.5c-.4-.9-.8-.9-1.2-.9h-1c-.4 0-1 .5-1.3 1.2-.4.7-.9 2-.9 3.9s1.4 3.8 1.6 4.1c.2.3 2.8 4.5 6.9 6.1 3.4 1.4 4.1 1.1 4.8 1 .7-.1 2.3-.9 2.7-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.9-.6l-2.7-1.3c-.4-.2-.7-.3-1 .2-.3.4-1.1 1.3-1.3 1.6-.2.3-.5.3-.9.1-.4-.2-1.8-.7-3.4-2.2-1.3-1.1-2.2-2.5-2.5-2.9-.3-.4 0-.7.2-.9.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5-.1-.7L12 9.5Z"
+        fill="currentColor"/>
+   </svg>
+</a>
+        <button type="button" class="search-toggle" id="searchToggle"
+                aria-label="Focus destination search">⌕</button>
+
+        <button class="menu" id="menu" type="button"
+                aria-label="Open navigation">☰</button>
+    </div>
+
+    <nav id="nav">
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#booking">Book a trip</a>
+        <a href="https://www.instagram.com/bn_footprints/"
+           target="_blank" rel="noopener">Instagram ↗</a>
+    </nav>
+</header>
+
     <main>
         <section class="hero">
           <div class="hero-slideshow"></div>
             <div class="hero-overlay"></div>
+            
         </section>
 
   <!-- STATS SECTION HERE -->
@@ -59,197 +110,141 @@
             <p>We bring travellers together to explore new places, experience different cultures and create memories
                 that last long after the journey ends.</p>
         </section>
-        <section class="packages" id="packages">
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <p class="eyebrow dark">FIND YOUR JOURNEY</p>
-                        <h2>Explore our <em>packages</em></h2>
-                    </div>
-                    <p>Choose a trip, check the details and reserve your place. Need a custom plan? Send us an enquiry.
-                    </p>
-                </div>
-                <div class="cards">
-                   
-<article class="card">
-  <div class="photo manali">
-    <span>POPULAR GETAWAY</span>
-  </div>
+        
+<!-- BN_FOOTPRINTS PREMIUM PACKAGE CAROUSEL -->
+<section class="bn-destinations" id="destinations">
 
-  <div class="cardbody">
-    <small class="manali-location">HIMACHAL PRADESH · 5 DAYS / 4 NIGHTS</small>
-
-    <h3>Manali Escape</h3>
-
-    <p>Mountain views, scenic drives and group memories.</p>
-
-    <div class="cardfoot">
-      <b>₹7,500 <small>/ person*</small></b>
-      <button class="choose" data-package="manali">
-        Book now ↗
-      </button>
+  <div class="bn-destination-heading">
+    <div>
+      <span>BN_FOOTPRINTS COLLECTION</span>
+      <h2>Explore Our Packages</h2>
+      <p>Choose your next journey with us.</p>
     </div>
 
-    <a class="itinerary-link" href="/manali-itinerary.html">
-      View Itinerary ↓
-    </a>
-  </div>
-</article>
-
-                    <article class="card">
-                        <div class="photo kuari"><span>HIMALAYAN TREK</span></div>
-                        <div class="cardbody"><small>UTTARAKHAND · 6 DAYS*</small>
-                            <h3>Kuari Pass Trek</h3>
-                            <p>Guided mountain trails, stays and trek experiences.</p>
-                            <div class="cardfoot"><b>₹7,500 <small>/ person*</small></b><button class="choose"
-                                    data-package="kuari">Book now ↗</button></div>
-                                    <a class="itinerary-link" href="/kuari-pass.html">
-    View Itinerary ↓
-</a>
-                        </div>
-                    </article>
-                    <article class="card">
-                        <div class="photo kedar"><span>PILGRIMAGE</span></div>
-                        <div class="cardbody"><small>HYDERABAD TO HYDERABAD · 10 DAYS / 9 NIGHTS</small>
-                           <h3>Kedarnath & Badrinath Yatra</h3>
-                          <p>Seek divine blessings at Kedarnath and Badrinath amidst the majestic Himalayas.</p>
-                           <div class="cardfoot">
-  <b>₹16,000 <small>/ person*</small></b>
-  <button class="choose enquiry" data-package="kedarnath">
-    Enquire ↗
-  </button>
-</div>
-
-<a class="itinerary-link" href="/kedarnath-itinerary.html">
-  View Itinerary ↓
-</a>
-                        </div>
-                    </article>
-                    
-<!-- KERALA PACKAGE 1 -->
-<article class="card">
-  <div class="photo kerala">
-    <span>COAST & BACKWATERS</span>
-  </div>
-  <div class="cardbody">
-    <small>KERALA · 4 DAYS / 3 NIGHTS</small>
-    <h3>Kerala Trails</h3>
-    <p>Kovalam, Poovar, Varkala and Alleppey Houseboat.</p>
-    <div class="cardfoot">
-      <b>₹12,000 <small>/ person</small></b>
-      <button class="choose enquiry" data-package="kerala">
-        Enquire ↗
-      </button>
+    <div class="bn-destination-arrows">
+      <button type="button" id="destinationPrev">‹</button>
+      <button type="button" id="destinationNext">›</button>
     </div>
-    <a class="itinerary-link" href="/kerala-itinerary.html#kerala1">
-      View Itinerary ↓
-    </a>
   </div>
-</article>
 
-<!-- KERALA PACKAGE 2 -->
-<article class="card">
-  <div class="photo kerala2">
-    <span>ENCHANTING KERALA</span>
-  </div>
-  <div class="cardbody">
-    <small>KERALA · 6 DAYS / 5 NIGHTS</small>
-    <h3>Enchanting Kerala</h3>
-    <p>Munnar, Alleppey, Kanyakumari and Trivandrum.</p>
-    <div class="cardfoot">
-      <b>₹16,000 <small>/ person</small></b>
-      <button class="choose enquiry" data-package="kerala2">
-        Enquire ↗
-      </button>
-    </div>
-    <a class="itinerary-link" href="/enchanting-kerala.html">
-      View Itinerary ↓
-    </a>
-  </div>
-</article>
+  <div class="bn-destination-track" id="destinationTrack">
 
-                    <article class="card">
-                        <div class="photo varanasi"><span>DIVINE JOURNEY</span></div>
-                        <div class="cardbody"><small>UTTAR PRADESH</small>
-                            <h3>Kashi – Prayagraj – Ayodhya</h3>
-                            <p>Explore India's sacred cities and spiritual heritage.</p>
-                            <div class="cardfoot">
-  <b>₹10,000 <small>/ person</small></b>
-  <button class="choose enquiry" data-package="kashi">
-    Enquire ↗
-  </button>
-</div>
-
-<a class="itinerary-link" href="/kashi-itinerary.html">
-  View Itinerary ↓
-</a>
-</div>
-</article>
-
-<!-- RISHIKESH - MUSSOORIE PACKAGE -->
-<article class="card">
-
-    <div class="photo rishikesh"
-        style="background-image: url('https://media1.thrillophilia.com/filestore/8g04nqjtiivm7nglko8db34bygwd_shutterstock_2365470931%20%281%29.jpg');">
-        <span>HIMALAYAN GETAWAY</span>
-    </div>
-
-    <div class="cardbody">
-        <small>UTTARAKHAND · 4 DAYS / 3 NIGHTS</small>
-
-        <h3>Rishikesh – Mussoorie</h3>
-
-        <p>Ganga Aarti, river rafting, Kempty Falls and Mussoorie Mall Road.</p>
-
-        <div class="cardfoot">
-            <b>₹15,500 <small>/ person</small></b>
-
-            <a class="choose"
-               href="https://wa.me/919014646548?text=Hi%20BN_Footprints,%20I%20am%20interested%20in%20Rishikesh%20Mussoorie%20package."
-               target="_blank"
-               rel="noopener">
-                Enquire ↗
-            </a>
+    <a href="/manali-itinerary.html" class="bn-destination-card">
+      <div class="bn-destination-photo photo manali">
+        <div class="bn-destination-info">
+          <h3>Manali Escape</h3>
+          <div class="destination-bottom">
+            <span>₹7,500/person</span><b>View Trip ↗</b>
+          </div>
         </div>
+      </div>
+    </a>
 
-        <a class="itinerary-link" href="/rishikesh-mussoorie.html">
-            View Itinerary ↓
-        </a>
-    </div>
-
-</article>
-<article class="card">
- 
-<div class="photo gokarna" style="background-image: url('https://commons.wikimedia.org/wiki/Special:FilePath/Om%20beach%20Gokarna.JPG?width=1200'); background-size: cover; background-position: center;">
-    <span>COASTAL ADVENTURE</span>
-</div>
-
-
-
-    <div class="cardbody">
-        <small>HYDERABAD TO HYDERABAD· 5 DAYS / 4 NIGHTS</small>
-        <h3>Gokarna – Dandeli</h3>
-        <p>Beach escapes and outdoor adventures with your crew.</p>
-
-        <div class="cardfoot">
-            <b>₹7,500 <small>/ person</small></b>
-            <button class="choose-enquiry" data-package="gokarna">
-                Enquire ↗
-            </button>
+    <a href="/kuari-pass.html" class="bn-destination-card">
+      <div class="bn-destination-photo photo kuari">
+        <div class="bn-destination-info">
+          <h3>Kuari Pass Trek</h3>
+          <div class="destination-bottom">
+            <span>₹7,500/person</span><b>View Trip ↗</b>
+          </div>
         </div>
+      </div>
+    </a>
 
-        <a class="itinerary-link" href="/dandeli-itinerary.html">
-            View Itinerary ↓
-        </a>
+    <a href="/kedarnath-itinerary.html" class="bn-destination-card">
+      <div class="bn-destination-photo photo kedar">
+        <div class="bn-destination-info">
+          <h3>Kedarnath Yatra</h3>
+          <div class="destination-bottom">
+            <span>₹16,000/person</span><b>View Trip ↗</b>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="/kerala-itinerary.html" class="bn-destination-card">
+      <div class="bn-destination-photo photo kerala">
+        <div class="bn-destination-info">
+          <h3>Kerala Trails</h3>
+          <div class="destination-bottom">
+            <span>₹12,000/person</span><b>View Trip ↗</b>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="/kashi-itinerary.html" class="bn-destination-card">
+      <div class="bn-destination-photo photo varanasi">
+        <div class="bn-destination-info">
+          <h3>Kashi Divine Yatra</h3>
+          
+          <div class="destination-bottom">
+            <span>₹10,000/person</span><b>View Trip ↗</b>
+          </div>
+        </div>
+      </div>
+    </a>
+
+<!-- RISHIKESH - MUSSOORIE -->
+<a href="/rishikesh-mussoorie.html" class="bn-destination-card">
+  <div class="bn-destination-photo photo rishikesh">
+    <div class="bn-destination-info">
+      <h3>Rishikesh – Mussoorie</h3>
+      <div class="destination-bottom">
+        <span>₹21,500/person</span>
+        <b>View Trip ↗</b>
+      </div>
     </div>
+  </div>
+</a>
 
-            
-
-</div>>
-
+<!-- GOKARNA - DANDELI -->
+<a href="/dandeli-itinerary.html" class="bn-destination-card">
+  <div class="bn-destination-photo photo dandeli">
+    <div class="bn-destination-info">
+      <h3>Gokarna – Dandeli</h3>
+      <div class="destination-bottom">
+        <span>₹7,500/person</span>
+        <b>View Trip ↗</b>
+      </div>
     </div>
+  </div>
+</a>
+<a href="/enchanting-kerala.html" class="bn-destination-card">
+  <div class="bn-destination-photo photo kerala2">
+    <div class="bn-destination-info">
+      <h3>Enchanting Kerala</h3>
+      <div class="destination-bottom">
+        <span>₹16,000/person</span>
+        <b>View Trip ↗</b>
+      </div>
+    </div>
+  </div>
+</a>
+  </div>
 
-    
+<!-- EXPLORE BY STATE SECTION -->
+<section class="states-section" id="explore-states">
+  <div class="section-head">
+    <h2>Explore by State</h2>
+    <p>Choose your destination and explore our trips</p>
+  </div>
+
+  <div class="states-grid">
+    <a href="/states/uttarakhand.html" class="state-home-card">
+      <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85" alt="Uttarakhand">
+      <div>
+        <span>3 TRIPS AVAILABLE</span>
+        <h3>Uttarakhand</h3>
+        <p>Pilgrimage · Trekking · Adventure</p>
+        <b>Explore Trips ↗</b>
+      </div>
+    </a>
+  </div>
+</section>
+<!-- END EXPLORE BY STATE -->
+
+</section>
 
 
 
@@ -800,6 +795,7 @@ function changeBNReview(direction) {
     <script src="/app.js"></script>
     <script type="module" src="/review-submit.js"></script>
     <script type="module" src="/reviews-home.js"></script>
+    <script src="/search.js"></script><a class="header-whatsapp"
 </body>
 
 </html>

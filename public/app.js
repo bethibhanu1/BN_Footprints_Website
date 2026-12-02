@@ -622,3 +622,37 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+// =====================================
+// BN_FOOTPRINTS DESTINATION CAROUSEL
+// =====================================
+
+function initDestinationCarousel() {
+    const track = document.getElementById("destinationTrack");
+    const next = document.getElementById("destinationNext");
+    const prev = document.getElementById("destinationPrev");
+
+    if (!track || !next || !prev) {
+        console.warn("Destination carousel elements not found");
+        return;
+    }
+
+    next.addEventListener("click", () => {
+        track.scrollBy({
+            left: 280,
+            behavior: "smooth"
+        });
+    });
+
+    prev.addEventListener("click", () => {
+        track.scrollBy({
+            left: -280,
+            behavior: "smooth"
+        });
+    });
+}
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initDestinationCarousel);
+} else {
+    initDestinationCarousel();
+}
