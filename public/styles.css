@@ -2685,10 +2685,16 @@ align-items: stretch;
 
   /* Hero */
   .hero {
-    min-height: 540px;
-    height: auto;
-    background-position: center;
-  }
+    width: 100%;
+    min-height: 340px;
+    height: 75svh;
+    max-height: 680px;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    border-radius: 0;
+}
 
   .hero-content {
     padding-top: 90px;
@@ -3063,4 +3069,1347 @@ align-items: stretch;
   #packages .cardbody {
     padding: 10px !important;
   }
+}
+
+/* =========================================
+   BN_FOOTPRINTS — PREMIUM MOBILE HOMEPAGE
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    
+  html, body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-size: 15px;
+    
+  }
+
+  /* HEADER */
+  .topline {
+    font-size: 10px;
+    text-align: center;
+    padding: 8px 10px;
+    letter-spacing: 1px;
+  }
+
+  .header.wrap {
+    width: 100%;
+    padding: 12px 16px;
+    min-height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+  }
+
+  .logo {
+    font-size: 17px;
+    font-weight: 800;
+  }
+
+  #nav {
+    display: none;
+  }
+
+  #nav.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 15px 20px;
+    background: #fff;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.10);
+    z-index: 1001;
+  }
+
+  #nav a {
+    padding: 13px 5px;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    min-height: 570px;
+    height: auto;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 100px 22px 55px;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px, 10vw, 46px);
+    line-height: 1.12;
+    margin-bottom: 18px;
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 340px;
+  }
+
+  .hero .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .hero .actions a {
+    width: 100%;
+    text-align: center;
+    padding: 15px 18px;
+    border-radius: 30px;
+  }
+
+  .hero-foot {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  /* INTRO SECTION */
+  .intro.wrap {
+    padding: 55px 20px;
+    width: 100%;
+  }
+
+  .intro h2 {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .intro p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  /* PACKAGE SECTION */
+  #packages {
+    padding: 45px 15px;
+  }
+
+  #packages .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  #packages .card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+
+  #packages .card img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+  }
+
+  #packages .cardbody {
+    padding: 12px;
+  }
+
+  #packages .card h3 {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  #packages .card p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  #packages .card a,
+  #packages .card button {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  /* CUSTOMER REVIEWS */
+  .bn-reviews {
+    padding: 50px 16px;
+  }
+
+  .bn-review-heading {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .bn-review-heading h2 {
+    font-size: 30px;
+  }
+
+  .bn-review-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .bn-review-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .review-form,
+  .reviews-display {
+    width: 100%;
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .review-form input,
+  .review-form select,
+  .review-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .reviews-display h2 {
+    font-size: 21px;
+  }
+
+  .home-review-card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .home-review-message {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* GENERAL MOBILE SPACING */
+  img, video {
+    max-width: 100%;
+  }
+
+  section {
+    scroll-margin-top: 75px;
+  }
+
+}
+
+/* ==========================================
+   BN_FOOTPRINTS - PREMIUM MOBILE REDESIGN
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+  body {
+    background: #fff;
+    color: #172b3c;
+  }
+
+  /* PREMIUM HEADER */
+  .topline {
+    padding: 8px 10px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  header.header.wrap {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    width: 100%;
+    min-height: 68px;
+    padding: 12px 16px;
+    background: #fff;
+    box-shadow: 0 3px 16px rgba(0,0,0,.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-size: 16px;
+    font-weight: 800;
+  }
+
+  /* HERO BANNER */
+  .hero {
+    min-height: 570px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(5, 22, 35, .82),
+      rgba(5, 22, 35, .25)
+    );
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 100px 22px 65px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-content .eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+  }
+
+  .hero h1 {
+    max-width: 360px;
+    font-size: clamp(38px, 10vw, 48px);
+    line-height: 1.12;
+    margin: 18px 0;
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    max-width: 340px;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .hero .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 28px;
+  }
+
+  .hero .actions a {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 15px 20px;
+    border-radius: 40px;
+    font-weight: 700;
+  }
+
+  .hero-foot {
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  /* INTRO */
+  .intro.wrap {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 55px 22px;
+  }
+
+  .intro h2 {
+    font-size: 31px;
+    line-height: 1.2;
+  }
+
+  .intro p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  /* PACKAGE SECTION */
+  #packages {
+    padding: 48px 15px;
+  }
+
+  #packages .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  #packages .card {
+    min-width: 0;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 17px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(0,0,0,.09);
+  }
+
+  #packages .card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+  }
+
+  #packages .cardbody {
+    padding: 12px;
+  }
+
+  #packages .card h3 {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  #packages .card p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  /* CUSTOMER REVIEWS */
+  .bn-reviews {
+    padding: 50px 16px;
+    background: #f7f9fc;
+  }
+
+  .bn-review-heading {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .bn-review-heading h2 {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .bn-review-heading p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .bn-review-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .review-form,
+  .reviews-display {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 5px 22px rgba(0,0,0,.06);
+  }
+
+  .review-form input,
+  .review-form select,
+  .review-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .home-review-card {
+    padding: 20px;
+    border-radius: 16px;
+    background: #fff;
+  }
+
+  .home-review-message {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* MOBILE IMAGE FIX */
+  img {
+    max-width: 100%;
+  }
+
+  section {
+    scroll-margin-top: 75px;
+  }
+
+}
+/* FIX: Premium mobile review card colors */
+@media screen and (max-width: 768px) {
+  .home-review-card {
+    background: #ffffff !important;
+    color: #172b4d !important;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  }
+
+  .home-review-message {
+    color: #334155 !important;
+    line-height: 1.7;
+  }
+
+  .home-review-name {
+    color: #102a43 !important;
+  }
+
+  .home-review-trip {
+    color: #64748b !important;
+  }
+
+  .home-review-stars {
+    color: #f5b942 !important;
+  }
+}
+
+/* BN_FOOTPRINTS - Premium Mobile Review Cards */
+@media screen and (max-width: 768px) {
+
+  .bn-reviews {
+    padding: 45px 16px !important;
+    background: #f4f6f8 !important;
+  }
+
+  .bn-review-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+  }
+
+  #reviewsList {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    width: 100%;
+  }
+
+  #reviewsList > div:not(.review-loading) {
+    background: #ffffff !important;
+    border: 1px solid #e8edf2;
+    border-radius: 18px !important;
+    padding: 22px !important;
+    margin: 0 !important;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 5px 20px rgba(15, 35, 55, 0.07);
+  }
+
+  #reviewsList p {
+    color: #526171;
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  #reviewsList h3,
+  #reviewsList h4 {
+    color: #123342;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  #reviewsList .review-loading {
+    text-align: center;
+    padding: 20px;
+  }
+
+
+
+}
+@media screen and (max-width: 768px) {
+
+  .bn-reviews {
+    padding: 35px 10px !important;
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .bn-review-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  #reviewsList {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 16px !important;
+    box-sizing: border-box;
+  }
+
+  #reviewsList > div:not(.review-loading) {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+   padding: 18px 14px !important;
+    box-sizing: border-box !important;
+    border-radius: 18px !important;
+    background: #fff !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+  }
+
+  #reviewsList p {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+  }
+}
+/* MOBILE FULL WIDTH FIX */
+@media screen and (max-width: 768px) {
+  html,
+  body {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  #packages,
+  #reviews,
+  main,
+  footer {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    box-sizing: border-box !important;
+  }
+}
+/* MOBILE: REMOVE UNWANTED HORIZONTAL SCROLL */
+@media screen and (max-width: 768px) {
+  html,
+  body {
+    overflow-x: clip !important;
+    max-width: 100% !important;
+  }
+
+  body {
+    position: relative;
+  }
+}
+/* Hide review arrows and dots */
+.home-review-arrows,
+.home-review-dots {
+    display: none !important;
+}
+/* Remove empty review controls box */
+.home-review-controls {
+    display: none !important;
+}
+
+/* BN_FOOTPRINTS - Responsive Hero Image Alignment */
+
+.hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Keep slideshow image aligned on all screens */
+.hero-slideshow {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Laptop and desktop */
+@media (min-width: 769px) {
+    .hero {
+        min-height: 650px;
+        height: 82vh;
+        max-height: 850px;
+    }
+
+    .hero-slideshow {
+        background-position: center center !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero {
+        width: 100%;
+        min-height: 620px;
+        height: 85svh;
+        max-height: 760px;
+    }
+
+    .hero-slideshow {
+        background-position: 60% center !important;
+        background-size: cover !important;
+    }
+
+    .hero-content {
+        width: 90%;
+        max-width: 100%;
+    }
+}
+
+/* BN_FOOTPRINTS Hero Section Height */
+.hero {
+    width: 100%;
+    height: 470px;
+    min-height: 470px;
+    max-height: 470px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-slideshow {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+@media (max-width: 768px) {
+    .hero {
+        height: 340px;
+        min-height: 350px;
+        max-height: 350px;
+    }
+}
+
+/* FLOATING STATS CARD ON HERO */
+.hero {
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+}
+
+.bn-stats {
+  position: absolute;
+  z-index: 5;
+  bottom: 18px;
+  left: 2.5%;
+  width: 95%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+
+  background: rgba(8, 22, 26, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 18px;
+  padding: 22px 12px;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.bn-stat {
+  padding: 8px 10px;
+  border-right: 1px solid rgba(255,255,255,0.25);
+}
+
+.bn-stat:last-child {
+  border-right: none;
+}
+
+.bn-stat h2 {
+  color: #f5ce78;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.bn-stat p {
+  color: #fff;
+  font-size: 14px;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .hero {
+    min-height: 440px;
+  }
+
+  .bn-stats {
+    left: 3%;
+    width: 94%;
+    bottom: 12px;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 12px 5px;
+    border-radius: 14px;
+  }
+
+  .bn-stat {
+    padding: 12px 4px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .bn-stat:nth-child(odd) {
+    border-right: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .bn-stat:nth-child(n+3) {
+    border-bottom: none;
+  }
+
+  .bn-stat h2 {
+    font-size: 24px;
+  }
+
+  .bn-stat p {
+    font-size: 11px;
+  }
+}
+
+/* FLOATING STATS CARD ON HERO */
+.hero {
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+}
+
+.bn-stats {
+  position: absolute;
+  z-index: 5;
+  bottom: 18px;
+  left: 2.5%;
+  width: 95%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+
+  background: rgba(8, 22, 26, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 18px;
+  padding: 22px 12px;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.bn-stat {
+  padding: 8px 10px;
+  border-right: 1px solid rgba(255,255,255,0.25);
+}
+
+.bn-stat:last-child {
+  border-right: none;
+}
+
+.bn-stat h2 {
+  color: #f5ce78;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.bn-stat p {
+  color: #fff;
+  font-size: 14px;
+  margin: 0;
+  font-weight: 600;
+}
+
+
+/* MOBILE STATS DESIGN */
+@media (max-width: 600px) {
+  .hero {
+    min-height: 440px;
+  }
+
+  .bn-stats {
+    left: 3%;
+    width: 94%;
+    bottom: 14px;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 16px 8px;
+    border-radius: 16px;
+  }
+
+  .bn-stat {
+    padding: 15px 5px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+  }
+
+  .bn-stat:nth-child(odd) {
+    border-right: 1px solid rgba(255,255,255,0.25);
+  }
+
+  .bn-stat:nth-child(n+3) {
+    border-bottom: none;
+  }
+
+  .bn-stat h2 {
+    font-size: 29px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .bn-stat p {
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 600;
+  }
+}
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 600px) {
+  .hero {
+  height: 290px;
+  min-height: 290px;
+}
+
+  .bn-stats {
+    left: 2%;
+    width: 96%;
+    bottom: 12px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 14px 3px;
+    gap: 0;
+    border-radius: 12px;
+  }
+
+  .bn-stat {
+    min-width: 0;
+    padding: 8px 2px;
+    border-right: 1px solid rgba(255,255,255,0.25);
+    border-bottom: none;
+  }
+
+  .bn-stat:nth-child(odd) {
+    border-right: 1px solid rgba(255,255,255,0.25);
+  }
+
+  .bn-stat:last-child {
+    border-right: none;
+  }
+
+  .bn-stat h2 {
+    font-size: 19px;
+    margin-bottom: 6px;
+  }
+
+  .bn-stat p {
+    font-size: 9px;
+    line-height: 1.3;
+    overflow-wrap: break-word;
+  }
+}
+.hero-slideshow {
+  height: 100%;
+}
+
+.hero-slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* FORCE DESKTOP HERO IMAGE HEIGHT */
+@media (min-width: 769px) {
+  main .hero {
+    height: 440px !important;
+    min-height: 440px !important;
+    max-height: 440px !important;
+    overflow: hidden;
+    position: relative;
+  }
+
+  main .hero .hero-slideshow {
+    position: absolute;
+    inset: 0;
+    height: 100% !important;
+  }
+
+  main .hero .hero-overlay {
+    position: absolute;
+    inset: 0;
+  }
+}
+
+
+/* =====================================
+   BN_FOOTPRINTS - FINAL STATS CARD ALIGNMENT
+   Overrides earlier duplicate stats rules safely
+===================================== */
+main .hero {
+    position: relative;
+    overflow: hidden;
+}
+
+main .hero .bn-stats {
+    position: absolute !important;
+    z-index: 10;
+    left: 4% !important;
+    bottom: 48px !important;
+    width: 92% !important;
+    margin: 0 !important;
+    padding: 12px 10px !important;
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 16px;
+}
+
+main .hero .bn-stat {
+    min-width: 0;
+    padding: 4px 8px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.25);
+    border-bottom: none;
+}
+
+main .hero .bn-stat:last-child {
+    border-right: none;
+}
+
+main .hero .bn-stat h2 {
+    margin: 0 0 5px !important;
+    color: #f5ce78;
+    font-size: 27px;
+    line-height: 1.15;
+}
+
+main .hero .bn-stat p {
+    margin: 0 !important;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.35;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    main .hero .bn-stats {
+        left: 3% !important;
+        bottom: 18px !important;
+        width: 94% !important;
+        padding: 9px 5px !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    main .hero .bn-stat {
+        padding: 8px 4px !important;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    main .hero .bn-stat:nth-child(odd) {
+        border-right: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    main .hero .bn-stat:nth-child(n+3) {
+        border-bottom: none;
+    }
+
+    main .hero .bn-stat h2 {
+        font-size: 23px;
+    }
+
+    main .hero .bn-stat p {
+        font-size: 11px;
+    }
+}
+/* BN FOOTPRINTS - MOVE STATS CARD UP */
+@media (min-width: 601px) {
+    main .hero .bn-stats {
+        transform: translateY(-100px) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    main .hero .bn-stats {
+        transform: translateY(-45px) !important;
+    }
+}
+/* FORCE MOVE STATS CARD UP */
+@media (min-width: 601px) {
+    main .bn-stats {
+        position: absolute !important;
+        bottom: 140px !important;
+        top: auto !important;
+        transform: none !important;
+        z-index: 20 !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    main .bn-stats {
+        position: absolute !important;
+        bottom: 100px !important;
+        top: auto !important;
+        transform: none !important;
+        z-index: 20 !important;
+    }
+}
+/* MOBILE STATS CARD VISIBILITY FIX */
+@media screen and (max-width: 600px) {
+
+    main .hero {
+        position: relative !important;
+        height: 480px !important;
+        min-height: 480px !important;
+        overflow: visible !important;
+    }
+
+    main .hero .bn-stats {
+        display: grid !important;
+        position: absolute !important;
+        top: auto !important;
+        bottom: 15px !important;
+        left: 4% !important;
+        width: 92% !important;
+        transform: none !important;
+        z-index: 99 !important;
+
+        grid-template-columns: repeat(2, 1fr) !important;
+        padding: 12px 6px !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    main .hero .bn-stat {
+        display: flex !important;
+        padding: 12px 5px !important;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+}
+/* MOBILE HERO IMAGE SIZE FIX */
+@media screen and (max-width: 600px) {
+
+    main .hero {
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+        overflow: hidden !important;
+        position: relative !important;
+    }
+
+    main .hero .hero-slideshow {
+        position: absolute !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        background-size: cover !important;
+        background-position: center center !important;
+    }
+
+    main .hero .hero-overlay {
+        position: absolute !important;
+        inset: 0 !important;
+    }
+}
+/* STATS CARD - RESPONSIVE VISIBILITY FIX */
+
+main .bn-stats {
+    position: relative !important;
+    z-index: 20;
+    width: 92%;
+    margin: -55px auto 35px !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 16px 10px;
+    box-sizing: border-box;
+    background: rgba(8, 22, 26, 0.94);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 18px;
+}
+
+main .bn-stat {
+    text-align: center;
+    padding: 8px;
+    border-right: 1px solid rgba(255,255,255,.2);
+}
+
+main .bn-stat:last-child {
+    border-right: none;
+}
+
+main .bn-stat h2 {
+    color: #f5ce78;
+    font-size: 27px;
+    margin: 0 0 7px;
+}
+
+main .bn-stat p {
+    color: white;
+    font-size: 12px;
+    margin: 0;
+}
+
+@media(max-width:600px) {
+    main .bn-stats {
+        width: 92%;
+        margin: -35px auto 30px !important;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 12px 6px;
+    }
+
+    main .bn-stat {
+        padding: 12px 5px;
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,.2);
+    }
+
+    main .bn-stat:nth-child(odd) {
+        border-right: 1px solid rgba(255,255,255,.2);
+    }
+
+    main .bn-stat:nth-child(n+3) {
+        border-bottom: none;
+    }
+}
+/* MOBILE STATS CARD - COMPACT & POSITION FIX */
+
+@media screen and (max-width: 600px) {
+
+    .bn-stats {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+        width: 90% !important;
+        margin: -65px auto 20px !important;
+
+        padding: 7px 3px !important;
+        gap: 0 !important;
+
+        position: relative !important;
+        top: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+        right: auto !important;
+        transform: none !important;
+
+        z-index: 100 !important;
+        border-radius: 12px !important;
+        box-sizing: border-box !important;
+    }
+
+    .bn-stat {
+        min-width: 0 !important;
+        padding: 5px 2px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+    .bn-stat h2 {
+        font-size: 15px !important;
+        line-height: 1.1 !important;
+        margin: 0 0 4px !important;
+    }
+
+    .bn-stat p {
+        font-size: 8px !important;
+        line-height: 1.2 !important;
+        margin: 0 !important;
+    }
+
+    .bn-stat:nth-child(odd) {
+        border-right: 1px solid rgba(255,255,255,.2) !important;
+    }
+
+    .bn-stat:last-child {
+        border-right: none !important;
+    }
+}
+/* BN_FOOTPRINTS - SAFAR STYLE STATS POSITION */
+
+@media (min-width: 601px) {
+    main .bn-stats {
+        transform: translateY(-60px) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    main .bn-stats {
+        width: 90% !important;
+        margin-top: -115px !important;
+        margin-bottom: 20px !important;
+        transform: none !important;
+
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        padding: 7px 3px !important;
+    }
+
+    main .bn-stat {
+        padding: 5px 2px !important;
+    }
+
+    main .bn-stat h2 {
+        font-size: 15px !important;
+    }
+
+    main .bn-stat p {
+        font-size: 8px !important;
+    }
+}
+@media (max-width: 600px) {
+    main .bn-stats {
+        margin-top: -65px !important;
+    }
+}
+/* DESKTOP HERO IMAGE FULL DISPLAY FIX */
+@media screen and (min-width: 601px) {
+
+    main .hero {
+        position: relative !important;
+        height: 500px !important;
+        min-height: 500px !important;
+        overflow: hidden !important;
+    }
+
+    main .hero .hero-slideshow {
+        position: absolute !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+
+        background-size: 100% 100% !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    main .hero .hero-overlay {
+        position: absolute !important;
+        inset: 0 !important;
+    }
+
+    main .bn-stats {
+        z-index: 20 !important;
+    }
 }
