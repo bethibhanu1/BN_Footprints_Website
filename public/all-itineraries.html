@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Travel Packages | BN_FOOTPRINTS</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f0;
+  color: #153d30;
+}
+
+header {
+  background: #103b2d;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+header h2 {
+  letter-spacing: 1px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  background: linear-gradient(120deg, #103b2d, #28644c);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #e0e9e3;
+  font-size: 17px;
+}
+
+.container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 45px 22px;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.package-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,.07);
+  transition: .3s;
+}
+
+.package-card:hover {
+  transform: translateY(-6px);
+}
+
+.package-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 22px;
+}
+
+.card-content small {
+  color: #92998e;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.card-content h2 {
+  font-size: 21px;
+  margin: 13px 0;
+}
+
+.card-content p {
+  color: #777;
+  line-height: 1.6;
+  min-height: 48px;
+}
+
+.card-bottom {
+  border-top: 1px solid #eee;
+  margin-top: 18px;
+  padding-top: 17px;
+}
+
+.view-btn {
+  display: block;
+  background: #153d30;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  padding: 13px;
+  border-radius: 9px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.view-btn:hover {
+  background: #28644c;
+}
+
+footer {
+  background: #103b2d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+@media(max-width: 900px) {
+  .package-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 18px;
+  }
+
+  header h2 {
+    font-size: 19px;
+  }
+
+  .hero {
+    padding: 45px 18px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .package-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .package-card img {
+    height: 220px;
+  }
+
+  .container {
+    padding: 25px 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>BN_FOOTPRINTS</h2>
+  <a href="/index.html">← Back to Home</a>
+</header>
+
+<section class="hero">
+  <h1>Explore All Our Itineraries</h1>
+  <p>Discover your next adventure with BN_FOOTPRINTS</p>
+</section>
+
+<main class="container">
+  <div class="package-grid">
+
+    <article class="package-card">
+       <img
+  src="https://media1.thrillophilia.com/filestore/239sinfvw9k9xxx49w2jymoornnw_Winter%20group%20party.jpg"
+  alt="Group enjoying snow in Manali"
+  loading="lazy"
+  style="width:100%; height:270px; object-fit:cover;"
+>
+      <div class="card-content">
+        <small>HIMACHAL PRADESH</small>
+        <h2>Manali Escape</h2>
+        <p> DELHI TO DELHI </p>
+        <div class="package-meta">
+  <span>🗓️ 5 Days / 4 Nights</span>
+  <span>💰 ₹7,500 / Person</span>
+</div>
+        <div class="card-bottom">
+          <a class="view-btn" href="/manali-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img src="https://images.unsplash.com/photo-1597074866923-dc0589150358" alt="Shimla mountains">
+      <div class="card-content">
+        <small>HIMACHAL PRADESH</small>
+        <h2>Shimla – Manali – Kasol</h2>
+        <p>DELHI TO DELHI </p>
+        <div class="package-meta">
+  <span>🗓️ 7 Days / 6 Nights</span>
+  <span>💰 ₹13,500 / Person</span>
+</div>
+        <div class="card-bottom">
+          <a class="view-btn" href="/shimla-manali-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img
+  src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Golden_Temple_reflecting_in_the_Sarovar%2C_Amritsar.jpg"
+  alt="Golden Temple Amritsar"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>HIMACHAL – PUNJAB</small>
+        <h2>Manali – Kasol – Amritsar</h2>
+       <p>DELHI TO DELHI </p>
+        <div class="package-meta">
+  <span>🗓️ 7 Days / 6 Nights</span>
+  <span>💰 ₹13,000 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/manali-kasol-amritsar.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img
+  src="https://wallpapers.com/images/hd/breathtaking-view-of-kedarnath-temple-amidst-majestic-mountains-drcqjpbqb0z0l60i.jpg"
+  alt="Kedarnath Temple in the Himalayas"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>UTTARAKHAND</small>
+        <h2>Kedarnath Yatra</h2>
+        <p>HYDERABAD TO HYDERBAD  </p>
+        <div class="package-meta">
+  <span>🗓️ 10 Days / 9 Nights</span>
+  <span>💰 ₹16,000 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/kedarnath-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img
+  src="https://namandarshan.com/images/chardham-yatra-banner.jpg"
+  alt="Char Dham Yatra - Kedarnath, Badrinath, Gangotri and Yamunotri"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>UTTARAKHAND</small>
+        <h2>Char Dham Yatra</h2>
+       <p>DELHI TO DELHI </p>
+        <div class="package-meta">
+  <span>🗓️ 11 Days / 10 Nights</span>
+  <span>💰 ₹21,500 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/char-dham-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img
+  src="https://images.prismic.io/indiahike/364b591f-b33e-47df-a6cd-7f0e726e6296_Kedarkantha.jpg?auto=compress%2Cformat"
+  alt="Kedarkantha winter trek with snow-covered Himalayan mountains"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>HIMALAYAN TREK</small>
+        <h2>Kedarkantha Trek</h2>  
+    <p>DEHARADUN TO DEHARADUN </p>
+        <div class="package-meta">
+  <span>🗓️ 5 Days / 4 Nights</span>
+  <span>💰 ₹7,500 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/kedarkantha-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+     <img
+  src="https://images.prismic.io/indiahike/Z41DLZbqstJ99nSb_KuariPass_KP_ValayBhatt-AscentfromKularatoKuariPasscopy.jpg"
+  alt="Kuari Pass Trek in the Himalayas"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>HIMALAYAN TREK</small>
+        <h2>Kuari Pass Trek</h2>
+        <p>RISHIKESH TO RISHIKESH </p>
+        <div class="package-meta">
+  <span>🗓️ 6 Days / 5 Nights</span>
+  <span>💰 ₹7,500 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/kuari-pass.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" alt="Kerala backwaters">
+      <div class="card-content">
+        <small>KERALA</small>
+        <h2>Kerala Trails</h2>
+        <p> Pick-Up TRIVENDRUM, Drop KOCHI </p>
+        <div class="package-meta">
+  <span>🗓️ 4 Days / 3 Nights</span>
+  <span>💰 ₹12,000 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/kerala-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" alt="Gokarna beach">
+      <div class="card-content">
+        <small>KARNATAKA</small>
+        <h2>Gokarna – Dandeli</h2>
+       <p>HYDERBAD TO HYDERBAD </p>
+        <div class="package-meta">
+  <span>🗓️ 5 Days / 4 Nights</span>
+  <span>💰 ₹7,500 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/dandeli-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+     <img
+  src="https://okvaranasi.com/assets/varanasi_ghats.png"
+  alt="Kashi Ghats and River Ganga at sunrise, Varanasi"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>DIVINE YATRA</small>
+        <h2>Kashi Divine Yatra</h2>
+       <p> Pick_Up-VARANASI  </p>
+        <div class="package-meta">
+  <span>🗓️ 5 Days / 4 Nights</span>
+  <span>💰 ₹9,999 / Person</span>
+        <div class="card-bottom">
+          <a class="view-btn" href="/kashi-itinerary.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+     <img
+  src="https://www.campingale.com/img/rishikesh-ram-jhula.jpg"
+  alt="Suspension bridge over the Ganga River in Rishikesh"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>UTTARAKHAND</small>
+        <h2>Rishikesh – Mussoorie</h2>
+        <P>DELHI TO DELHI </P>
+      <div class="package-meta">
+  <span>🗓️ 4 Days / 3 Nights</span>
+  <span>💰 ₹15,500 / Person</span>
+</div>
+        <div class="card-bottom">
+          <a class="view-btn" href="/rishikesh-mussoorie.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="package-card">
+      <img
+  src="https://i.natgeofe.com/n/a5cd2696-f8bb-4e87-acc6-cafdfd9b92fa/romantic-adventures-south-india.jpg"
+  alt="Munnar tea plantations and green mountains in Kerala"
+  loading="lazy"
+>
+      <div class="card-content">
+        <small>KERALA</small>
+        <h2>Enchanting Kerala</h2>
+        <P>Pick_Up-KOCHI,DropP-TRIVENDRUM</P>
+        <div class="package-meta">
+  <span>🗓️ 6 Days / 5 Nights</span>
+  <span>💰 ₹16,000 / Person</span>
+</div>
+        <div class="card-bottom">
+          <a class="view-btn" href="/enchanting-kerala.html">View Itinerary ↗</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <p>© BN_FOOTPRINTS | Travel Together, Explore Deeper</p>
+</footer>
+
+</body>
+</html>

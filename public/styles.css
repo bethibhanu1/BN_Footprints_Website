@@ -5648,3 +5648,1293 @@ main .bn-stat p {
     font-size: 22px;
   }
 }
+
+/* Highlight Explore by State card text */
+.state-home-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.state-home-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.35) 55%,
+    rgba(0, 0, 0, 0.08)
+  );
+  z-index: 0;
+}
+
+.state-home-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.state-home-card h3 {
+  color: #ffffff;
+  font-weight: 800;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.state-home-card p,
+.state-home-card span,
+.state-home-card a {
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+/* Uttarakhand Explore by State card text highlight */
+.state-home-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.state-home-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.state-home-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.88) 0%,
+    rgba(0, 0, 0, 0.48) 55%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.state-home-card > div {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+}
+
+.state-home-card span {
+  color: #ffffff !important;
+  font-weight: 800;
+  text-shadow: 0 2px 8px #000000;
+}
+
+.state-home-card h3 {
+  color: #ffffff !important;
+  font-size: 28px;
+  font-weight: 900;
+  text-shadow: 0 3px 10px #000000;
+}
+
+.state-home-card p,
+.state-home-card b {
+  color: #ffffff !important;
+  font-weight: 700;
+  text-shadow: 0 2px 8px #000000;
+}
+
+/* Mobile Explore by State - Compact 2 column layout */
+@media (max-width: 600px) {
+  .states-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .state-home-card {
+    height: 190px;
+    min-height: 190px;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .state-home-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .state-home-card > div {
+    left: 10px;
+    right: 8px;
+    bottom: 12px;
+  }
+
+  .state-home-card span {
+    font-size: 9px;
+    padding: 4px 6px;
+  }
+
+  .state-home-card h3 {
+    font-size: 17px;
+    line-height: 1.2;
+    margin: 7px 0;
+  }
+
+  .state-home-card p {
+    font-size: 10px;
+    line-height: 1.4;
+    margin: 4px 0;
+  }
+
+  .state-home-card b {
+    font-size: 10px;
+  }
+
+  .states-section {
+    padding: 35px 15px;
+  }
+
+  .states-section .section-head h2 {
+    font-size: 25px;
+  }
+
+  .states-section .section-head p {
+    font-size: 12px;
+  }
+}
+
+/* Compact Uttarakhand trip cards on mobile */
+@media (max-width: 600px) {
+
+  .state-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .state-card {
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .state-card > img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .state-card-content {
+    padding: 14px;
+  }
+
+  .state-card-content small {
+    font-size: 10px;
+  }
+
+  .state-card-content h3 {
+    font-size: 20px;
+    line-height: 1.25;
+    margin: 8px 0;
+  }
+
+  .state-card-content p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 6px 0;
+  }
+
+  .state-card-bottom {
+    padding-top: 10px;
+    margin-top: 10px;
+  }
+
+  .state-price {
+    font-size: 18px;
+  }
+
+  .state-link {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+}
+
+/* Mobile - 2 itinerary cards in one row */
+@media (max-width: 600px) {
+
+  .state-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .state-card {
+    min-width: 0;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .state-card > img {
+    width: 100%;
+    height: 105px;
+    object-fit: cover;
+  }
+
+  .state-card-content {
+    padding: 9px;
+  }
+
+  .state-card-content small {
+    font-size: 8px;
+    line-height: 1.3;
+  }
+
+  .state-card-content h3 {
+    font-size: 14px;
+    line-height: 1.3;
+    margin: 6px 0;
+  }
+
+  .state-card-content p {
+    font-size: 10px;
+    line-height: 1.4;
+    margin: 5px 0;
+  }
+
+  .state-card-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 8px;
+    padding-top: 8px;
+  }
+
+  .state-price {
+    font-size: 15px;
+  }
+
+  .state-link {
+    font-size: 10px;
+    padding: 8px 10px;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* FORCE 2 itinerary cards per row on mobile */
+@media screen and (max-width: 600px) {
+
+  body.state-page .state-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.state-page .state-grid .state-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+  }
+
+  body.state-page .state-grid .state-card img {
+    width: 100% !important;
+    height: 105px !important;
+    object-fit: cover !important;
+  }
+
+  body.state-page .state-card-content {
+    padding: 9px !important;
+  }
+
+  body.state-page .state-card-content h3 {
+    font-size: 14px !important;
+    line-height: 1.3 !important;
+    margin: 5px 0 !important;
+  }
+
+  body.state-page .state-card-content p {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+  }
+
+  body.state-page .state-card-bottom {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 7px !important;
+  }
+
+  body.state-page .state-price {
+    font-size: 14px !important;
+  }
+
+  body.state-page .state-link {
+    width: 100% !important;
+    font-size: 10px !important;
+    padding: 8px 4px !important;
+    text-align: center !important;
+  }
+}
+
+/* Reduce Uttarakhand hero height on mobile */
+@media screen and (max-width: 600px) {
+
+  body.state-page .state-hero {
+    min-height: 280px !important;
+    height: auto !important;
+    padding: 35px 18px !important;
+  }
+
+  body.state-page .state-hero-content {
+    padding: 0 !important;
+    gap: 12px;
+  }
+
+  body.state-page .state-hero h1 {
+    font-size: 36px !important;
+    line-height: 1.15 !important;
+    margin: 10px 0 !important;
+  }
+
+  body.state-page .state-hero p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    margin: 8px 0 !important;
+  }
+
+  body.state-page .state-count {
+    font-size: 14px !important;
+    padding: 12px 18px !important;
+    margin-top: 8px !important;
+  }
+}
+
+/* Reduce unnecessary white space on mobile */
+@media screen and (max-width: 600px) {
+
+  body.state-page .state-container {
+    padding-top: 18px !important;
+    padding-bottom: 15px !important;
+    margin-top: 0 !important;
+  }
+
+  body.state-page .state-heading {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  body.state-page .state-heading h2 {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+    font-size: 30px !important;
+    line-height: 1.2 !important;
+  }
+
+  body.state-page .state-heading p {
+    margin-top: 6px !important;
+    margin-bottom: 10px !important;
+  }
+
+  body.state-page .state-filters {
+    margin-top: 10px !important;
+    margin-bottom: 14px !important;
+  }
+}
+
+/* Explore by State - card layout fix */
+.states-section .states-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.states-section .state-home-card {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 320px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.states-section .state-home-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .states-section .states-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .states-section .state-home-card {
+    height: 190px;
+  }
+}
+
+/* Explore by State - Compact Cards */
+.states-section .states-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.states-section .state-home-card {
+  width: 100%;
+  min-width: 0;
+  height: 280px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.states-section .state-home-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.states-section .state-home-card h3 {
+  font-size: 20px;
+}
+
+.states-section .state-home-card p {
+  font-size: 13px;
+}
+
+/* Laptop and tablet */
+@media (max-width: 1000px) {
+  .states-section .states-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .states-section .states-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .states-section .state-home-card {
+    height: 175px;
+    border-radius: 12px;
+  }
+
+  .states-section .state-home-card h3 {
+    font-size: 15px;
+  }
+
+  .states-section .state-home-card p {
+    font-size: 11px;
+  }
+}
+
+/* Himachal Pradesh - Match Uttarakhand package cards */
+
+.hp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  align-items: stretch;
+}
+
+.hp-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #fff;
+}
+
+.hp-card > img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  display: block;
+}
+
+.hp-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 24px;
+}
+
+.hp-card-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.hp-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 20px;
+  border-radius: 12px;
+  background: #153f32;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .hp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .hp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .hp-card {
+    border-radius: 14px;
+  }
+
+  .hp-card > img {
+    height: 115px;
+  }
+
+  .hp-card-content {
+    padding: 12px;
+  }
+
+  .hp-card-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hp-link {
+    width: 100%;
+    padding: 10px 6px;
+    font-siz
+/* Himachal Pradesh - Compact Package Cards */
+
+.hp-grid {
+  gap: 20px;
+}
+
+.hp-card {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.hp-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.hp-card-content {
+  padding: 20px 24px;
+}
+
+.hp-card-content h3 {
+  margin: 8px 0 12px;
+  font-size: 23px;
+}
+
+.hp-card-content p {
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.hp-card-bottom {
+  margin-top: 20px;
+  padding-top: 16px;
+  gap: 12px;
+}
+
+.hp-actions {
+  gap: 8px;
+}
+
+.hp-link {
+  padding: 13px 18px;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .hp-grid {
+    gap: 16px;
+  }
+
+  .hp-card img {
+    height: 190px;
+  }
+
+  .hp-card-content {
+    padding: 18px;
+  }
+}
+e: 12px;
+  }
+}
+
+/* Compact Himachal package cards */
+
+.hp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.hp-card {
+  height: auto !important;
+  min-height: 0 !important;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+}
+
+.hp-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.hp-card-content {
+  padding: 18px 22px;
+  flex: 0 1 auto;
+  min-height: 0 !important;
+}
+
+.hp-card-content h3 {
+  margin: 6px 0 10px;
+  font-size: 21px;
+}
+
+.hp-card-content p {
+  margin: 0 0 12px;
+}
+
+.hp-card-bottom {
+  margin-top: 12px !important;
+  padding-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .hp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hp-card img {
+    height: 190px;
+  }
+}
+
+/* =================================
+   HIMACHAL PRADESH PACKAGE CARDS
+================================= */
+
+.hp-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 5%;
+}
+
+.hp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Package card */
+
+.hp-card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hp-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Card image */
+
+.hp-card > img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card content */
+
+.hp-card-content {
+  padding: 22px 24px 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.hp-card-content small {
+  color: #8a9286;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.hp-card-content h3 {
+  color: #153e30;
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.hp-card-content p {
+  color: #777f7a;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Price and buttons */
+
+.hp-card-bottom {
+  margin-top: auto;
+  padding: 18px 24px 22px;
+  border-top: 1px solid #eeeeee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hp-price {
+  color: #153e30;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.hp-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #153e30;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 13px 17px;
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.hp-link:hover {
+  background: #c99b35;
+  color: #ffffff;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .hp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .hp-container {
+    padding: 30px 18px;
+  }
+
+  .hp-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hp-card > img {
+    height: 210px;
+  }
+
+  .hp-card-content {
+    padding: 18px 20px;
+  }
+
+  .hp-card-content h3 {
+    font-size: 21px;
+  }
+
+  .hp-card-bottom {
+    padding: 16px 20px 20px;
+  }
+}
+
+
+.hp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.hp-card {
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.hp-card > img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.hp-card-content {
+  padding: 16px 18px 10px;
+  flex: none !important;
+  min-height: 0 !important;
+}
+
+.hp-card-content small {
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.hp-card-content h3 {
+  font-size: 20px;
+  line-height: 1.3;
+  margin: 5px 0 8px;
+}
+
+.hp-card-content p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.hp-card-bottom {
+  margin-top: 12px !important;
+  padding: 13px 18px 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hp-price {
+  font-size: 20px;
+}
+
+.hp-link {
+  padding: 11px 13px;
+  font-size: 12px;
+}
+
+@media (max-width: 950px) {
+  .hp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .hp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hp-card > img {
+    height: 200px;
+  }
+}
+  
+
+
+/* HIMACHAL PRADESH PACKAGE CARDS */
+
+
+.hp-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.07);
+}
+
+.hp-card > img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.hp-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px 22px;
+}
+
+.hp-card-content small {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #849087;
+}
+
+.hp-card-content h3 {
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 12px 0;
+  color: #123d30;
+}
+
+.hp-card-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #777;
+  margin: 0 0 18px;
+}
+
+.hp-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid #eee;
+  padding-top: 16px;
+  margin-top: auto;
+}
+
+.hp-price {
+  font-size: 22px;
+  font-weight: 800;
+  color: #123d30;
+}
+
+.hp-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hp-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #123d30;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hp-link:hover {
+  background: #1d5945;
+}
+
+@media (max-width: 700px) {
+  .hp-grid {
+    grid-template-columns: 1fr;
+    max-width: 430px;
+    gap: 20px;
+  }
+
+  .hp-card > img {
+    height: 190px;
+  }
+}
+
+
+
+.hp-container .hp-card {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  flex: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+
+.hp-container .hp-card > img {
+  width: 100% !important;
+  height: 210px !important;
+  object-fit: cover !important;
+}
+
+.hp-container .hp-card-content {
+  width: 100% !important;
+  min-width: 0 !important;
+  padding: 20px !important;
+}
+
+.hp-container .hp-card-content h3 {
+  overflow-wrap: break-word;
+}
+
+/* FINAL HIMACHAL CARD GRID FIX */
+.hp-container .hp-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  width: calc(100% - 40px) !important;
+  max-width: 1050px !important;
+  margin: 25px auto !important;
+  gap: 22px !important;
+  align-items: stretch !important;
+}
+
+.hp-container .hp-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+}
+
+.hp-container .hp-card > img {
+  height: 190px !important;
+  object-fit: cover !important;
+}
+
+.hp-container .hp-card-content {
+  padding: 16px !important;
+}
+
+.hp-container .hp-card-content p {
+  margin: 10px 0 16px !important;
+}
+
+.hp-container .hp-card-bottom {
+  margin-top: auto !important;
+  padding-top: 12px !important;
+}
+
+@media (max-width: 700px) {
+  .hp-container .hp-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 440px !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .hp-container .hp-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 440px !important;
+  }
+}
+
+
+
+/* HIMACHAL PRADESH CARD LAYOUT FIX */
+
+body:has(.hp-container) .hp-container {
+  width: 100% !important;
+  max-width: 1400px !important;
+  margin: 0 auto !important;
+  padding: 40px 5% !important;
+}
+
+body:has(.hp-container) .hp-container .hp-grid {
+  display: grid !important;
+  width: 100% !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 28px !important;
+  align-items: stretch !important;
+}
+
+body:has(.hp-container) .hp-container .hp-card {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  height: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+
+body:has(.hp-container) .hp-container .hp-card > img {
+  width: 100% !important;
+  height: 230px !important;
+  object-fit: cover !important;
+}
+
+body:has(.hp-container) .hp-container .hp-card-content {
+  width: 100% !important;
+  padding: 22px !important;
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+body:has(.hp-container) .hp-container .hp-card-bottom {
+  margin-top: auto !important;
+}
+
+@media (max-width: 650px) {
+  body:has(.hp-container) .hp-container .hp-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* HIMACHAL PRADESH - RESPONSIVE 3 COLUMN CARDS */
+
+.hp-container {
+  width: 100% !important;
+  max-width: 1400px !important;
+  margin: 0 auto !important;
+  padding: 40px 5% !important;
+  box-sizing: border-box !important;
+}
+
+.hp-container .hp-grid {
+  display: grid !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+  justify-content: stretch !important;
+  align-items: stretch !important;
+}
+
+.hp-container .hp-card {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+  border-radius: 22px !important;
+}
+
+.hp-container .hp-card > img {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover !important;
+  flex-shrink: 0 !important;
+}
+
+.hp-container .hp-card-content {
+  width: 100% !important;
+  padding: 22px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+}
+
+.hp-container .hp-card-bottom {
+  width: 100% !important;
+  margin-top: auto !important;
+}
+
+.hp-container .hp-card-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+}
+
+@media (max-width: 900px) {
+  .hp-container .hp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .hp-container {
+    padding: 25px 16px !important;
+  }
+
+  .hp-container .hp-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+
+  .hp-container .hp-card > img {
+    height: 200px !important;
+  }
+}
+.view-all-itineraries {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 24px;
+  background: #d99b35;
+  color: #102f25;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+
+.view-all-itineraries:hover {
+  background: #f0b94f;
+  transform: translateY(-2px);
+}
+.package-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.package-meta span {
+  background: #eef5f0;
+  color: #164734;
+  padding: 9px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+

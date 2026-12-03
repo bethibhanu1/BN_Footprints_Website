@@ -1,0 +1,782 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Manali Kasol Amritsar Explorer | BN_FOOTPRINTS</title>
+
+<meta name="description" content="Explore Manali, Sissu, Solang Valley, Kullu, Kasol, Manikaran and Amritsar with BN_FOOTPRINTS. 7 Days 6 Nights package at ₹13,000 per person.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7f4;
+  color: #26352d;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #10382c;
+  color: white;
+  padding: 17px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* HERO */
+
+
+.hero {
+  min-height: 440px;
+  background:
+    linear-gradient(rgba(5,25,20,.48), rgba(5,25,20,.62)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Temple%20Amritsar%20Panorama.jpg?width=1800")
+    center/cover no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+
+.hero-tag {
+  border: 1px solid #ffffff90;
+  border-radius: 25px;
+  padding: 6px 17px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 5vw, 47px);
+  line-height: 1.2;
+  margin: 20px 0;
+  max-width: 950px;
+}
+
+.hero p {
+  max-width: 720px;
+  font-size: 16px;
+  color: #f0f4f0;
+}
+
+.hero-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.hero-details span {
+  background: #ffffff24;
+  border: 1px solid #ffffff70;
+  padding: 9px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.price {
+  color: #ffdf83;
+  font-size: 39px;
+  font-weight: 800;
+}
+
+.price small {
+  color: white;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* MAIN CONTENT */
+
+.container {
+  width: min(1100px, 92%);
+  margin: 35px auto;
+}
+
+.section-title {
+  font-size: 25px;
+  color: #174432;
+  margin-bottom: 18px;
+}
+
+.route-box,
+.day-card,
+.info-card {
+  background: white;
+  border: 1px solid #e5eae5;
+  border-radius: 13px;
+  padding: 23px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.035);
+}
+
+.route-text {
+  font-weight: 600;
+  color: #52645a;
+}
+
+/* DAY CARDS */
+
+.day-number {
+  display: inline-block;
+  background: #e5f2e8;
+  color: #20583c;
+  border-radius: 20px;
+  padding: 4px 13px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.day-card h3 {
+  color: #174432;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.day-card ul,
+.info-card ul {
+  padding-left: 22px;
+}
+
+.day-card li,
+.info-card li {
+  margin: 7px 0;
+  color: #536158;
+}
+
+.day-meta {
+  margin-top: 17px;
+  padding: 14px;
+  background: #f0f6f0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.day-meta strong {
+  color: #174432;
+}
+
+.activity-note {
+  margin-top: 13px;
+  background: #fff6df;
+  padding: 12px;
+  border-left: 4px solid #d6a33d;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+/* INCLUSIONS */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 18px;
+}
+
+.info-card h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.inclusions h3 {
+  color: #267044;
+}
+
+.exclusions h3 {
+  color: #a62c2c;
+}
+
+.meal-plan {
+  background: #eaf3ec;
+  border-radius: 12px;
+  padding: 22px;
+  margin-top: 25px;
+}
+
+.meal-plan h3 {
+  color: #174432;
+  margin-bottom: 10px;
+}
+
+/* BOOKING */
+
+.booking {
+  background: #10382c;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 15px;
+  margin: 35px 0;
+}
+
+.booking h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.booking p {
+  color: #dce9df;
+  margin-bottom: 15px;
+}
+
+.booking-price {
+  color: #ffdf83;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 15px 0 22px;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  background: #ffda7d;
+  color: #173d2e;
+  padding: 13px 27px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+/* NOTES */
+
+.important-notes {
+  background: #fff6df;
+  border-left: 4px solid #d6a33d;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #102b25;
+  color: #dce9df;
+  text-align: center;
+  padding: 27px 15px;
+  font-size: 13px;
+}
+
+footer h3 {
+  color: white;
+  font-size: 21px;
+  margin-bottom: 5px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:650px) {
+
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  .navbar a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 390px;
+    padding: 45px 15px;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero-details {
+    gap: 8px;
+  }
+
+  .hero-details span {
+    font-size: 11px;
+    padding: 7px 10px;
+  }
+
+  .price {
+    font-size: 32px;
+  }
+
+  .container {
+    width: 92%;
+    margin: 25px auto;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .route-box,
+  .day-card,
+  .info-card {
+    padding: 17px;
+  }
+
+  .day-card h3 {
+    font-size: 18px;
+  }
+
+  .day-card li,
+  .info-card li {
+    font-size: 14px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking h2 {
+    font-size: 23px;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+  <div class="brand">BN_FOOTPRINTS</div>
+  <a href="states/himachal-pradesh.html">← Back to Packages</a>
+</nav>
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+
+  <span class="hero-tag">EXPLORE THE HIMALAYAS & PUNJAB</span>
+
+  <h1>Manali – Kasol – Amritsar Explorer</h1>
+
+  <p>
+    Experience the beauty of Himachal Pradesh and Punjab with
+    breathtaking mountain views, adventure activities,
+    riverside camping and unforgettable memories.
+  </p>
+
+  <div class="hero-details">
+    <span>7 Days / 6 Nights</span>
+    <span>Hotel & Camp Stay</span>
+    <span>9 KM River Rafting</span>
+  </div>
+
+  <div class="price">
+    ₹13,000/- <small>Per Person</small>
+  </div>
+
+</header>
+
+<main class="container">
+
+<!-- ROUTE -->
+
+<section class="route-box">
+
+  <h2 class="section-title">Travel Route</h2>
+
+  <p class="route-text">
+    New Delhi → Manali → Solang Valley → Atal Tunnel →
+    Sissu → Kullu → Kasol → Manikaran Sahib →
+    Amritsar → New Delhi
+  </p>
+
+</section>
+
+<!-- ITINERARY -->
+
+<h2 class="section-title">Detailed Day-Wise Itinerary</h2>
+
+<!-- DAY 1 -->
+
+<section class="day-card">
+
+  <span class="day-number">DAY 01</span>
+
+  <h3>Delhi to Manali – Overnight  Journey</h3>
+
+  <ul>
+    <li>Assemble at New Delhi Railway Station between 6:00 PM and 8:00 PM.</li>
+    <li>Board  towards Manali.</li>
+    <li>Begin your exciting journey through the highways of North India.</li>
+    <li>Enjoy the overnight journey towards the beautiful Himalayas.</li>
+  </ul>
+
+  <div class="day-meta">
+    <strong>Distance:</strong> Approximately 540–570 km<br>
+    <strong>Travel Time:</strong> 12–14 hours<br>
+    <strong>Meals:</strong> Dinner at your own expense during the journey<br>
+    <strong>Stay:</strong> Overnight  Journey
+  </div>
+
+</section>
+
+<!-- DAY 2 -->
+
+<section class="day-card">
+
+  <span class="day-number">DAY 02</span>
+
+  <h3>Manali Arrival & Local Sightseeing</h3>
+
+  <ul>
+    <li>Arrive in Manali in the morning and transfer to the hotel.</li>
+    <li>Freshen up and relax (early check-in subject to availability).</li>
+    <li>Visit the famous Hidimba Devi Temple surrounded by cedar forests.</li>
+    <li>Enjoy a peaceful walk through Van Vihar.</li>
+    <li>Visit Tibetan Monastery and experience its peaceful atmosphere.</li>
+    <li>Explore Mall Road for shopping, cafés and local food.</li>
+    <li>Return to the hotel for dinner.</li>
+    <li>Enjoy DJ music and a bonfire night at the hotel.</li>
+  </ul>
+
+  <div class="day-meta">
+    <strong>Local Sightseeing:</strong> Approximately 1–3 km between central attractions, depending on hotel location.<br>
+    <strong>Meals:</strong> Breakfast & Dinner<br>
+    <strong>Stay:</strong> Manali Hotel
+  </div>
+
+</section>
+
+<!-- DAY 3 -->
+
+<section class="day-card">
+
+  <span class="day-number">DAY 03</span>
+
+  <h3>Sissu Village – Atal Tunnel – Solang Valley</h3>
+
+  <ul>
+    <li>Wake up early and enjoy breakfast at the hotel.</li>
+    <li>Start the scenic excursion towards Solang Valley.</li>
+    <li>Visit Solang Valley, famous for breathtaking mountain views and adventure activities.</li>
+    <li>Continue towards the iconic Atal Tunnel, approximately 9.02 km long.</li>
+    <li>Cross the tunnel and enter the beautiful Lahaul Valley.</li>
+    <li>Explore Sissu Village, including Sissu Lake and Waterfall.</li>
+    <li>Enjoy photography and stunning Himalayan landscapes.</li>
+    <li>On the return journey, visit Vashisht Temple and natural hot springs if time permits.</li>
+    <li>Return to the Manali hotel by evening.</li>
+    <li>Enjoy dinner, DJ music and bonfire.</li>
+  </ul>
+
+  <div class="day-meta">
+    <strong>Manali to Solang Valley:</strong> Approximately 14 km<br>
+    <strong>Manali to Sissu:</strong> Approximately 38–41 km one way<br>
+    <strong>Atal Tunnel Length:</strong> Approximately 9.02 km<br>
+    <strong>Meals:</strong> Breakfast & Dinner<br>
+    <strong>Stay:</strong> Manali Hotel
+  </div>
+
+  <div class="activity-note">
+    Adventure activities such as skiing, zipline, paragliding,
+    hot air balloon and other activities are at additional cost.
+    Activities depend on weather and availability.
+  </div>
+
+</section>
+
+<!-- DAY 4 -->
+
+<section class="day-card">
+
+  <span class="day-number">DAY 04</span>
+
+  <h3>Manali – Kullu – Kasol | River Rafting Adventure</h3>
+
+  <ul>
+    <li>Wake up early and enjoy breakfast.</li>
+    <li>Check out from the Manali hotel.</li>
+    <li>Proceed towards Kullu and visit the famous Kullu Vaishno Devi Temple.</li>
+    <li>Experience the thrill of 9 KM River Rafting, included in the package.</li>
+    <li>Adventure lovers can enjoy paragliding at an additional cost.</li>
+    <li>Continue your journey towards the beautiful riverside village of Kasol.</li>
+    <li>Check in at the campsite and relax amidst the mountains.</li>
+    <li>Enjoy music, dance and a memorable bonfire evening.</li>
+    <li>Have dinner at the campsite.</li>
+  </ul>
+
+  <div class="day-meta">
+    <strong>Manali to Kullu:</strong> Approximately 40 km<br>
+    <strong>Kullu to Kasol:</strong> Approximately 40 km<br>
+    <strong>Total Route:</strong> Approximately 80 km<br>
+    <strong>Meals:</strong> Breakfast & Dinner<br>
+    <strong>Stay:</strong> Kasol Campsite
+  </div>
+
+  <div class="activity-note">
+    9 KM River Rafting is included in the package.
+    Paragliding is not included.
+  </div>
+
+</section>
+
+<!-- DAY 5 -->
+
+<section class="day-card">
+
+  <span class="day-number">DAY 05</span>
+
+  <h3>Kasol – Manikaran Sahib – Amritsar</h3>
+
+  <ul>
+    <li>Wake up and enjoy breakfast at the campsite.</li>
+    <li>Check out and explore the beautiful Parvati Valley.</li>
+    <li>Visit the sacred Manikaran Sahib Gurudwara.</li>
+    <li>Seek blessings at the ancient Shiv Temple.</li>
+    <li>Explore Kasol Market and enjoy café hopping.</li>
+    <li>Board the overnight bus towards Amritsar.</li>
+    <li>Enjoy the overnight journey through Punjab.</li>
+    <li>Dinner stop during the journey at your own expense.</li>
+  </ul>
+
+  <div class="day-meta">
+    <strong>Kasol to Manikaran Sahib:</strong> Approximately 4–5 km one way<br>
+    <strong>Kasol to Amritsar:</strong> Approximately 377 km<br>
+    <strong>Travel Time:</strong> Approximately 8–10 hours<br>
+    <strong>Meals:</strong> Breakfast<br>
+    <strong>Stay:</strong> Overnight  Journey
+  </div>
+
+</section>
+
+<!-- DAY 6 -->
+
+<section class="day-card">
+
+  <span class="day-number">DAY 06</span>
+
+  <h3>Amritsar Sightseeing – Return to Delhi</h3>
+
+  <ul>
+    <li>Arrive in Amritsar early in the morning.</li>
+    <li>Transfer to the hotel/day-use facility for freshening up, subject to availability.</li>
+    <li>Enjoy breakfast and get ready for sightseeing.</li>
+    <li>Visit the world-famous Golden Temple (Sri Harmandir Sahib).</li>
+    <li>Experience the sacred Langar, the community kitchen serving free meals.</li>
+    <li>Visit Jallianwala Bagh, a significant memorial in India's freedom struggle.</li>
+    <li>Explore the beautiful Durgiana Temple.</li>
+    <li>Enjoy shopping and exploring the local markets of Amritsar.</li>
+    <li>Proceed towards the historic Attari–Wagah Border.</li>
+    <li>Witness the famous Beating Retreat Ceremony, subject to the day's schedule and entry arrangements.</li>
+    <li>Board the overnight  towards New Delhi.</li>
+    <li>Dinner halt during the journey at your own expense.</li>
+  </ul>
+
+  <div class="day-meta">
+    <strong>Golden Temple to Jallianwala Bagh:</strong> Walking distance<br>
+    <strong>Golden Temple to Durgiana Temple:</strong> Approximately 2 km<br>
+    <strong>Amritsar to Attari–Wagah Border:</strong> Approximately 30–33 km one way<br>
+    <strong>Meals:</strong> Breakfast<br>
+    <strong>Stay:</strong> Overnight Journey
+  </div>
+
+  <div class="activity-note">
+    Wagah Border ceremony timings and entry arrangements are
+    subject to official schedules and local regulations.
+  </div>
+
+</section>
+
+<!-- DAY 7 -->
+
+<section class="day-card">
+
+  <span class="day-number">DAY 07</span>
+
+  <h3>Arrival at New Delhi – Trip Ends</h3>
+
+  <ul>
+    <li>Reach New Delhi in the morning.</li>
+    <li>Conclude your memorable Himalayan and Punjab group adventure.</li>
+    <li>Return home with unforgettable memories, new friendships and amazing photographs.</li>
+  </ul>
+
+  <div class="day-meta">
+    <strong>Amritsar to New Delhi:</strong> Approximately 450 km<br>
+    <strong>Travel Time:</strong> Approximately 8–10 hours by road, depending on traffic.<br>
+    <strong>Trip Ends:</strong> New Delhi
+  </div>
+
+</section>
+
+<!-- MEAL PLAN -->
+
+<h2 class="section-title">Meal Plan</h2>
+
+<section class="meal-plan">
+
+  <h3>Meals Included in Package</h3>
+
+  <p><strong>5 Breakfasts + 3 Dinners = 8 Meals</strong></p>
+
+  <p>Day 2 – Breakfast & Dinner</p>
+  <p>Day 3 – Breakfast & Dinner</p>
+  <p>Day 4 – Breakfast & Dinner</p>
+  <p>Day 5 – Breakfast</p>
+  <p>Day 6 – Breakfast</p>
+
+  <p style="margin-top:10px">
+    Lunches and dinners during overnight  journeys
+    are at your own expense.
+  </p>
+
+</section>
+
+<!-- INCLUSIONS AND EXCLUSIONS -->
+
+<h2 class="section-title" style="margin-top:35px">
+  Package Inclusions & Exclusions
+</h2>
+
+<div class="info-grid">
+
+  <section class="info-card inclusions">
+
+    <h3>✓ Package Inclusions</h3>
+
+    <ul>
+      <li>Tempo Traveller for local sightseeing and transfers as per itinerary.</li>
+      <li>Hotel accommodation in Manali on a sharing basis.</li>
+      <li>One night camping at Kasol.</li>
+      <li>Amritsar hotel/day-use facility as confirmed in the package.</li>
+      <li>5 Breakfasts and 3 Dinners as per itinerary.</li>
+      <li>9 KM River Rafting in Kullu.</li>
+      <li>DJ music and bonfire for 3 nights.</li>
+      <li>All sightseeing mentioned in the itinerary.</li>
+      <li>Tour Captain (minimum 10 participants required).</li>
+      <li>Hygienic campsite.</li>
+      <li>24×7 trip assistance.</li>
+      <li>First Aid Kit.</li>
+      <li>Memories for a lifetime!</li>
+    </ul>
+
+  </section>
+
+  <section class="info-card exclusions">
+
+    <h3>✕ Package Exclusions</h3>
+
+    <ul>
+      <li>Anything not specifically mentioned under inclusions.</li>
+      <li>Lunch throughout the trip.</li>
+      <li>Dinner during overnight journeys.</li>
+      <li>Paragliding, skiing, zipline and other paid adventure activities.</li>
+      <li>Snow suits and winter activity equipment.</li>
+      <li>Entry tickets and personal expenses.</li>
+      <li>Room heaters at hotels or camps.</li>
+      <li>Additional 4×4 vehicles required for sightseeing or transfers.</li>
+      <li>Any cost incurred due to emergencies or natural calamities.</li>
+      <li>Additional expenses arising from itinerary changes.</li>
+      <li>Extra meals not mentioned in the confirmed meal plan.</li>
+    </ul>
+
+  </section>
+
+</div>
+
+<!-- IMPORTANT NOTES -->
+
+<section class="important-notes">
+
+  <h3>Important Travel Notes</h3>
+
+  <ul>
+    <li>All distances and travel durations are approximate and may vary depending on traffic, weather and road conditions.</li>
+    <li>Sissu and Atal Tunnel sightseeing is subject to road and weather conditions.</li>
+    <li>Adventure activities are subject to availability and local safety regulations.</li>
+    <li>Wagah Border ceremony timings and entry arrangements may change.</li>
+    <li>Early hotel check-in is subject to availability.</li>
+    <li>Amritsar hotel/day-use facility must be confirmed before departure.</li>
+    <li>Carry valid government photo identification throughout the journey.</li>
+  </ul>
+
+</section>
+
+<!-- BOOKING SECTION -->
+
+<section class="booking">
+
+  <h2>Ready for Your Next Adventure?</h2>
+
+  <p>
+    Explore the Himalayas and Punjab with
+    BN_FOOTPRINTS.
+  </p>
+
+  <div class="booking-price">
+    ₹13,000/- Per Person
+  </div>
+
+  <a class="whatsapp-btn"
+     href="https://wa.me/?text=Hi%20BN_FOOTPRINTS%2C%20I%20am%20interested%20in%20the%20Manali%20Kasol%20Amritsar%20package%20for%20Rs.%2013000."
+     target="_blank"
+     rel="noopener noreferrer">
+    Enquire Now on WhatsApp
+  </a>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h3>BN_FOOTPRINTS</h3>
+
+  <p>Travel More • Explore More • Create Memories</p>
+
+  <p>Thank you for travelling with BN_FOOTPRINTS!</p>
+
+  <p style="margin-top:10px">
+    © 2026 BN_FOOTPRINTS. All Rights Reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>

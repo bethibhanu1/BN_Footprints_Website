@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b25">
+  <title>Shimla Manali Kasol Package | BN_FOOTPRINTS</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7f5;
+      color: #26332e;
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; }
+
+    .navbar {
+      background: #102b25;
+      color: white;
+      padding: 17px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand {
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .nav-link {
+      color: white;
+      font-size: 14px;
+    }
+
+    .hero {
+      background-image:
+        linear-gradient(rgba(0,20,15,.38),rgba(0,20,15,.50)),
+        url("https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=2000&q=85");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      width: 100%;
+      min-height: 330px;
+      padding: 65px 20px;
+      text-align: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      border: 1px solid rgba(255,255,255,.7);
+      border-radius: 30px;
+      padding: 5px 16px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+      color: white;
+      background: rgba(255,255,255,.1);
+    }
+
+    .hero h1 {
+      color: white;
+      font-size: clamp(28px,5vw,48px);
+      line-height: 1.2;
+      margin: 15px auto;
+      text-shadow: 0 3px 12px rgba(0,0,0,.4);
+    }
+
+    .hero p {
+      color: #f0f5f1;
+      max-width: 650px;
+      margin: auto;
+      font-size: 16px;
+    }
+
+    .hero-details {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .hero-details span {
+      background: rgba(255,255,255,.16);
+      border: 1px solid rgba(255,255,255,.35);
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      color: white;
+      backdrop-filter: blur(5px);
+    }
+
+    .price {
+      margin-top: 25px;
+      font-size: 36px;
+      font-weight: 800;
+      color: #ffe29a;
+    }
+
+    .price small {
+      font-size: 14px;
+      font-weight: 400;
+      color: white;
+    }
+
+    .container {
+      width: min(1100px,90%);
+      margin: 40px auto;
+    }
+
+    .section-title {
+      font-size: 25px;
+      color: #173d30;
+      margin-bottom: 20px;
+    }
+
+    .route-box {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      border: 1px solid #e2e9e3;
+      margin-bottom: 35px;
+    }
+
+    .route-box p {
+      color: #53635a;
+      font-weight: 600;
+    }
+
+    .travel-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0 16px;
+    }
+
+    .travel-meta span {
+      display: inline-block;
+      background: #edf5ef;
+      color: #24533d;
+      border: 1px solid #d7e8da;
+      border-radius: 7px;
+      padding: 7px 11px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .day-card {
+      background: white;
+      border: 1px solid #e3e9e4;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(0,0,0,.035);
+    }
+
+    .day-label {
+      display: inline-block;
+      background: #e7f2e9;
+      color: #246044;
+      padding: 5px 13px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .day-card h3 {
+      color: #173d30;
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .day-card ul { padding-left: 21px; }
+
+    .day-card li {
+      padding: 3px 0;
+      color: #536158;
+    }
+
+    .note {
+      background: #fff7e5;
+      border-left: 4px solid #d7a53c;
+      padding: 12px 15px;
+      margin-top: 15px;
+      border-radius: 5px;
+      color: #73571d;
+      font-size: 14px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .info-card {
+      background: white;
+      border: 1px solid #e3e9e4;
+      border-radius: 12px;
+      padding: 23px;
+    }
+
+    .info-card h3 {
+      color: #173d30;
+      margin-bottom: 14px;
+      font-size: 20px;
+    }
+
+    .info-card ul { padding-left: 20px; }
+
+    .info-card li {
+      margin-bottom: 7px;
+      color: #536158;
+    }
+
+    .meal-box {
+      background: #edf5ef;
+      padding: 22px;
+      border-radius: 12px;
+      margin-top: 25px;
+    }
+
+    .meal-box h3 {
+      color: #173d30;
+      margin-bottom: 10px;
+    }
+
+    .booking {
+      background: #173d30;
+      color: white;
+      text-align: center;
+      padding: 38px 20px;
+      border-radius: 14px;
+      margin: 40px 0;
+    }
+
+    .booking h2 {
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+
+    .booking p {
+      color: #dce9df;
+      margin-bottom: 20px;
+    }
+
+    .booking-btn {
+      display: inline-block;
+      background: #f1c66e;
+      color: #173d30;
+      padding: 12px 25px;
+      border-radius: 7px;
+      font-weight: 800;
+    }
+
+    footer {
+      background: #102b25;
+      color: #dce9df;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 13px;
+    }
+
+    @media (max-width:650px) {
+      .navbar { padding: 15px 5%; }
+      .brand { font-size: 19px; }
+
+      .hero {
+        min-height: 420px;
+        padding: 45px 14px 35px;
+      }
+
+      .hero-tag {
+        font-size: 11px;
+        padding: 6px 13px;
+        margin-bottom: 12px;
+      }
+
+      .hero h1 {
+        font-size: 27px;
+        line-height: 1.2;
+        max-width: 360px;
+        margin: 10px auto;
+      }
+
+      .hero p {
+        font-size: 13px;
+        line-height: 1.6;
+        max-width: 340px;
+        margin: 10px auto;
+      }
+
+      .hero-details {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin: 17px auto;
+      }
+
+      .hero-details span {
+        font-size: 12px;
+        padding: 8px 13px;
+      }
+
+      .price {
+        font-size: 29px;
+        margin: 15px auto 0;
+      }
+
+      .price small { font-size: 12px; }
+
+      .container {
+        width: 92%;
+        margin: 28px auto;
+      }
+
+      .day-card { padding: 19px; }
+      .day-card h3 { font-size: 18px; }
+      .info-grid { grid-template-columns: 1fr; }
+      .section-title { font-size: 22px; }
+    }
+
+    @media (max-width:380px) {
+      .hero {
+        min-height: 380px;
+        padding: 35px 10px;
+      }
+
+      .hero h1 { font-size: 23px; }
+      .hero p { font-size: 12px; }
+      .price { font-size: 26px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="brand">BN_FOOTPRINTS</div>
+  <a href="states/himachal-pradesh.html" class="nav-link">
+    ← Back to Packages
+  </a>
+</nav>
+
+<header class="hero">
+  <div class="hero-tag">EXPLORE THE HIMALAYAS</div>
+
+  <h1>Shimla, Manali & Kasol Explorer</h1>
+
+  <p>
+    Experience the beauty of Himachal Pradesh with mountain views,
+    adventure activities, riverside camping and unforgettable memories.
+  </p>
+
+  <div class="hero-details">
+    <span>7 Days / 6 Nights (Including Transit)</span>
+    <span>4 Hotel & Camp Nights</span>
+    <span>Delhi to Delhi</span>
+  </div>
+
+  <div class="price">
+    ₹13,500/- <small>Per Person</small>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="route-box">
+    <h2 class="section-title">Travel Route</h2>
+    <p>
+      New Delhi → Manali → Sissu → Atal Tunnel → Solang Valley →
+      Kullu → Kasol → Manikaran → Shimla → New Delhi
+    </p>
+
+    <div class="travel-meta">
+      <span>Delhi → Manali: 540–550 km | 12–14 hrs</span>
+      <span>Manali → Kasol: approx. 75–80 km | 2.5–3.5 hrs</span>
+      <span>Kasol → Shimla: approx. 220–230 km | 7–9 hrs</span>
+      <span>Shimla → Delhi: approx. 350–370 km | 8–10 hrs</span>
+    </div>
+
+    <p class="note">
+      All distances and journey times are approximate. Actual travel may
+      vary with traffic, weather, road conditions and sightseeing stops.
+    </p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Detailed Day-Wise Itinerary</h2>
+
+    <article class="day-card">
+      <span class="day-label">DAY 01</span>
+      <h3>New Delhi to Manali – Overnight Journey</h3>
+
+      <div class="travel-meta">
+        <span>Distance: approx. 540–550 km</span>
+        <span>Journey Time: 12–14 hours by Volvo</span>
+      </div>
+
+      <ul>
+        <li>Pickup from New Delhi Railway Station between 6:00 PM – 8:00 PM.</li>
+        <li>Board towards Manali.</li>
+        <li>Enjoy the overnight journey through the mountains.</li>
+        <li>Mid-way dinner halt at your own expense.</li>
+      </ul>
+    </article>
+
+    <article class="day-card">
+      <span class="day-label">DAY 02</span>
+      <h3>Arrival at Manali – Local Sightseeing</h3>
+
+      <div class="travel-meta">
+        <span>Local travel: approx. 5–10 km total</span>
+        <span>Travel Time: 2–4 hours, depending on stops and traffic</span>
+      </div>
+
+      <ul>
+        <li>Reach Manali in the morning.</li>
+        <li>Hotel check-in and freshen up.</li>
+        <li>Visit Hidimba Devi Temple.</li>
+        <li>Explore Van Vihar.</li>
+        <li>Visit Tibetan Monastery.</li>
+        <li>Enjoy shopping and exploring at Mall Road.</li>
+        <li>Return to the hotel.</li>
+        <li>Dinner, bonfire and DJ night.</li>
+      </ul>
+
+      <div class="note">
+        Overnight stay at Manali. Early check-in is subject to hotel availability.
+      </div>
+    </article>
+
+    <article class="day-card">
+      <span class="day-label">DAY 03</span>
+      <h3>Sissu – Atal Tunnel – Solang Valley</h3>
+
+      <div class="travel-meta">
+        <span>Manali → Solang Valley: approx. 14 km | 30–45 min</span>
+        <span>Manali → Sissu via Atal Tunnel: approx. 40 km | 1.5–2 hrs one way</span>
+        <span>Atal Tunnel length: approx. 9.02 km</span>
+      </div>
+
+      <ul>
+        <li>Wake up early in the morning and have breakfast.</li>
+        <li>Start towards beautiful Sissu Village.</li>
+        <li>Explore Sissu Lake and Sissu Waterfall.</li>
+        <li>Drive through the Atal Tunnel.</li>
+        <li>Proceed towards Solang Valley.</li>
+        <li>Enjoy adventure activities such as zipline, yak riding, hot air balloon, paragliding and skiing.</li>
+        <li>Visit Vashisht Temple and hot springs, if time permits.</li>
+        <li>Return to the Manali hotel by evening.</li>
+        <li>Dinner, DJ night and bonfire.</li>
+      </ul>
+
+      <div class="note">
+        Adventure activities, snow suits and activity charges are extra.
+        Overnight stay at Manali.
+      </div>
+    </article>
+
+    <article class="day-card">
+      <span class="day-label">DAY 04</span>
+      <h3>Manali – Kullu – Kasol Camping</h3>
+
+      <div class="travel-meta">
+        <span>Manali → Kullu: approx. 40 km | 1–1.5 hrs</span>
+        <span>Kullu → Kasol: approx. 40 km | 1.5–2 hrs</span>
+        <span>Total: approx. 80 km | 3–4 hrs, excluding activity stops</span>
+      </div>
+
+      <ul>
+        <li>Wake up early and have breakfast.</li>
+        <li>Check out from the Manali hotel.</li>
+        <li>Enjoy 9 KM river rafting in Kullu – included in the package.</li>
+        <li>Paragliding can be enjoyed at an additional cost.</li>
+        <li>Proceed towards Kasol.</li>
+        <li>Check in at the campsite.</li>
+        <li>Enjoy music, dance and bonfire.</li>
+        <li>Dinner at the campsite.</li>
+      </ul>
+
+      <div class="note">Overnight stay at Kasol campsite.</div>
+    </article>
+
+    <article class="day-card">
+      <span class="day-label">DAY 05</span>
+      <h3>Kasol – Manikaran – Shimla</h3>
+
+      <div class="travel-meta">
+        <span>Kasol → Manikaran: approx. 4–5 km | 15–20 min one way</span>
+        <span>Kasol → Shimla: approx. 220–230 km | 7–9 hrs</span>
+      </div>
+
+      <ul>
+        <li>Wake up and have breakfast.</li>
+        <li>Check out from the campsite.</li>
+        <li>Visit Manikaran Sahib Gurudwara.</li>
+        <li>Visit Shiv Temple.</li>
+        <li>Explore Kasol Market and enjoy café hopping.</li>
+        <li>Start the journey towards Shimla.</li>
+        <li>Continue the scenic drive to Shimla; allow approximately 7–9 hours, including traffic and breaks.</li>
+        <li>Hotel check-in and dinner.</li>
+      </ul>
+
+      <div class="note">Overnight stay at Shimla.</div>
+    </article>
+
+    <article class="day-card">
+      <span class="day-label">DAY 06</span>
+      <h3>Shimla Sightseeing – Return to Delhi</h3>
+
+      <div class="travel-meta">
+        <span>Shimla → Kufri: approx. 16–20 km | 45–60 min one way</span>
+        <span>Shimla → Delhi: approx. 350–370 km | 8–10 hrs by Volvo</span>
+      </div>
+
+      <ul>
+        <li>Wake up and have breakfast.</li>
+        <li>Check out from the hotel.</li>
+        <li>Visit Kufri.</li>
+        <li>Visit Jakhoo Temple.</li>
+        <li>Return to Shimla town.</li>
+        <li>Explore Christ Church and Mall Road.</li>
+        <li>By evening, board towards Delhi.</li>
+        <li>Mid-way dinner halt at your own expense.</li>
+      </ul>
+    </article>
+
+    <article class="day-card">
+      <span class="day-label">DAY 07</span>
+      <h3>Arrival at New Delhi – Trip Ends</h3>
+
+      <ul>
+        <li>Reach New Delhi in the morning.</li>
+        <li>Trip concludes with beautiful memories.</li>
+        <li>Thank you for travelling with BN_FOOTPRINTS!</li>
+      </ul>
+    </article>
+  </section>
+
+  <section>
+    <h2 class="section-title">Package Inclusions & Exclusions</h2>
+
+    <div class="info-grid">
+
+      <div class="info-card">
+        <h3>✓ Package Inclusions</h3>
+        <ul>
+          <li>Tempo Traveller for local sightseeing.</li>
+          <li>Accommodation in hotels and campsite on sharing basis.</li>
+          <li>4 Breakfasts and 4 Dinners.</li>
+          <li>9 KM river rafting in Kullu.</li>
+          <li>Music and bonfire for 3 nights.</li>
+          <li>One night camping at Kasol.</li>
+          <li>Hygienic campsite.</li>
+          <li>All sightseeing mentioned in the itinerary.</li>
+          <li>Tour Captain (minimum 10 participants required).</li>
+          <li>24×7 assistance.</li>
+          <li>Memories for a lifetime!</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h3>✕ Package Exclusions</h3>
+        <ul>
+          <li>Anything not mentioned under inclusions.</li>
+          <li>Lunch throughout the trip.</li>
+          <li>Dinner during Day 1 and Day 6 journeys.</li>
+          <li>Entry tickets for sightseeing places.</li>
+          <li>Adventure activities and snow suits.</li>
+          <li>Room heaters at hotels or camps.</li>
+          <li>Any additional 4×4 vehicle for sightseeing or transfers.</li>
+          <li>Emergency or calamity-related expenses.</li>
+          <li>Any additional cost due to changes in the itinerary.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="meal-box">
+    <h3>Meal Plan</h3>
+    <p><strong>Included:</strong> 4 Breakfasts + 4 Dinners (8 Meals)</p>
+    <p><strong>Day 2:</strong> Dinner</p>
+    <p><strong>Day 3:</strong> Breakfast + Dinner</p>
+    <p><strong>Day 4:</strong> Breakfast + Dinner</p>
+    <p><strong>Day 5:</strong> Breakfast + Dinner</p>
+    <p><strong>Day 6:</strong> Breakfast</p>
+    <p><strong>Not Included:</strong> Day 1 and Day 6 dinner stops, all lunches and any other meals not listed above.</p>
+  </section>
+
+  <section class="booking">
+    <h2>Ready for Your Himachal Adventure?</h2>
+
+    <p>
+      Join BN_FOOTPRINTS and explore Shimla, Manali and Kasol
+      with an unforgettable group travel experience.
+    </p>
+
+    <h2>₹13,500/- Per Person</h2>
+    <br>
+
+    <a
+      class="booking-btn"
+      href="https://wa.me/?text=Hi%20BN_FOOTPRINTS%2C%20I%20am%20interested%20in%20the%20Shimla%20Manali%20Kasol%20package%20for%20Rs.%2013500."
+      target="_blank"
+      rel="noopener noreferrer">
+      Enquire on WhatsApp
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>BN_FOOTPRINTS</strong></p>
+  <p>Travel More • Explore More • Create Memories</p>
+  <p>© 2026 BN_FOOTPRINTS. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
