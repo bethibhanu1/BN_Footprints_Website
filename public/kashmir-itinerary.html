@@ -1,0 +1,721 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kashmir 8 Days 5 Nights Itinerary | BN_FOOTPRINTS</title>
+<meta name="description" content="Explore Srinagar, Pahalgam, Yusmarg, Doodhpathri, Sonmarg and Gulmarg with BN_FOOTPRINTS.">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8f5;
+  color: #262b27;
+}
+
+.hero {
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 55px 20px;
+  color: white;
+  background:
+    linear-gradient(rgba(0,0,0,.38), rgba(0,0,0,.68)),
+    url("https://images.unsplash.com/photo-1595815771614-ade9d652a65d?fit=max&fm=jpg&w=1600")
+    center / cover no-repeat;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 0 0 12px;
+}
+
+.hero h2 {
+  font-size: clamp(20px, 4vw, 29px);
+  margin: 15px 0;
+}
+
+.hero p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.hero-brand {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 35px 18px 65px;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #176b4a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.section-title {
+  text-align: center;
+  color: #176b4a;
+  font-size: 29px;
+  margin: 15px 0 28px;
+}
+
+.intro {
+  background: white;
+  padding: 22px;
+  border-radius: 13px;
+  border: 1px solid #e2eae3;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.day-card {
+  background: white;
+  border-radius: 14px;
+  padding: 23px;
+  border: 1px solid #e3e9e3;
+  box-shadow: 0 4px 13px rgba(0,0,0,.05);
+}
+
+.day-number {
+  display: inline-block;
+  background: #176b4a;
+  color: white;
+  padding: 7px 13px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.day-card h3 {
+  color: #176b4a;
+  font-size: 20px;
+  margin: 0 0 15px;
+  line-height: 1.4;
+}
+
+.day-card h4 {
+  color: #8a5420;
+  margin: 16px 0 8px;
+}
+
+.day-card ul {
+  padding-left: 21px;
+  margin: 0;
+}
+
+.day-card li {
+  font-size: 14px;
+  line-height: 1.75;
+  margin: 5px 0;
+}
+
+.meal-stay {
+  background: #eef6ef;
+  border-radius: 8px;
+  padding: 13px;
+  margin-top: 17px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.meal-stay strong {
+  color: #176b4a;
+}
+
+.transfer-box {
+  background: #fff4df;
+  border-left: 4px solid #c58a32;
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.section-box {
+  background: white;
+  border: 1px solid #e3e9e3;
+  border-radius: 14px;
+  padding: 24px;
+  margin-top: 28px;
+}
+
+.section-box h3 {
+  color: #176b4a;
+  margin-top: 0;
+  font-size: 21px;
+}
+
+.section-box ul {
+  padding-left: 22px;
+  margin-bottom: 0;
+}
+
+.section-box li {
+  line-height: 1.8;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.price-table th,
+.price-table td {
+  text-align: left;
+  padding: 14px 12px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.price-table th {
+  background: #eef6ef;
+  color: #176b4a;
+}
+
+.price-table td:last-child {
+  color: #176b4a;
+  font-weight: bold;
+}
+
+.gst-note {
+  background: #fff4df;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 15px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.important-note {
+  background: #fff4df;
+  border-left: 4px solid #c58a32;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 25px;
+  line-height: 1.7;
+}
+
+.important-note li {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.booking {
+  text-align: center;
+  background: #123e31;
+  color: white;
+  padding: 35px 20px;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+.booking h2 {
+  margin-top: 0;
+}
+
+.booking p {
+  line-height: 1.6;
+}
+
+.booking a {
+  display: inline-block;
+  background: #25a45a;
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.booking a:hover {
+  background: #168044;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 13px;
+}
+
+@media(max-width: 750px) {
+  .days {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 290px;
+  }
+
+  .container {
+    padding: 25px 14px 45px;
+  }
+
+  .day-card {
+    padding: 19px;
+  }
+
+  .price-table th,
+  .price-table td {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+  <div>
+    <h1>BN_FOOTPRINTS</h1>
+
+    <p class="hero-brand">TRAVEL | EXPLORE | CREATE MEMORIES</p>
+
+    <h2>Kashmir Winter Escape</h2>
+
+    <p>8 Days / 5 Nights | Winter Special</p>
+
+    <p>Srinagar • Pahalgam • Yusmarg • Sonmarg • Gulmarg</p>
+  </div>
+</header>
+
+
+<main class="container">
+
+<a href="/states/jammu-kashmir.html" class="back">
+  ← Back to Kashmir Packages
+</a>
+
+<h2 class="section-title">Complete Day-Wise Itinerary</h2>
+
+
+<!-- PACKAGE INTRO -->
+
+<section class="intro">
+  <strong>Experience the Paradise on Earth with BN_FOOTPRINTS!</strong>
+
+  <p>
+    Discover the beautiful valleys, snow-covered mountains,
+    peaceful lakes and scenic landscapes of Kashmir.
+    Explore Srinagar, Pahalgam, Yusmarg or Doodhpathri,
+    Sonmarg and Gulmarg in this memorable winter journey.
+  </p>
+
+  <strong>Duration: 8 Days / 5 Nights</strong>
+  <br>
+  <strong>Starting Point: Srinagar</strong>
+</section>
+
+
+<!-- DELHI TRANSFER NOTE -->
+
+<section class="transfer-box">
+  <h3>Delhi to Delhi Package – Departure Information</h3>
+
+  <ul>
+    <li>Report at ISBT Kashmiri Gate, Delhi between 3:00 PM – 6:00 PM.</li>
+    <li>Board your AC Sleeper bus to Srinagar.</li>
+    <li>Approximate bus journey: 19 hours.</li>
+    <li>Mid-way halt for Dinner and Breakfast at your own expense.</li>
+    <li>Relax and enjoy the overnight journey towards Srinagar.</li>
+  </ul>
+
+  <p>
+    <strong>Note:</strong> Delhi to Srinagar and return bus tickets
+    are not included in the Ex-Srinagar package.
+  </p>
+</section>
+
+
+<div class="days">
+
+  <!-- DAY 1 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 01</span>
+
+    <h3>Arrival Srinagar – Houseboat Stay</h3>
+
+    <ul>
+      <li>Morning / Afternoon arrival at Srinagar.</li>
+      <li>Transfer to the houseboat.</li>
+      <li>Check in and freshen up.</li>
+      <li>Enjoy a relaxing 1-hour Shikara ride on Dal Lake, time permitting.</li>
+      <li>Visit Shankaracharya Temple.</li>
+      <li>Explore the local market.</li>
+      <li>Enjoy the peaceful houseboat experience.</li>
+      <li>Dinner and overnight stay in Srinagar Houseboat.</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Meals:</strong> Dinner
+      <br>
+      <strong>Stay:</strong> Houseboat – Srinagar
+    </div>
+
+  </section>
+
+
+  <!-- DAY 2 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 02</span>
+
+    <h3>Srinagar to Pahalgam – ABC Valley</h3>
+
+    <ul>
+      <li>After breakfast, check out from the houseboat.</li>
+      <li>Proceed towards Pahalgam.</li>
+      <li>En route visit Saffron Fields.</li>
+      <li>Explore Apple Orchards.</li>
+      <li>Visit Bat Factories.</li>
+      <li>After reaching Pahalgam, explore Aru Valley.</li>
+      <li>Visit Betaab Valley, a popular Bollywood filming location.</li>
+      <li>Visit Chandanwari, subject to weather conditions.</li>
+      <li>Return to the hotel.</li>
+      <li>Dinner and overnight stay in Pahalgam.</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Meals:</strong> Breakfast & Dinner
+      <br>
+      <strong>Stay:</strong> Hotel – Pahalgam
+    </div>
+
+  </section>
+
+
+  <!-- DAY 3 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 03</span>
+
+    <h3>Pahalgam to Yusmarg / Doodhpathri – Srinagar</h3>
+
+    <ul>
+      <li>After breakfast, check out from the hotel.</li>
+      <li>Drive towards Yusmarg, meaning Meadow of Jesus.</li>
+      <li>Explore peaceful alpine meadows surrounded by pine forests.</li>
+      <li>Visit the scenic Doodganga River.</li>
+      <li>Trek to Nilnag Lake – approximately 4 km, 1–2 hours.</li>
+      <li>Alternatively, explore Sang-e-Safed Valley.</li>
+      <li>Optional pony rides are available at additional cost.</li>
+      <li>If Yusmarg is closed, visit Doodhpathri, subject to accessibility.</li>
+      <li>Explore Shaliganga River and surrounding meadows.</li>
+      <li>Drive back to Srinagar by evening.</li>
+      <li>Dinner and overnight stay in Srinagar.</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Meals:</strong> Breakfast & Dinner
+      <br>
+      <strong>Stay:</strong> Hotel – Srinagar
+    </div>
+
+  </section>
+
+
+  <!-- DAY 4 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 04</span>
+
+    <h3>Srinagar to Sonmarg and Back</h3>
+
+    <ul>
+      <li>After breakfast, proceed towards Sonmarg – the Meadow of Gold.</li>
+      <li>Visit Thajiwas Glacier.</li>
+      <li>Pony ride at Thajiwas Glacier is optional and not included.</li>
+      <li>Explore the scenic Sindh River.</li>
+      <li>Alternatively, visit Zojila Pass, Baltal Valley and Zero Point by Union Taxi.</li>
+      <li>Alternative sightseeing is subject to weather conditions.</li>
+      <li>Return to Srinagar.</li>
+      <li>Dinner and overnight stay at the hotel.</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Meals:</strong> Breakfast & Dinner
+      <br>
+      <strong>Stay:</strong> Hotel – Srinagar
+    </div>
+
+  </section>
+
+
+  <!-- DAY 5 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 05</span>
+
+    <h3>Srinagar to Gulmarg and Back</h3>
+
+    <ul>
+      <li>After breakfast, proceed towards Gulmarg.</li>
+      <li>Explore the snow-covered landscapes and mountain views.</li>
+      <li>Experience the famous Gondola Cable Car Ride.</li>
+      <li>Gondola tickets must be booked in advance and are not included.</li>
+      <li>Enjoy snow activities on your own.</li>
+      <li>If time permits, visit Drung Waterfall by Union Taxi.</li>
+      <li>Return to Srinagar hotel.</li>
+      <li>Dinner and overnight stay.</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Meals:</strong> Breakfast & Dinner
+      <br>
+      <strong>Stay:</strong> Hotel – Srinagar
+    </div>
+
+  </section>
+
+
+  <!-- DAY 6 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 06</span>
+
+    <h3>Departure from Srinagar</h3>
+
+    <ul>
+      <li>Enjoy breakfast at the hotel.</li>
+      <li>Check out from the hotel.</li>
+      <li>Transfer to Srinagar Bus Stand.</li>
+      <li>In the afternoon, board the overnight Volvo back to Delhi for the Delhi to Delhi package.</li>
+      <li>For Ex-Srinagar travellers, transfer to the airport as per travel plan.</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Meals:</strong> Breakfast
+      <br>
+      <strong>Stay:</strong> Overnight bus journey for Delhi package
+    </div>
+
+  </section>
+
+
+  <!-- DAY 7 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 07</span>
+
+    <h3>Return Journey to Delhi</h3>
+
+    <ul>
+      <li>Continue your overnight AC Volvo journey from Srinagar to Delhi.</li>
+      <li>Enjoy the scenic journey back.</li>
+      <li>Mid-way halts during the journey as required.</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Meals:</strong> At your own expense during bus journey
+      <br>
+      <strong>Stay:</strong> Overnight AC Sleeper Bus
+    </div>
+
+  </section>
+
+
+  <!-- DAY 8 -->
+
+  <section class="day-card">
+
+    <span class="day-number">DAY 08</span>
+
+    <h3>New Delhi Arrival</h3>
+
+    <ul>
+      <li>Reach Delhi in the morning.</li>
+      <li>End of your unforgettable Kashmir journey.</li>
+      <li>Return home with wonderful memories, stories and photographs.</li>
+      <li>Thank you for travelling with BN_FOOTPRINTS!</li>
+    </ul>
+
+    <div class="meal-stay">
+      <strong>Journey:</strong> Delhi arrival
+      <br>
+      <strong>Stay:</strong> Tour ends
+    </div>
+
+  </section>
+
+</div>
+
+
+<!-- PACKAGE PRICE -->
+
+<section class="section-box">
+
+  <h3>Package Price – Per Person</h3>
+
+  <table class="price-table">
+    <thead>
+      <tr>
+        <th>Room Sharing</th>
+        <th>Price Per Person</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Quad Sharing</td>
+        <td>₹19,000/-</td>
+      </tr>
+
+      <tr>
+        <td>Triple Sharing</td>
+        <td>₹21,000/-</td>
+      </tr>
+
+      <tr>
+        <td>Double Sharing</td>
+        <td>₹23,000/-</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="gst-note">
+    <strong>GST:</strong> Additional 5% GST applicable on the above prices.
+  </div>
+
+</section>
+
+
+<!-- INCLUSIONS -->
+
+<section class="section-box">
+
+  <h3>Package Inclusions</h3>
+
+  <ul>
+    <li>Tempo Traveller for local sightseeing.</li>
+    <li>5 Breakfasts & 5 Dinners as mentioned in the itinerary.</li>
+    <li>4 Nights Hotel Accommodation and 1 Night Houseboat Stay.</li>
+    <li>1 Night Pahalgam Hotel Stay.</li>
+    <li>3 Nights Srinagar Hotel Stay.</li>
+    <li>Accommodation on respective room-sharing basis.</li>
+    <li>1-hour Shikara Ride.</li>
+    <li>Internal Transfer for Aru Valley, Betaab Valley & Chandanwari by Union Taxi.</li>
+    <li>Tour Captain – minimum 10 passengers required.</li>
+    <li>Hygienic and verified Houseboat Stay.</li>
+    <li>24/7 Assistant Support.</li>
+    <li>First Aid Kit.</li>
+    <li>Memories for a Lifetime!</li>
+  </ul>
+
+</section>
+
+
+<!-- EXCLUSIONS -->
+
+<section class="section-box">
+
+  <h3>Package Exclusions</h3>
+
+  <ul>
+    <li>5% GST extra.</li>
+    <li>Train / Flight Tickets / Bus Tickets.</li>
+    <li>Local Union Taxi for Sonmarg & Gulmarg.</li>
+    <li>Gondola Cable Car Ride at Gulmarg.</li>
+    <li>Adventure Activities – ATV Ride, Pony Ride and Snow Activities.</li>
+    <li>Entry Tickets to Monuments and Gardens.</li>
+    <li>4x4 Vehicle in case of heavy snowfall.</li>
+    <li>Any personal expenses.</li>
+    <li>Anything not mentioned in the inclusions.</li>
+  </ul>
+
+</section>
+
+
+<!-- IMPORTANT NOTES -->
+
+<section class="important-note">
+
+  <h3>Important Notes</h3>
+
+  <ul>
+    <li>4x4 Vehicle for any transfer in case of heavy snowfall is not included.</li>
+
+    <li>These are fixed departure dates. Specific dates can also be customised.</li>
+
+    <li>For Christmas & New Year batches, please connect with the BN_FOOTPRINTS team.</li>
+
+    <li>In case of heavy snowfall, some sightseeing locations may be closed or inaccessible to vehicles that are not 4x4.</li>
+
+    <li>Any additional travel expenses incurred for 4x4 vehicles will be payable separately.</li>
+
+    <li>Gondola tickets, pony rides and optional adventure activities are not included.</li>
+
+    <li>Weather conditions may affect the sightseeing schedule.</li>
+  </ul>
+
+</section>
+
+
+<!-- BOOKING SECTION -->
+
+<section class="booking">
+
+  <h2>Book Your Kashmir Trip Now!</h2>
+
+  <p>Experience the Paradise on Earth with BN_FOOTPRINTS.</p>
+
+  <p><strong>Quad Sharing: ₹19,000/- Per Person</strong></p>
+  <p><strong>Triple Sharing: ₹21,000/- Per Person</strong></p>
+  <p><strong>Double Sharing: ₹23,000/- Per Person</strong></p>
+
+  <p>5% GST extra.</p>
+
+  <a
+    href="https://wa.me/919014646548?text=Hi%20BN_FOOTPRINTS%2C%20I%20am%20interested%20in%20the%20Kashmir%208%20Days%205%20Nights%20package."
+    target="_blank"
+    rel="noopener"
+  >
+    Enquire on WhatsApp
+  </a>
+
+</section>
+
+</main>
+
+<footer class="footer">
+  © BN_FOOTPRINTS | Travel Together • Explore More • Create Memories
+</footer>
+
+</body>
+</html>

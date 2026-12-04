@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>All Travel Packages | BN_FOOTPRINTS</title>
+<title>All Travel Itineraries | BN_FOOTPRINTS</title>
 
 <style>
 * {
@@ -63,7 +63,7 @@ header a {
 
 .package-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 25px;
 }
 
@@ -104,7 +104,16 @@ header a {
 .card-content p {
   color: #777;
   line-height: 1.6;
-  min-height: 48px;
+  min-height: 26px;
+}
+
+.package-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+  color: #59665e;
+  font-size: 14px;
 }
 
 .card-bottom {
@@ -139,7 +148,7 @@ footer {
 
 @media(max-width: 900px) {
   .package-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -188,230 +197,317 @@ footer {
 </section>
 
 <main class="container">
-  <div class="package-grid">
+<div class="package-grid">
 
-    <article class="package-card">
-       <img
-  src="https://media1.thrillophilia.com/filestore/239sinfvw9k9xxx49w2jymoornnw_Winter%20group%20party.jpg"
-  alt="Group enjoying snow in Manali"
-  loading="lazy"
-  style="width:100%; height:270px; object-fit:cover;"
->
-      <div class="card-content">
-        <small>HIMACHAL PRADESH</small>
-        <h2>Manali Escape</h2>
-        <p> DELHI TO DELHI </p>
-        <div class="package-meta">
-  <span>🗓️ 5 Days / 4 Nights</span>
-  <span>💰 ₹7,500 / Person</span>
-</div>
-        <div class="card-bottom">
-          <a class="view-btn" href="/manali-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<!-- HIMACHAL PRADESH -->
 
-    <article class="package-card">
-      <img src="https://images.unsplash.com/photo-1597074866923-dc0589150358" alt="Shimla mountains">
-      <div class="card-content">
-        <small>HIMACHAL PRADESH</small>
-        <h2>Shimla – Manali – Kasol</h2>
-        <p>DELHI TO DELHI </p>
-        <div class="package-meta">
-  <span>🗓️ 7 Days / 6 Nights</span>
-  <span>💰 ₹13,500 / Person</span>
-</div>
-        <div class="card-bottom">
-          <a class="view-btn" href="/shimla-manali-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://media1.thrillophilia.com/filestore/239sinfvw9k9xxx49w2jymoornnw_Winter%20group%20party.jpg" alt="Manali snow trip" loading="lazy">
+  <div class="card-content">
+    <small>HIMACHAL PRADESH</small>
+    <h2>Manali Escape</h2>
+    <p>Delhi to Delhi</p>
+    <div class="package-meta">
+      <span>🗓️ 5 Days / 4 Nights</span>
+      <span>💰 ₹7,500 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/manali-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
 
-    <article class="package-card">
-      <img
-  src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Golden_Temple_reflecting_in_the_Sarovar%2C_Amritsar.jpg"
-  alt="Golden Temple Amritsar"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>HIMACHAL – PUNJAB</small>
-        <h2>Manali – Kasol – Amritsar</h2>
-       <p>DELHI TO DELHI </p>
-        <div class="package-meta">
-  <span>🗓️ 7 Days / 6 Nights</span>
-  <span>💰 ₹13,000 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/manali-kasol-amritsar.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=1000&q=85" alt="Shimla mountains" loading="lazy">
+  <div class="card-content">
+    <small>HIMACHAL PRADESH</small>
+    <h2>Shimla – Manali</h2>
+    <p>Delhi to Delhi</p>
+    <div class="package-meta">
+     <span>🗓️ 7 Days / 6 Nights</span>
+      <span>💰 ₹13,500 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/shimla-manali-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
 
-    <article class="package-card">
-      <img
-  src="https://wallpapers.com/images/hd/breathtaking-view-of-kedarnath-temple-amidst-majestic-mountains-drcqjpbqb0z0l60i.jpg"
-  alt="Kedarnath Temple in the Himalayas"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>UTTARAKHAND</small>
-        <h2>Kedarnath Yatra</h2>
-        <p>HYDERABAD TO HYDERBAD  </p>
-        <div class="package-meta">
-  <span>🗓️ 10 Days / 9 Nights</span>
-  <span>💰 ₹16,000 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/kedarnath-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Golden_Temple_reflecting_in_the_Sarovar%2C_Amritsar.jpg" alt="Golden Temple Amritsar" loading="lazy">
+  <div class="card-content">
+    <small>HIMACHAL PRADESH · PUNJAB</small>
+    <h2>Manali – Kasol – Amritsar</h2>
+    <p>Delhi to Delhi</p>
+    <div class="package-meta">
+      <span>🗓️ 7 Days / 6 Nights</span>
+      <span>💰 ₹13,000 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/manali-kasol-amritsar.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
 
-    <article class="package-card">
-      <img
-  src="https://namandarshan.com/images/chardham-yatra-banner.jpg"
-  alt="Char Dham Yatra - Kedarnath, Badrinath, Gangotri and Yamunotri"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>UTTARAKHAND</small>
-        <h2>Char Dham Yatra</h2>
-       <p>DELHI TO DELHI </p>
-        <div class="package-meta">
-  <span>🗓️ 11 Days / 10 Nights</span>
-  <span>💰 ₹21,500 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/char-dham-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
 
-    <article class="package-card">
-      <img
-  src="https://images.prismic.io/indiahike/364b591f-b33e-47df-a6cd-7f0e726e6296_Kedarkantha.jpg?auto=compress%2Cformat"
-  alt="Kedarkantha winter trek with snow-covered Himalayan mountains"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>HIMALAYAN TREK</small>
-        <h2>Kedarkantha Trek</h2>  
-    <p>DEHARADUN TO DEHARADUN </p>
-        <div class="package-meta">
-  <span>🗓️ 5 Days / 4 Nights</span>
-  <span>💰 ₹7,500 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/kedarkantha-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
 
-    <article class="package-card">
-     <img
-  src="https://images.prismic.io/indiahike/Z41DLZbqstJ99nSb_KuariPass_KP_ValayBhatt-AscentfromKularatoKuariPasscopy.jpg"
-  alt="Kuari Pass Trek in the Himalayas"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>HIMALAYAN TREK</small>
-        <h2>Kuari Pass Trek</h2>
-        <p>RISHIKESH TO RISHIKESH </p>
-        <div class="package-meta">
-  <span>🗓️ 6 Days / 5 Nights</span>
-  <span>💰 ₹7,500 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/kuari-pass.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<!-- UTTARAKHAND -->
 
-    <article class="package-card">
-      <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" alt="Kerala backwaters">
-      <div class="card-content">
-        <small>KERALA</small>
-        <h2>Kerala Trails</h2>
-        <p> Pick-Up TRIVENDRUM, Drop KOCHI </p>
-        <div class="package-meta">
-  <span>🗓️ 4 Days / 3 Nights</span>
-  <span>💰 ₹12,000 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/kerala-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://wallpapers.com/images/hd/breathtaking-view-of-kedarnath-temple-amidst-majestic-mountains-drcqjpbqb0z0l60i.jpg" alt="Kedarnath Temple" loading="lazy">
+  <div class="card-content">
+    <small>UTTARAKHAND</small>
+    <h2>Kedarnath Yatra</h2>
+    <p>Hyderabad to Hyderabad</p>
+    <div class="package-meta">
+      <span>🗓️ 10 Days / 9 Nights</span>
+      <span>💰 ₹16,000 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/kedarnath-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
 
-    <article class="package-card">
-      <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" alt="Gokarna beach">
-      <div class="card-content">
-        <small>KARNATAKA</small>
-        <h2>Gokarna – Dandeli</h2>
-       <p>HYDERBAD TO HYDERBAD </p>
-        <div class="package-meta">
-  <span>🗓️ 5 Days / 4 Nights</span>
-  <span>💰 ₹7,500 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/dandeli-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://namandarshan.com/images/chardham-yatra-banner.jpg" alt="Char Dham Yatra" loading="lazy">
+  <div class="card-content">
+    <small>UTTARAKHAND</small>
+    <h2>Char Dham Yatra</h2>
+    <p>Delhi to Delhi</p>
+    <div class="package-meta">
+      <span>🗓️ 11 Days / 10 Nights</span>
+      <span>💰 ₹21,500 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/char-dham-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
 
-    <article class="package-card">
-     <img
-  src="https://okvaranasi.com/assets/varanasi_ghats.png"
-  alt="Kashi Ghats and River Ganga at sunrise, Varanasi"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>DIVINE YATRA</small>
-        <h2>Kashi Divine Yatra</h2>
-       <p> Pick_Up-VARANASI  </p>
-        <div class="package-meta">
-  <span>🗓️ 5 Days / 4 Nights</span>
-  <span>💰 ₹9,999 / Person</span>
-        <div class="card-bottom">
-          <a class="view-btn" href="/kashi-itinerary.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://images.prismic.io/indiahike/364b591f-b33e-47df-a6cd-7f0e726e6296_Kedarkantha.jpg?auto=compress%2Cformat" alt="Kedarkantha trek" loading="lazy">
+  <div class="card-content">
+    <small>HIMALAYAN TREK</small>
+    <h2>Kedarkantha Trek</h2>
+    <p>Dehradun to Dehradun</p>
+    <div class="package-meta">
+      <span>🗓️ 5 Days / 4 Nights</span>
+      <span>💰 ₹7,500 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/kedarkantha-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
 
-    <article class="package-card">
-     <img
-  src="https://www.campingale.com/img/rishikesh-ram-jhula.jpg"
-  alt="Suspension bridge over the Ganga River in Rishikesh"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>UTTARAKHAND</small>
-        <h2>Rishikesh – Mussoorie</h2>
-        <P>DELHI TO DELHI </P>
-      <div class="package-meta">
-  <span>🗓️ 4 Days / 3 Nights</span>
-  <span>💰 ₹15,500 / Person</span>
-</div>
-        <div class="card-bottom">
-          <a class="view-btn" href="/rishikesh-mussoorie.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://images.prismic.io/indiahike/Z41DLZbqstJ99nSb_KuariPass_KP_ValayBhatt-AscentfromKularatoKuariPasscopy.jpg" alt="Kuari Pass trek" loading="lazy">
+  <div class="card-content">
+    <small>HIMALAYAN TREK</small>
+    <h2>Kuari Pass Trek</h2>
+    <p>Rishikesh to Rishikesh</p>
+    <div class="package-meta">
+      <span>🗓️ 6 Days / 5 Nights</span>
+      <span>💰 ₹7,500 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/kuari-pass.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
 
-    <article class="package-card">
-      <img
-  src="https://i.natgeofe.com/n/a5cd2696-f8bb-4e87-acc6-cafdfd9b92fa/romantic-adventures-south-india.jpg"
-  alt="Munnar tea plantations and green mountains in Kerala"
-  loading="lazy"
->
-      <div class="card-content">
-        <small>KERALA</small>
-        <h2>Enchanting Kerala</h2>
-        <P>Pick_Up-KOCHI,DropP-TRIVENDRUM</P>
-        <div class="package-meta">
-  <span>🗓️ 6 Days / 5 Nights</span>
-  <span>💰 ₹16,000 / Person</span>
-</div>
-        <div class="card-bottom">
-          <a class="view-btn" href="/enchanting-kerala.html">View Itinerary ↗</a>
-        </div>
-      </div>
-    </article>
+<article class="package-card">
+  <img src="https://www.campingale.com/img/rishikesh-ram-jhula.jpg" alt="Rishikesh Ganga bridge" loading="lazy">
+  <div class="card-content">
+    <small>UTTARAKHAND</small>
+    <h2>Rishikesh – Mussoorie</h2>
+    <p>Delhi to Delhi</p>
+    <div class="package-meta">
+      <span>🗓️ 4 Days / 3 Nights</span>
+      <span>💰 ₹15,500 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/rishikesh-mussoorie.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+
+<!-- KERALA -->
+
+<article class="package-card">
+  <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=85" alt="Kerala backwaters" loading="lazy">
+  <div class="card-content">
+    <small>KERALA</small>
+    <h2>Kerala Trails</h2>
+    <p>Pickup Trivandrum · Drop Kochi</p>
+    <div class="package-meta">
+      <span>🗓️ 4 Days / 3 Nights</span>
+      <span>💰 ₹12,000 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/kerala-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+<article class="package-card">
+  <img src="https://i.natgeofe.com/n/a5cd2696-f8bb-4e87-acc6-cafdfd9b92fa/romantic-adventures-south-india.jpg" alt="Munnar tea plantations" loading="lazy">
+  <div class="card-content">
+    <small>KERALA</small>
+    <h2>Enchanting Kerala</h2>
+    <p>Pickup Kochi · Drop Trivandrum</p>
+    <div class="package-meta">
+      <span>🗓️ 6 Days / 5 Nights</span>
+      <span>💰 ₹16,000 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/enchanting-kerala.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+
+<!-- KARNATAKA -->
+
+<article class="package-card">
+  <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85" alt="Gokarna beach" loading="lazy">
+  <div class="card-content">
+    <small>KARNATAKA</small>
+    <h2>Gokarna – Dandeli</h2>
+    <p>Hyderabad to Hyderabad</p>
+    <div class="package-meta">
+      <span>🗓️ 5 Days / 4 Nights</span>
+      <span>💰 ₹7,500 / Person</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/dandeli-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+
+<!-- UTTAR PRADESH -->
+
+<article class="package-card">
+  <img src="https://okvaranasi.com/assets/varanasi_ghats.png" alt="Varanasi ghats" loading="lazy">
+  <div class="card-content">
+    <small>UTTAR PRADESH · DIVINE YATRA</small>
+    <h2>Kashi Divine Yatra</h2>
+    <p>Pickup Varanasi</p>
+    <div class="package-meta">
+      <span>🗓️ 5 Days / 4 Nights</span>
+      <span>💰 ₹9,999 / Person*</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/kashi-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+<article class="package-card">
+ 
+ <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya.jpg"
+alt="Ram Mandir Ayodhya" loading="lazy">
+  <div class="card-content">
+    <small>UTTAR PRADESH · DIVINE YATRA</small>
+    <h2>Kashi – Prayagraj – Ayodhya</h2>
+  <p>Pickup Varanasi</p>
+    <div class="package-meta">
+      <span>🗓️ 10 Days / 9 Nights</span>
+      <span>💰 ₹13,000 / Person*</span>
+    </div>
+
+    <div class="card-bottom">
+      <a class="view-btn" href="/kashi-prayagraj-ayodhya-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+<article class="package-card">
+  <img src="https://archistoryin.wordpress.com/wp-content/uploads/2022/08/cq5dam.web_.2000.765-16.jpeg?w=1024"
+alt="Vishnupad Temple Gaya" loading="lazy">
+  <div class="card-content">
+    <small>UTTAR PRADESH · DIVINE YATRA</small>
+    <h2>Kashi – Prayagraj – Ayodhya – Gaya</h2>
+    <p>Pickup Varanasi</p>
+    <div class="package-meta">
+      <span>🗓️ 5 Days / 4 Nights</span>
+      <span>💰 ₹11,000 / Person*</span>
+    </div>
+
+    <div class="card-bottom">
+      <a class="view-btn" href="/kashi-prayagraj-ayodhya-gaya-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+
+<!-- JAMMU & KASHMIR -->
+
+<article class="package-card">
+  <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1000&q=85" alt="Kashmir winter landscape" loading="lazy">
+  <div class="card-content">
+    <small>KASHMIR</small>
+    <h2>Kashmir Winter Escape Ex-Delhi</h2>
+    <p>Srinagar · Pahalgam · Yusmarg · Sonmarg · Gulmarg</p>
+    <div class="package-meta">
+      <span>🗓️ 8 Days / 7 Nights · Ex-Delhi</span>
+      <span>💰 Quad ₹19,000 · Triple ₹21,000 · Double ₹23,000</span>
+      <span>5% GST extra</span>
+    </div>
+    <div class="card-bottom">
+      <a class="view-btn" href="/kashmir-itinerary.html">View Itinerary ↗</a>
+    </div>
+  </div>
+</article>
+
+
+<!-- KASHMIR EX-SRINAGAR 6 DAYS PACKAGE -->
+
+<article class="package-card">
+
+  <img
+    src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1000&q=85"
+    alt="Srinagar Dal Lake Kashmir"
+    loading="lazy"
+  >
+
+  <div class="card-content">
+
+    <small> KASHMIR · WINTER SPECIAL</small>
+
+    <h2>Kashmir Winter Escape – Ex-Srinagar</h2>
+
+    <p>
+      Srinagar · Pahalgam · Yusmarg / Doodhpathri ·
+      Sonmarg · Gulmarg
+    </p>
+
+    <div class="package-meta">
+      <span>🗓️ 6 Days / 5 Nights</span>
+      <span>📍 Ex-Srinagar</span>
+      <span>💰 Quad Sharing: ₹15,000/-</span>
+      <span>Triple Sharing: ₹16,000/-</span>
+      <span>Double Sharing: ₹17,000/-</span>
+      <span>5% GST Extra</span>
+    </div>
+
+    <div class="card-bottom">
+      <a
+        class="view-btn"
+        href="/ex-srinagar-itinerary.html"
+      >
+        View Full Itinerary ↗
+      </a>
+    </div>
 
   </div>
+</article>
+
+
+</div>
 </main>
 
 <footer>

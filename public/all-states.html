@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Explore All States | BN_FOOTPRINTS</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+}
+
+/* HERO */
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  color: white;
+  background:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85")
+    center/cover no-repeat;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  margin: 0 0 12px;
+}
+
+.hero p {
+  font-size: 16px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px 70px;
+}
+
+.back {
+  display: inline-block;
+  color: #d45b00;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.heading h2 {
+  font-size: 30px;
+}
+
+.heading p {
+  color: #666;
+}
+
+/* STATES GRID */
+
+.states-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.state-card {
+  position: relative;
+  height: 290px;
+  border-radius: 15px;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,.12);
+  display: block;
+}
+
+.state-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s;
+  display: block;
+}
+
+.state-card:hover img {
+  transform: scale(1.08);
+}
+
+.state-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    transparent 20%,
+    rgba(0,0,0,.85) 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 22px;
+}
+
+.state-overlay h3 {
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.state-overlay p {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.state-overlay span {
+  font-weight: bold;
+  font-size: 14px;
+  color: #ffd28b;
+}
+
+.footer-note {
+  text-align: center;
+  color: #777;
+  margin-top: 35px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+  .states-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width: 550px) {
+  .states-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .state-card {
+    height: 260px;
+  }
+
+  .hero {
+    padding: 45px 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+  <h1>Explore All States</h1>
+  <p>Discover India with BN_FOOTPRINTS</p>
+  <p><strong>TRAVEL | EXPLORE | PILGRIMAGE</strong></p>
+</header>
+
+
+<main class="container">
+
+  <a href="/" class="back">← Back to Home</a>
+
+  <div class="heading">
+    <h2>Choose Your Destination</h2>
+    <p>Explore our available travel destinations across India</p>
+  </div>
+
+
+  <div class="states-grid">
+
+    <!-- UTTARAKHAND -->
+
+    <a href="/states/uttarakhand.html" class="state-card">
+
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhari_Devi_Temple,_Srinagar,_Uttarakhand.jpg"
+        alt="Uttarakhand"
+        loading="lazy"
+      >
+
+      <div class="state-overlay">
+        <h3>Uttarakhand</h3>
+        <p>Pilgrimage · Trekking · Adventure</p>
+        <span>Explore Trips →</span>
+      </div>
+
+    </a>
+
+
+    <!-- HIMACHAL PRADESH -->
+
+    <a href="/states/himachal-pradesh.html" class="state-card">
+
+      <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Cityscape_of_Shimla.jpg"
+        alt="Himachal Pradesh"
+        loading="lazy"
+      >
+
+      <div class="state-overlay">
+        <h3>Himachal Pradesh</h3>
+        <p>Adventure · Mountains · Leisure</p>
+        <span>Explore Trips →</span>
+      </div>
+
+    </a>
+
+
+    <!-- UTTAR PRADESH -->
+
+    <a href="/states/uttar-pradesh.html" class="state-card">
+
+      <img
+        src="https://resources.news.e.abb.com/images/2022/10/11/1/resize_Varanasi-image2.jpg"
+        alt="Uttar Pradesh Varanasi"
+        loading="lazy"
+      >
+
+      <div class="state-overlay">
+        <h3>Uttar Pradesh</h3>
+        <p>Spiritual · Heritage · Culture</p>
+        <span>Explore Trips →</span>
+      </div>
+
+    </a>
+
+
+    <!-- JAMMU & KASHMIR -->
+
+    <a href="/states/jammu-kashmir.html" class="state-card">
+
+      <img
+        src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1200&q=85"
+        alt="Kashmir Dal Lake and snow mountains"
+        loading="lazy"
+      >
+
+      <div class="state-overlay">
+        <h3>Jammu & Kashmir</h3>
+        <p>Snow Mountains · Valleys · Houseboats</p>
+        <span>Explore Trips →</span>
+      </div>
+
+    </a>
+
+
+  </div>
+
+
+  <p class="footer-note">
+    More destinations coming soon with BN_FOOTPRINTS ❤️
+  </p>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kashmir Tour Packages | BN_FOOTPRINTS</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f8f6;
+  color: #222;
+}
+
+/* HEADER */
+
+header {
+  background: #103b2d;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 350px;
+  background:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1600&q=85")
+    center / cover no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 5vw, 55px);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 55px 25px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  font-size: 32px;
+  color: #153d30;
+  margin-bottom: 12px;
+}
+
+.section-heading p {
+  color: #777;
+  font-size: 16px;
+}
+
+/* PACKAGE GRID */
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* PACKAGE CARD */
+
+.package-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,.09);
+  display: flex;
+  flex-direction: column;
+  transition: .3s;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.13);
+}
+
+.package-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.package-content {
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.badge {
+  display: inline-block;
+  width: fit-content;
+  background: #e7f5ec;
+  color: #176b4a;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 17px;
+}
+
+.package-content h2 {
+  font-size: 25px;
+  line-height: 1.35;
+  margin-bottom: 13px;
+  color: #222;
+}
+
+.duration {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.package-description {
+  color: #666;
+  line-height: 1.7;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.package-price {
+  background: #f4f8f4;
+  padding: 15px;
+  border-radius: 10px;
+  line-height: 1.9;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.package-price strong {
+  color: #176b4a;
+}
+
+.package-price small {
+  color: #b45d24;
+  font-weight: bold;
+}
+
+/* BUTTONS */
+
+.button {
+  display: block;
+  width: 100%;
+  background: #176b4a;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 12px;
+  transition: .3s;
+}
+
+.button:hover {
+  background: #104b35;
+}
+
+.booking-button {
+  background: #25a65a;
+}
+
+.booking-button:hover {
+  background: #168344;
+}
+
+/* FOOTER */
+
+footer {
+  background: #103b2d;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+  margin-top: 30px;
+}
+
+footer p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+  .package-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .package-card img {
+    height: 250px;
+  }
+
+  .container {
+    padding: 35px 18px;
+  }
+}
+
+@media(max-width: 500px) {
+  header {
+    padding: 17px;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  .hero {
+    min-height: 270px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 26px;
+  }
+
+  .package-content {
+    padding: 20px;
+  }
+
+  .package-content h2 {
+    font-size: 22px;
+  }
+
+  .package-card img {
+    height: 220px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="logo">BN_FOOTPRINTS</div>
+  <a href="/index.html">← Back to Home</a>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+  <div>
+    <h1>Explore Kashmir</h1>
+    <p>
+      Discover the Paradise on Earth
+      <br>
+      Travel Together · Explore Deeper · Create Memories
+    </p>
+  </div>
+</section>
+
+
+<!-- PACKAGES -->
+
+<main class="container">
+
+  <div class="section-heading">
+    <h2>Kashmir Tour Packages</h2>
+    <p>Choose your perfect Kashmir holiday with BN_FOOTPRINTS</p>
+  </div>
+
+
+  <div class="package-grid">
+
+
+    <!-- PACKAGE 1: EXISTING KASHMIR PACKAGE -->
+
+    <article class="package-card">
+
+      <img
+        src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1200&q=85"
+        alt="Kashmir Dal Lake houseboats and mountains"
+        loading="lazy"
+      >
+
+      <div class="package-content">
+
+        <span class="badge">WINTER SPECIAL</span>
+
+         <h2>Kashmir Winter Escape – Delhi to Delhi</h2>
+
+        <div class="duration">
+          8 Days / 7 Nights | Ex-Delhi
+        </div>
+
+
+       
+
+        <a
+          href="/kashmir-itinerary.html"
+          class="button"
+        >
+          View Full Itinerary →
+        </a>
+
+      </div>
+
+    </article>
+
+
+
+    <!-- PACKAGE 2: KASHMIR DELHI TO DELHI -->
+
+   
+<!-- KASHMIR DELHI TO DELHI PACKAGE -->
+
+<article class="package-card">
+
+  <img src="https://www.dekhokashmir.com/assets/images/destinations/pahalgam/hero-lidder-valley.jpg"
+alt="Pahalgam Lidder River Valley"
+  loading="lazy"
+>
+
+  <div class="package-content">
+
+
+    <h2>Kashmir Winter Escape</h2>
+
+    <p>
+      Srinagar · Pahalgam · Yusmarg · Doodhpathri ·
+      Sonmarg · Gulmarg
+    </p>
+
+    <div class="duration">
+      6 Days / 5 Nights | Ex-Srinagar
+    </div>
+
+    
+<a href="/ex-srinagar-itinerary.html" class="button">
+  View Full Itinerary →
+</a>
+  </div>
+</article>
+
+
+
+  </div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+  <p>
+    <strong>BN_FOOTPRINTS</strong>
+    <br>
+    Travel Together · Explore Deeper · Create Memories ❤️
+  </p>
+</footer>
+
+</body>
+</html>

@@ -6938,3 +6938,35 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
   font-weight: 700;
 }
 
+.state-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.view-all-states {
+  display: inline-block;
+  padding: 11px 18px;
+  background: #d45b00;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.view-all-states:hover {
+  background: #a94300;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .state-section-head {
+    align-items: flex-start;
+  }
+}
+
+
