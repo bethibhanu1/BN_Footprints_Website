@@ -6968,5 +6968,126 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
     align-items: flex-start;
   }
 }
+.bn-memories {
+  padding: 40px 0 55px;
+  overflow: hidden;
+  background: #fff;
+}
 
+.memories-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  margin-bottom: 30px;
+}
+
+.memories-heading h2 {
+  font-size: 38px;
+  margin: 0;
+  color: #171717;
+}
+
+.memories-heading h2 span {
+  color: #e87519;
+}
+
+.memories-heading p {
+  color: #999;
+  text-align: right;
+  max-width: 350px;
+}
+
+.memory-track {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+}
+
+.memory-row {
+  display: flex;
+  gap: 15px;
+  width: max-content;
+  animation: scrollLeft 20s linear infinite;
+}
+
+.memory-row.reverse {
+  animation-name: scrollRight;
+  animation-duration: 20s;
+}
+
+.memory-row:hover {
+  animation-play-state: paused;
+}
+
+.memory-row img {
+  width: 360px;
+  height: 245px;
+  object-fit: cover;
+  border-radius: 18px;
+  flex-shrink: 0;
+}
+
+@keyframes scrollLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Side fade effect */
+.memory-track::before,
+.memory-track::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 65px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.memory-track::before {
+  left: 0;
+  background: linear-gradient(to right, white, transparent);
+}
+
+.memory-track::after {
+  right: 0;
+  background: linear-gradient(to left, white, transparent);
+}
+
+@media (max-width: 768px) {
+  .memories-heading h2 {
+    font-size: 27px;
+  }
+
+  .memories-heading p {
+    display: none;
+  }
+
+  .memory-row img {
+    width: 245px;
+    height: 180px;
+  }
+}
+.bn-memories h1 span,
+.bn-memories h2 span {
+    font-size: inherit !important;
+    font-weight: 700 !important;
+    letter-spacing: normal !important;
+    display: inline !important;
+}
 
