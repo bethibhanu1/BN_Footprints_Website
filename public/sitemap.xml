@@ -1,15 +1,21 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://bn-footprints-website.pages.dev/</loc>
   </url>
+
   <url>
     <loc>https://bn-footprints-website.pages.dev/all-states.html</loc>
   </url>
+
   <url>
     <loc>https://bn-footprints-website.pages.dev/all-itineraries.html</loc>
   </url>
+
   <url>
     <loc>https://bn-footprints-website.pages.dev/states/jammu-kashmir.html</loc>
   </url>
+
 </urlset>
