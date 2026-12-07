@@ -7593,7 +7593,7 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
 
 .home-reviews-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
   width: 100%;
 }
@@ -7604,11 +7604,13 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
   box-sizing: border-box;
 }
 
-@media (max-width: 600px) {
-  .home-reviews-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 8px !important;
-  }
+/* Mobile Review Card Width Fix */
+@media screen and (max-width: 600px) {
+    .home-review-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+    }
 }
   
 
