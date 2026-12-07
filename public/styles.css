@@ -7128,3 +7128,66 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
     color: #777;
 }
 
+
+/* HOMEPAGE REVIEW CARD */
+.home-review-card {
+  width: 100%;
+  padding: 28px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #123653, #08243d);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+  animation: reviewFadeIn 0.7s ease;
+}
+
+/* REVIEWS PAGE CARDS */
+.review-card {
+  padding: 25px !important;
+  min-height: 230px;
+  height: auto !important;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #102f49;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+}
+
+.review-card h3 {
+  font-size: 19px;
+  margin: 0 0 5px;
+  color: #102f49;
+}
+
+.review-card .review-message {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #526477;
+}
+
+.review-card .review-stars {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+/* DESKTOP: THREE REVIEW CARDS */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* MOBILE: ONE REVIEW CARD */
+@media (max-width: 700px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .review-card {
+    padding: 22px !important;
+    min-height: unset;
+  }
+
+  .home-review-card {
+    padding: 22px;
+  }
+}
