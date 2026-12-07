@@ -3,7 +3,9 @@ import { db } from "./firebase.js";
 
 import {
   collection,
-  onSnapshot
+  onSnapshot,
+  query,
+  where
 } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
 
 const reviewsBox = document.getElementById("reviewsList");
@@ -154,35 +156,41 @@ function renderReview() {
 // FIRESTORE REAL-TIME LISTENER
 const reviewsRef = collection(db, "reviews");
 
+
+// FIRESTORE REAL-TIME LISTENER
+
+const reviewsRef = query(
+  collection(db, "reviews"),
+  where("status", "==", "approved")
+);
+
 onSnapshot(reviewsRef, (snapshot) => {
 
-  reviews = snapshot.docs
-    .map(doc => doc.data())
-    .filter(review => {
-      const rating = Number(review.rating);
+  reviews = snapshot.docs.map(doc => doc.data());
 
-      return (
-        review.name?.trim() &&
-        review.review?.trim() &&
-        review.tripName?.trim() &&
-        Number.isInteger(rating) &&
-        rating >= 1 &&
-        rating <= 5
-      );
-    })
-    .map(review => ({
-      ...review,
-      rating: Number(review.rating)
-    }));
+  const total = reviews.length;
 
-  // Update top statistics automatically
-  updateStatistics();
+  const ratingTotal = reviews.reduce(
+    (sum, review) => sum + Number(review.rating || 0),
+    0
+  );
 
-  // Refresh homepage reviews
+  const average = total
+    ? (ratingTotal / total).toFixed(1)
+    : "--";
+
+  if (averageElement) {
+    averageElement.textContent =
+      average === "--" ? "--" : `${average} ⭐`;
+  }
+
+  if (totalElement) {
+    totalElement.textContent = total;
+  }
+
   currentIndex = 0;
   renderReview();
 
-  // Start automatic slider only once
   if (!autoSlideTimer) {
     autoSlideTimer = setInterval(() => {
       if (reviews.length > 1) {
