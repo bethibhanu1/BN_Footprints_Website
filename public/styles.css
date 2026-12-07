@@ -7523,3 +7523,70 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
     margin-top: 18px !important;
   }
 }
+
+/* MOBILE - TWO REVIEW CARDS */
+
+@media screen and (max-width: 600px) {
+
+  #reviewsList {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  #reviewsList .home-review-card {
+    min-width: 0 !important;
+    width: 100% !important;
+    padding: 13px !important;
+    min-height: 270px !important;
+    border-radius: 14px !important;
+  }
+
+  #reviewsList .home-review-top {
+    gap: 7px !important;
+  }
+
+  #reviewsList .home-review-avatar {
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    font-size: 14px !important;
+  }
+
+  #reviewsList .home-review-name {
+    font-size: 12px !important;
+  }
+
+  #reviewsList .home-review-trip {
+    font-size: 10px !important;
+  }
+
+  #reviewsList .home-review-stars {
+    font-size: 14px !important;
+    letter-spacing: 0 !important;
+  }
+
+  #reviewsList .home-review-message {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    display: -webkit-box !important;
+    -webkit-line-clamp: 7 !important;
+    -webkit-box-orient: vertical !important;
+    overflow: hidden !important;
+  }
+
+  #reviewsList .home-review-quote {
+    font-size: 30px !important;
+    margin-top: 8px !important;
+  }
+
+  #reviewsList .home-review-bottom {
+    font-size: 9px !important;
+    margin-top: 12px !important;
+  }
+
+  #reviewsList .home-review-controls {
+    grid-column: 1 / -1;
+  }
+}
