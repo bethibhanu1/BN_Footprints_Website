@@ -7590,3 +7590,108 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
     grid-column: 1 / -1;
   }
 }
+
+.home-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.home-review-card {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .home-reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .home-review-card {
+    padding: 16px !important;
+    border-radius: 15px;
+    min-height: auto !important;
+    height: auto !important;
+  }
+
+  .home-review-name {
+    font-size: 15px;
+  }
+
+  .home-review-trip {
+    font-size: 11px;
+  }
+
+  .home-review-message {
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .home-review-stars {
+    font-size: 17px;
+  }
+
+  .home-review-controls {
+    margin-top: 15px;
+  }
+}
+.home-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.home-review-card {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .home-reviews-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .home-review-card {
+    padding: 9px !important;
+    min-height: 230px !important;
+    height: auto !important;
+    border-radius: 12px;
+  }
+
+  .home-review-name {
+    font-size: 11px !important;
+    overflow-wrap: anywhere;
+  }
+
+  .home-review-trip {
+    font-size: 9px !important;
+  }
+
+  .home-review-stars {
+    font-size: 11px !important;
+  }
+
+  .home-review-message {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .home-review-avatar {
+    width: 25px;
+    height: 25px;
+    font-size: 11px;
+  }
+
+  .home-review-verified,
+  .home-review-count {
+    font-size: 8px !important;
+  }
+}

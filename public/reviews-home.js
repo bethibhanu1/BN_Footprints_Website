@@ -35,6 +35,7 @@ function updateStatistics() {
   }
 }
 
+
 function renderReview() {
   if (!reviewsBox) return;
 
@@ -44,85 +45,76 @@ function renderReview() {
     return;
   }
 
+  // Mobile: 2 reviews | Desktop: 3 reviews
+ const isMobile = window.matchMedia("(max-width: 600px)").matches;
+const visibleCount = isMobile ? 3 : 4;
+
   currentIndex = currentIndex % reviews.length;
 
-  const review = reviews[currentIndex];
-  const rating = Number(review.rating);
+  const grid = document.createElement("div");
+  grid.className = "home-reviews-grid";
 
-  const card = document.createElement("article");
-  card.className = "home-review-card";
+  for (let i = 0; i < Math.min(visibleCount, reviews.length); i++) {
+    const index = (currentIndex + i) % reviews.length;
+    const review = reviews[index];
+    const rating = Math.max(0, Math.min(5, Number(review.rating) || 0));
 
-  const top = document.createElement("div");
-  top.className = "home-review-top";
+    const card = document.createElement("article");
+    card.className = "home-review-card";
 
-  const avatar = document.createElement("div");
-  avatar.className = "home-review-avatar";
-  avatar.textContent = review.name.trim()[0].toUpperCase();
+    const top = document.createElement("div");
+    top.className = "home-review-top";
 
-  const details = document.createElement("div");
-  details.className = "home-review-details";
+    const avatar = document.createElement("div");
+    avatar.className = "home-review-avatar";
+    avatar.textContent = (review.name || "T").trim()[0].toUpperCase();
 
-  const name = document.createElement("h3");
-  name.className = "home-review-name";
-  name.textContent = review.name;
+    const details = document.createElement("div");
+    details.className = "home-review-details";
 
-  const trip = document.createElement("span");
-  trip.className = "home-review-trip";
-  trip.textContent = review.tripName;
+    const name = document.createElement("h3");
+    name.className = "home-review-name";
+    name.textContent = review.name || "Traveller";
 
-  details.append(name, trip);
+    const trip = document.createElement("span");
+    trip.className = "home-review-trip";
+    trip.textContent = review.tripName || "BN_Footprints Trip";
 
-  const stars = document.createElement("div");
-  stars.className = "home-review-stars";
-  stars.textContent = "★".repeat(rating) + "☆".repeat(5 - rating);
+    details.append(name, trip);
 
-  top.append(avatar, details, stars);
+    const stars = document.createElement("div");
+    stars.className = "home-review-stars";
+    stars.textContent = "★".repeat(rating) + "☆".repeat(5 - rating);
 
-  const quote = document.createElement("div");
-  quote.className = "home-review-quote";
-  quote.textContent = "“";
+    top.append(avatar, details, stars);
 
-  const message = document.createElement("p");
-  message.className = "home-review-message";
-  message.textContent = review.review;
+    const quote = document.createElement("div");
+    quote.className = "home-review-quote";
+    quote.textContent = "“";
 
-  const bottom = document.createElement("div");
-  bottom.className = "home-review-bottom";
+    const message = document.createElement("p");
+    message.className = "home-review-message";
+    message.textContent = review.review || "";
 
-  const verified = document.createElement("span");
-  verified.className = "home-review-verified";
-  verified.textContent = "✦ BN_FOOTPRINTS Traveller";
+    const bottom = document.createElement("div");
+    bottom.className = "home-review-bottom";
 
-  const count = document.createElement("span");
-  count.className = "home-review-count";
-  count.textContent = `${currentIndex + 1} / ${reviews.length}`;
+    const verified = document.createElement("span");
+    verified.className = "home-review-verified";
+    verified.textContent = "✦ BN_FOOTPRINTS Traveller";
 
-  bottom.append(verified, count);
-  card.append(top, quote, message, bottom);
+    const count = document.createElement("span");
+    count.className = "home-review-count";
+    count.textContent = `${index + 1} / ${reviews.length}`;
+
+    bottom.append(verified, count);
+    card.append(top, quote, message, bottom);
+
+    grid.append(card);
+  }
 
   const controls = document.createElement("div");
   controls.className = "home-review-controls";
-
-  const dots = document.createElement("div");
-  dots.className = "home-review-dots";
-
-  reviews.forEach((_, index) => {
-    const dot = document.createElement("button");
-    dot.type = "button";
-
-    dot.className = index === currentIndex
-      ? "home-review-dot active"
-      : "home-review-dot";
-
-    dot.setAttribute("aria-label", `Show review ${index + 1}`);
-
-    dot.addEventListener("click", () => {
-      currentIndex = index;
-      renderReview();
-    });
-
-    dots.append(dot);
-  });
 
   const arrows = document.createElement("div");
   arrows.className = "home-review-arrows";
@@ -130,7 +122,7 @@ function renderReview() {
   const previous = document.createElement("button");
   previous.type = "button";
   previous.textContent = "‹";
-  previous.setAttribute("aria-label", "Previous review");
+  previous.setAttribute("aria-label", "Previous reviews");
 
   previous.addEventListener("click", () => {
     currentIndex = (currentIndex - 1 + reviews.length) % reviews.length;
@@ -140,7 +132,7 @@ function renderReview() {
   const next = document.createElement("button");
   next.type = "button";
   next.textContent = "›";
-  next.setAttribute("aria-label", "Next review");
+  next.setAttribute("aria-label", "Next reviews");
 
   next.addEventListener("click", () => {
     currentIndex = (currentIndex + 1) % reviews.length;
@@ -148,59 +140,7 @@ function renderReview() {
   });
 
   arrows.append(previous, next);
-  controls.append(dots, arrows);
+  controls.append(arrows);
 
-  reviewsBox.replaceChildren(card, controls);
+  reviewsBox.replaceChildren(grid, controls);
 }
-
-
-// FIRESTORE REAL-TIME LISTENER
-
-const reviewsRef = query(
-  collection(db, "reviews"),
-  where("status", "==", "approved")
-);
-
-onSnapshot(reviewsRef, (snapshot) => {
-
-  reviews = snapshot.docs.map(doc => doc.data());
-
-  const total = reviews.length;
-
-  const ratingTotal = reviews.reduce(
-    (sum, review) => sum + Number(review.rating || 0),
-    0
-  );
-
-  const average = total
-    ? (ratingTotal / total).toFixed(1)
-    : "--";
-
-  if (averageElement) {
-    averageElement.textContent =
-      average === "--" ? "--" : `${average} ⭐`;
-  }
-
-  if (totalElement) {
-    totalElement.textContent = total;
-  }
-
-  currentIndex = 0;
-  renderReview();
-
-  if (!autoSlideTimer) {
-    autoSlideTimer = setInterval(() => {
-      if (reviews.length > 1) {
-        currentIndex = (currentIndex + 1) % reviews.length;
-        renderReview();
-      }
-    }, 6000);
-  }
-
-}, (error) => {
-  console.error("Homepage reviews error:", error);
-
-  if (reviewsBox) {
-    reviewsBox.textContent = "Unable to load reviews.";
-  }
-});
