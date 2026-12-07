@@ -7097,4 +7097,34 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
     display: block;
     margin-right: 12px;
 }
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.brand-text b {
+    font-size: 20px;
+    color: #102f24;
+}
+
+.brand-text small {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #777;
+}
 
