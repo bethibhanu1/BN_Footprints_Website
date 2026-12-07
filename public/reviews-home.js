@@ -47,7 +47,7 @@ function renderReview() {
 
   // Mobile: 2 reviews | Desktop: 3 reviews
  const isMobile = window.matchMedia("(max-width: 600px)").matches;
-const visibleCount = isMobile ? 3 : 4;
+const visibleCount = isMobile ? 1 : 4;
 
   currentIndex = currentIndex % reviews.length;
 
@@ -141,7 +141,7 @@ const visibleCount = isMobile ? 3 : 4;
 
   arrows.append(previous, next);
   controls.append(arrows);
-  
+
 console.log("Reviews loaded:", reviews.length);
 console.log("Cards created:", grid.children.length);
 console.log("Grid columns:", getComputedStyle(grid).gridTemplateColumns);
