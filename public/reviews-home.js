@@ -141,6 +141,9 @@ const visibleCount = isMobile ? 3 : 4;
 
   arrows.append(previous, next);
   controls.append(arrows);
-
+  
+console.log("Reviews loaded:", reviews.length);
+console.log("Cards created:", grid.children.length);
+console.log("Grid columns:", getComputedStyle(grid).gridTemplateColumns);
   reviewsBox.replaceChildren(grid, controls);
 }
