@@ -7095,4 +7095,6 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
     height: 65px;
     object-fit: contain;
     display: block;
+    margin-right: 12px;
 }
+
