@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bn-footprints-website.pages.dev/sitemap.xml
+Sitemap: https://bnfootprints.in/sitemap.xml
