@@ -7919,3 +7919,24 @@ grid-template-columns: repeat(2, minmax(0, 1fr));
     margin-top: 15px !important;
   }
 }
+/* BN Footprints - Mobile Reviews Full Width */
+@media screen and (max-width: 600px) {
+    #reviewsList {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #reviewsList .home-reviews-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+        gap: 12px !important;
+    }
+
+    #reviewsList .home-review-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+    }
+}
