@@ -153,9 +153,6 @@ function renderReview() {
   reviewsBox.replaceChildren(card, controls);
 }
 
-// FIRESTORE REAL-TIME LISTENER
-const reviewsRef = collection(db, "reviews");
-
 
 // FIRESTORE REAL-TIME LISTENER
 
