@@ -2471,6 +2471,30 @@ padding: 65px 80px;
   min-height: 210px;
   display: flex;
   align-items: center;
+  .home-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.home-review-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.home-review-controls {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .home-reviews-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 }
 
 .home-review-card {
