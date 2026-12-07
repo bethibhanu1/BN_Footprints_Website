@@ -7090,4 +7090,9 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
     letter-spacing: normal !important;
     display: inline !important;
 }
-
+.brand-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
