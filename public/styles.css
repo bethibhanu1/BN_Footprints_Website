@@ -6293,7 +6293,7 @@ main .bn-stat p {
     padding: 18px;
   }
 }
-e: 12px;
+
   }
 }
 
@@ -7693,5 +7693,54 @@ body:has(.hp-container) .hp-container .hp-card-bottom {
   .home-review-verified,
   .home-review-count {
     font-size: 8px !important;
+  }
+}
+
+/* BN FOOTPRINTS - FINAL REVIEW LAYOUT */
+
+.home-reviews-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+
+.home-review-card {
+  min-width: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 600px) {
+  .home-reviews-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .home-review-card {
+    padding: 9px !important;
+    min-height: 200px !important;
+    height: auto !important;
+  }
+
+  .home-review-name {
+    font-size: 11px !important;
+    overflow-wrap: anywhere;
+  }
+
+  .home-review-message {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .home-review-trip,
+  .home-review-verified,
+  .home-review-count {
+    font-size: 9px !important;
+  }
+
+  .home-review-stars {
+    font-size: 11px !important;
   }
 }
