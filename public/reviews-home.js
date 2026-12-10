@@ -147,3 +147,25 @@ console.log("Cards created:", grid.children.length);
 console.log("Grid columns:", getComputedStyle(grid).gridTemplateColumns);
   reviewsBox.replaceChildren(grid, controls);
 }
+const reviewsQuery = query(
+  collection(db, "reviews"),
+  where("status", "==", "approved")
+);
+
+onSnapshot(
+  reviewsQuery,
+  (snapshot) => {
+    reviews = snapshot.docs.map((doc) => ({
+      id: doc.id,
+      ...doc.data()
+    }));
+
+    updateStatistics();
+    renderReview();
+
+    console.log("Approved reviews loaded:", reviews.length);
+  },
+  (error) => {
+    console.error("Error loading reviews:", error);
+  }
+);
