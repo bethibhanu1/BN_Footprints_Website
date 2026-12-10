@@ -8009,3 +8009,21 @@ grid-template-columns: repeat(2, minmax(0, 1fr));
     padding: 22px;
   }
 }
+/* Mobile reviews layout fix */
+@media screen and (max-width: 600px) {
+  #reviewsList > .home-reviews-grid {
+    grid-template-columns: 1fr !important;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #reviewsList .home-review-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #reviewsList .home-review-message {
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+}
