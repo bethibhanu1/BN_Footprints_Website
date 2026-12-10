@@ -17,12 +17,19 @@ let currentIndex = 0;
 let autoSlideTimer = null;
 
 function updateStatistics() {
-  const totalRating = reviews.reduce(
-    (sum, review) => sum + Number(review.rating), 0
-  );
+  const validRatings = reviews
+    .map(review => Number(review.rating))
+    .filter(rating =>
+      Number.isFinite(rating) &&
+      rating >= 1 &&
+      rating <= 5
+    );
 
-  const average = reviews.length
-    ? (totalRating / reviews.length).toFixed(1)
+  const average = validRatings.length
+    ? (
+        validRatings.reduce((sum, rating) => sum + rating, 0) /
+        validRatings.length
+      ).toFixed(1)
     : "--";
 
   if (averageElement) {
