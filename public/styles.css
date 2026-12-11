@@ -8275,25 +8275,25 @@
     white-space: normal !important;
   }
 }
-/* DESKTOP: ONLY ONE ROW OF 2 REVIEW CARDS */
-@media screen and (min-width: 769px) {
+/* FINAL OVERRIDE - DESKTOP TWO CARDS, ONE ROW */
+@media (min-width: 769px) {
   #reviewsList {
-    display: grid !important;
-    grid-auto-flow: column !important;
-    grid-template-columns: none !important;
-    grid-template-rows: 1fr !important;
-    grid-auto-columns: calc(50% - 10px) !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
     gap: 20px !important;
+    height: 380px !important;
     overflow-x: auto !important;
     overflow-y: hidden !important;
     width: 100% !important;
-    height: 380px !important;
-    scroll-behavior: smooth !important;
   }
 
-  #reviewsList .home-review-card {
-    width: 100% !important;
-    min-width: 0 !important;
+  #reviewsList > .home-review-card {
+    flex: 0 0 calc(50% - 10px) !important;
+    width: calc(50% - 10px) !important;
+    min-width: calc(50% - 10px) !important;
+    max-width: calc(50% - 10px) !important;
     height: 360px !important;
     max-height: 360px !important;
     box-sizing: border-box !important;
