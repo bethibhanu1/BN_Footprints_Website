@@ -9008,4 +9008,46 @@
     padding-top: 8px !important;
   }
 }
+@media (max-width: 600px) {
 
+  #reviewsList .home-review-top {
+    display: grid !important;
+    grid-template-columns: 42px minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  #reviewsList .home-review-avatar {
+    position: relative !important;
+    inset: auto !important;
+    display: grid !important;
+    place-items: center !important;
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    min-height: 42px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 50% !important;
+    line-height: 1 !important;
+    text-align: center !important;
+    text-indent: 0 !important;
+    transform: none !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  #reviewsList .home-review-details {
+    min-width: 0 !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  #reviewsList .home-review-name,
+  #reviewsList .home-review-trip {
+    margin: 0 !important;
+    text-align: left !important;
+  }
+
+}
