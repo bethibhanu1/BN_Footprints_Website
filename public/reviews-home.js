@@ -102,7 +102,7 @@ function renderReview() {
 
   const visibleCount = mobile
     ? reviews.length
-    : Math.min(4, reviews.length);
+    : Math.min(2, reviews.length);
 
   currentIndex = currentIndex % reviews.length;
 
@@ -278,7 +278,7 @@ autoSlideTimer = setInterval(() => {
       scrollMobileReview(1);
     }
   } else {
-    if (reviews.length > 4) {
+    if (reviews.length > 2) {
       moveReviews(1);
     }
   }
