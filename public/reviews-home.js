@@ -14,8 +14,8 @@ const totalElement = document.getElementById("totalReviews");
 
 let reviews = [];
 let currentIndex = 0;
+let mobileSlideIndex = 0;
 let autoSlideTimer = null;
-let touchStartX = 0;
 
 function isMobile() {
   return window.matchMedia("(max-width: 600px)").matches;
@@ -25,6 +25,7 @@ function getVisibleCount() {
   return isMobile() ? 1 : 2;
 }
 
+// Update average rating and total reviews
 function updateStatistics() {
   const validRatings = reviews
     .map(review => Number(review.rating))
@@ -51,6 +52,7 @@ function updateStatistics() {
   }
 }
 
+// Desktop previous/next navigation
 function moveReviews(direction) {
   if (!reviews.length) return;
 
@@ -63,6 +65,30 @@ function moveReviews(direction) {
   renderReview();
 }
 
+// Mobile navigation
+function scrollMobileReview(direction) {
+  if (!reviews.length) return;
+
+  const grid = reviewsBox.querySelector(".home-reviews-grid");
+  const card = grid?.querySelector(".home-review-card");
+
+  if (!grid || !card) return;
+
+  mobileSlideIndex =
+    (mobileSlideIndex + direction + reviews.length) %
+    reviews.length;
+
+  const gap = parseFloat(
+    getComputedStyle(grid).columnGap
+  ) || 0;
+
+  grid.scrollTo({
+    left: mobileSlideIndex * (card.offsetWidth + gap),
+    behavior: "smooth"
+  });
+}
+
+// Create review cards
 function renderReview() {
   if (!reviewsBox) return;
 
@@ -72,20 +98,22 @@ function renderReview() {
     return;
   }
 
-  const visibleCount = getVisibleCount();
+  const mobile = isMobile();
+
+  const visibleCount = mobile
+    ? reviews.length
+    : Math.min(2, reviews.length);
 
   currentIndex = currentIndex % reviews.length;
 
   const grid = document.createElement("div");
   grid.className = "home-reviews-grid";
 
-  // Mobile: one card | Desktop: two cards
-  for (
-    let i = 0;
-    i < Math.min(visibleCount, reviews.length);
-    i++
-  ) {
-    const index = (currentIndex + i) % reviews.length;
+  for (let i = 0; i < visibleCount; i++) {
+    const index = mobile
+      ? i
+      : (currentIndex + i) % reviews.length;
+
     const review = reviews[index];
 
     const rating = Math.max(
@@ -131,6 +159,7 @@ function renderReview() {
 
     const message = document.createElement("p");
     message.className = "home-review-message";
+
     message.textContent =
       review.review ||
       review.message ||
@@ -146,33 +175,16 @@ function renderReview() {
 
     const count = document.createElement("span");
     count.className = "home-review-count";
-    count.textContent = `${index + 1} / ${reviews.length}`;
+    count.textContent =
+      `${index + 1} / ${reviews.length}`;
 
     bottom.append(verified, count);
+
     card.append(top, quote, message, bottom);
     grid.append(card);
   }
 
-  // Horizontal swipe support on mobile
-  grid.style.touchAction = "pan-y";
-
-  grid.addEventListener("touchstart", (event) => {
-    touchStartX = event.changedTouches[0].screenX;
-  }, { passive: true });
-
-  grid.addEventListener("touchend", (event) => {
-    const touchEndX = event.changedTouches[0].screenX;
-    const difference = touchStartX - touchEndX;
-
-    if (Math.abs(difference) < 50) return;
-
-    if (difference > 0) {
-      moveReviews(1); // Swipe left: next review
-    } else {
-      moveReviews(-1); // Swipe right: previous review
-    }
-  }, { passive: true });
-
+  // Previous and next buttons
   const controls = document.createElement("div");
   controls.className = "home-review-controls";
 
@@ -185,7 +197,11 @@ function renderReview() {
   previous.setAttribute("aria-label", "Previous review");
 
   previous.addEventListener("click", () => {
-    moveReviews(-1);
+    if (isMobile()) {
+      scrollMobileReview(-1);
+    } else {
+      moveReviews(-1);
+    }
   });
 
   const next = document.createElement("button");
@@ -194,13 +210,23 @@ function renderReview() {
   next.setAttribute("aria-label", "Next review");
 
   next.addEventListener("click", () => {
-    moveReviews(1);
+    if (isMobile()) {
+      scrollMobileReview(1);
+    } else {
+      moveReviews(1);
+    }
   });
 
   arrows.append(previous, next);
   controls.append(arrows);
 
   reviewsBox.replaceChildren(grid, controls);
+
+  // Start mobile carousel from first review
+  if (mobile) {
+    mobileSlideIndex = 0;
+    grid.scrollLeft = 0;
+  }
 }
 
 // Load only approved reviews
@@ -218,6 +244,7 @@ onSnapshot(
     }));
 
     currentIndex = 0;
+    mobileSlideIndex = 0;
 
     updateStatistics();
     renderReview();
@@ -234,16 +261,25 @@ const mobileQuery = window.matchMedia("(max-width: 600px)");
 
 mobileQuery.addEventListener("change", () => {
   currentIndex = 0;
+  mobileSlideIndex = 0;
   renderReview();
 });
 
-// Desktop auto-slide
+// Automatic slide on mobile and desktop
 if (autoSlideTimer) {
   clearInterval(autoSlideTimer);
 }
 
 autoSlideTimer = setInterval(() => {
- if (reviews.length <= getVisibleCount()) return;
+  if (!reviews.length) return;
 
-  moveReviews(1);
+  if (isMobile()) {
+    if (reviews.length > 1) {
+      scrollMobileReview(1);
+    }
+  } else {
+    if (reviews.length > 2) {
+      moveReviews(1);
+    }
+  }
 }, 3500);
