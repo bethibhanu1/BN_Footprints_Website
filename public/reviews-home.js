@@ -52,9 +52,9 @@ function renderReview() {
     return;
   }
 
-  // Mobile: 2 reviews | Desktop: 3 reviews
+  // Mobile: 1 review | Desktop: 2 reviews
  const isMobile = window.matchMedia("(max-width: 600px)").matches;
-const visibleCount = isMobile ? 1 : 4;
+const visibleCount = isMobile ? 1 : 2;
 
   currentIndex = currentIndex % reviews.length;
 
@@ -132,7 +132,7 @@ const visibleCount = isMobile ? 1 : 4;
   previous.setAttribute("aria-label", "Previous reviews");
 
   previous.addEventListener("click", () => {
-    currentIndex = (currentIndex - 1 + reviews.length) % reviews.length;
+   currentIndex = (currentIndex + 2) % reviews.length;
     renderReview();
   });
 
@@ -142,7 +142,7 @@ const visibleCount = isMobile ? 1 : 4;
   next.setAttribute("aria-label", "Next reviews");
 
   next.addEventListener("click", () => {
-    currentIndex = (currentIndex + 1) % reviews.length;
+   currentIndex = (currentIndex + 2) % reviews.length;
     renderReview();
   });
 
@@ -176,27 +176,13 @@ onSnapshot(
     console.error("Error loading reviews:", error);
   }
 );
-
-/* DESKTOP: AUTO SLIDE 3 REVIEWS AT A TIME */
-if (window.reviewAutoSlider) {
-  clearInterval(window.reviewAutoSlider);
+if (autoSlideTimer) {
+  clearInterval(autoSlideTimer);
 }
 
-window.reviewAutoSlider = setInterval(() => {
-  if (window.innerWidth < 769) return;
+autoSlideTimer = setInterval(() => {
+  if (window.innerWidth < 769 || reviews.length <= 2) return;
 
-  const list = document.querySelector("#reviewsList");
-  if (!list) return;
-
-  const cards = list.querySelectorAll(".home-review-card");
-  if (cards.length <= 3) return;
-
-  const next = list.scrollLeft + list.clientWidth;
-
-  if (next >= list.scrollWidth - 5) {
-    list.scrollTo({ left: 0, behavior: "smooth" });
-  } else {
-    list.scrollTo({ left: next, behavior: "smooth" });
-  }
+  currentIndex = (currentIndex + 2) % reviews.length;
+  renderReview();
 }, 3500);
-
