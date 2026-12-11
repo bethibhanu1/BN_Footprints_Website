@@ -8043,3 +8043,90 @@ grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 100% !important;
   }
 }
+
+/* BN_FOOTPRINTS - FINAL DESKTOP & MOBILE REVIEWS FIX */
+
+/* Main layout */
+.bn-review-layout {
+  display: grid !important;
+  grid-template-columns: minmax(300px, 0.9fr) minmax(0, 1.5fr) !important;
+  gap: 28px !important;
+  align-items: start !important;
+  width: 100% !important;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Form and reviews section */
+.review-form,
+.reviews-display {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Reviews grid - desktop */
+#reviewsList {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 18px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Individual review cards */
+#reviewsList .home-review-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  overflow-wrap: anywhere;
+}
+
+/* Tablet and mobile */
+@media screen and (max-width: 768px) {
+  .bn-review-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+    width: 100% !important;
+  }
+
+  .review-form,
+  .reviews-display {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  #reviewsList {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px !important;
+    width: 100% !important;
+  }
+
+  #reviewsList .home-review-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 480px) {
+  .bn-review-layout {
+    gap: 18px !important;
+  }
+
+  .review-form,
+  .reviews-display {
+    padding: 16px !important;
+  }
+
+  #reviewsList {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
