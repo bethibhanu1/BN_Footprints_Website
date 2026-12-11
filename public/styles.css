@@ -8110,4 +8110,27 @@
     padding: 18px !important;
   }
 }
+/* FINAL FIX - ACTUAL REVIEWS GRID */
+
+#reviewsList > .home-reviews-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 18px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+#reviewsList > .home-reviews-grid > .home-review-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  overflow-wrap: anywhere !important;
+}
+
+@media screen and (max-width: 768px) {
+  #reviewsList > .home-reviews-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
   
