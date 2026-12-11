@@ -8133,4 +8133,29 @@
     grid-template-columns: 1fr !important;
   }
 }
+/* AUTO-SLIDING REVIEWS */
+#reviewsList {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 16px !important;
+  width: 100% !important;
+  scrollbar-width: none;
+}
+
+#reviewsList::-webkit-scrollbar {
+  display: none;
+}
+
+#reviewsList .home-review-card {
+  flex: 0 0 100% !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  scroll-snap-align: start;
+  box-sizing: border-box !important;
+}
+
   

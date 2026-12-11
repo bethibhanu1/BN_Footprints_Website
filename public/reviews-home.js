@@ -176,3 +176,23 @@ onSnapshot(
     console.error("Error loading reviews:", error);
   }
 );
+
+/* AUTOMATIC REVIEW SLIDER */
+setInterval(() => {
+  const list = document.querySelector("#reviewsList");
+  if (!list) return;
+
+  const cards = list.querySelectorAll(".home-review-card");
+  if (cards.length < 2) return;
+
+  const nextPosition = list.scrollLeft + list.clientWidth;
+
+  if (nextPosition >= list.scrollWidth - 5) {
+    list.scrollTo({ left: 0, behavior: "smooth" });
+  } else {
+    list.scrollTo({
+      left: nextPosition,
+      behavior: "smooth"
+    });
+  }
+}, 3500);
