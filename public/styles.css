@@ -8443,3 +8443,52 @@
     font-size: 14px;
   }
 }
+.home-review-card {
+  height: auto !important;
+  min-height: 230px;
+  overflow: visible !important;
+}
+
+.home-review-message {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  color: #444 !important;
+  line-height: 1.7;
+  white-space: normal;
+}
+.review-message {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  color: #444 !important;
+  font-size: 15px;
+  line-height: 1.7;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  margin-top: 15px;
+}
+
+.review-card {
+  height: auto;
+  min-height: 230px;
+  overflow: visible;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+@media (max-width: 600px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}

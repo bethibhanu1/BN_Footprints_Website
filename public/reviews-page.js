@@ -41,7 +41,9 @@ function renderReviews() {
     const photoURL = escapeHTML(review.photoURL || "");
     const name = escapeHTML(review.name || "Traveller");
     const trip = escapeHTML(review.tripName || "BN_Footprints Trip");
-    const message = escapeHTML(review.review || "");
+    const message = escapeHTML(
+  review.review || review.message || review.comment || review.description || ""
+);
     const rating = Math.max(1, Math.min(5, Number(review.rating) || 0));
 
 const avatarHTML = photoURL

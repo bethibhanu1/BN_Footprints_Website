@@ -101,8 +101,8 @@ const visibleCount = isMobile ? 1 : 2;
 
     const message = document.createElement("p");
     message.className = "home-review-message";
-    message.textContent = review.review || "";
-
+    message.textContent =
+  review.review || review.message || review.comment || "Review text not available";
     const bottom = document.createElement("div");
     bottom.className = "home-review-bottom";
 
@@ -131,10 +131,11 @@ const visibleCount = isMobile ? 1 : 2;
   previous.textContent = "‹";
   previous.setAttribute("aria-label", "Previous reviews");
 
+  
   previous.addEventListener("click", () => {
-   currentIndex = (currentIndex + 2) % reviews.length;
-    renderReview();
-  });
+  currentIndex = (currentIndex - 2 + reviews.length) % reviews.length;
+  renderReview();
+});
 
   const next = document.createElement("button");
   next.type = "button";
