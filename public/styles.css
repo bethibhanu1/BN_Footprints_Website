@@ -9051,3 +9051,88 @@
   }
 
 }
+
+@media (max-width: 600px) {
+
+  #reviewsList .home-review-card {
+    height: 230px !important;
+    min-height: 230px !important;
+    max-height: 230px !important;
+    padding: 14px !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  #reviewsList .home-review-top {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  #reviewsList .home-review-avatar {
+    position: static !important;
+    flex: 0 0 38px !important;
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 50% !important;
+    line-height: 1 !important;
+    transform: none !important;
+    box-sizing: border-box !important;
+  }
+
+  #reviewsList .home-review-details {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 1 150px !important;
+    width: auto !important;
+    min-width: 150px !important;
+    max-width: calc(100% - 50px) !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList .home-review-name {
+    display: block !important;
+    width: 100% !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    font-size: 15px !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+  }
+
+  #reviewsList .home-review-trip {
+    display: block !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    font-size: 11px !important;
+    margin: 2px 0 0 !important;
+  }
+
+  #reviewsList .home-review-stars {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    margin: 5px 0 !important;
+    font-size: 14px !important;
+  }
+
+  #reviewsList .home-review-message {
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical !important;
+    -webkit-line-clamp: 3 !important;
+    overflow: hidden !important;
+  }
+}
+
