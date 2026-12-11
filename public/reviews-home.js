@@ -15,6 +15,15 @@ const totalElement = document.getElementById("totalReviews");
 let reviews = [];
 let currentIndex = 0;
 let autoSlideTimer = null;
+let touchStartX = 0;
+
+function isMobile() {
+  return window.matchMedia("(max-width: 600px)").matches;
+}
+
+function getVisibleCount() {
+  return isMobile() ? 1 : 2;
+}
 
 function updateStatistics() {
   const validRatings = reviews
@@ -42,6 +51,17 @@ function updateStatistics() {
   }
 }
 
+function moveReviews(direction) {
+  if (!reviews.length) return;
+
+  const step = getVisibleCount();
+
+  currentIndex =
+    (currentIndex + direction * step + reviews.length) %
+    reviews.length;
+
+  renderReview();
+}
 
 function renderReview() {
   if (!reviewsBox) return;
@@ -52,19 +72,26 @@ function renderReview() {
     return;
   }
 
-  // Mobile: 1 review | Desktop: 2 reviews
- const isMobile = window.matchMedia("(max-width: 600px)").matches;
-const visibleCount = isMobile ? 1 : 2;
+  const visibleCount = getVisibleCount();
 
   currentIndex = currentIndex % reviews.length;
 
   const grid = document.createElement("div");
   grid.className = "home-reviews-grid";
 
-  for (let i = 0; i < Math.min(visibleCount, reviews.length); i++) {
+  // Mobile: one card | Desktop: two cards
+  for (
+    let i = 0;
+    i < Math.min(visibleCount, reviews.length);
+    i++
+  ) {
     const index = (currentIndex + i) % reviews.length;
     const review = reviews[index];
-    const rating = Math.max(0, Math.min(5, Number(review.rating) || 0));
+
+    const rating = Math.max(
+      0,
+      Math.min(5, Number(review.rating) || 0)
+    );
 
     const card = document.createElement("article");
     card.className = "home-review-card";
@@ -74,7 +101,8 @@ const visibleCount = isMobile ? 1 : 2;
 
     const avatar = document.createElement("div");
     avatar.className = "home-review-avatar";
-    avatar.textContent = (review.name || "T").trim()[0].toUpperCase();
+    avatar.textContent =
+      (review.name || "T").trim()[0].toUpperCase();
 
     const details = document.createElement("div");
     details.className = "home-review-details";
@@ -85,13 +113,15 @@ const visibleCount = isMobile ? 1 : 2;
 
     const trip = document.createElement("span");
     trip.className = "home-review-trip";
-    trip.textContent = review.tripName || "BN_Footprints Trip";
+    trip.textContent =
+      review.tripName || "BN_Footprints Trip";
 
     details.append(name, trip);
 
     const stars = document.createElement("div");
     stars.className = "home-review-stars";
-    stars.textContent = "★".repeat(rating) + "☆".repeat(5 - rating);
+    stars.textContent =
+      "★".repeat(rating) + "☆".repeat(5 - rating);
 
     top.append(avatar, details, stars);
 
@@ -102,7 +132,11 @@ const visibleCount = isMobile ? 1 : 2;
     const message = document.createElement("p");
     message.className = "home-review-message";
     message.textContent =
-  review.review || review.message || review.comment || "Review text not available";
+      review.review ||
+      review.message ||
+      review.comment ||
+      "Review text not available";
+
     const bottom = document.createElement("div");
     bottom.className = "home-review-bottom";
 
@@ -116,9 +150,28 @@ const visibleCount = isMobile ? 1 : 2;
 
     bottom.append(verified, count);
     card.append(top, quote, message, bottom);
-
     grid.append(card);
   }
+
+  // Horizontal swipe support on mobile
+  grid.style.touchAction = "pan-y";
+
+  grid.addEventListener("touchstart", (event) => {
+    touchStartX = event.changedTouches[0].screenX;
+  }, { passive: true });
+
+  grid.addEventListener("touchend", (event) => {
+    const touchEndX = event.changedTouches[0].screenX;
+    const difference = touchStartX - touchEndX;
+
+    if (Math.abs(difference) < 50) return;
+
+    if (difference > 0) {
+      moveReviews(1); // Swipe left: next review
+    } else {
+      moveReviews(-1); // Swipe right: previous review
+    }
+  }, { passive: true });
 
   const controls = document.createElement("div");
   controls.className = "home-review-controls";
@@ -129,32 +182,28 @@ const visibleCount = isMobile ? 1 : 2;
   const previous = document.createElement("button");
   previous.type = "button";
   previous.textContent = "‹";
-  previous.setAttribute("aria-label", "Previous reviews");
+  previous.setAttribute("aria-label", "Previous review");
 
-  
   previous.addEventListener("click", () => {
-  currentIndex = (currentIndex - 2 + reviews.length) % reviews.length;
-  renderReview();
-});
+    moveReviews(-1);
+  });
 
   const next = document.createElement("button");
   next.type = "button";
   next.textContent = "›";
-  next.setAttribute("aria-label", "Next reviews");
+  next.setAttribute("aria-label", "Next review");
 
   next.addEventListener("click", () => {
-   currentIndex = (currentIndex + 2) % reviews.length;
-    renderReview();
+    moveReviews(1);
   });
 
   arrows.append(previous, next);
   controls.append(arrows);
 
-console.log("Reviews loaded:", reviews.length);
-console.log("Cards created:", grid.children.length);
-console.log("Grid columns:", getComputedStyle(grid).gridTemplateColumns);
   reviewsBox.replaceChildren(grid, controls);
 }
+
+// Load only approved reviews
 const reviewsQuery = query(
   collection(db, "reviews"),
   where("status", "==", "approved")
@@ -163,10 +212,12 @@ const reviewsQuery = query(
 onSnapshot(
   reviewsQuery,
   (snapshot) => {
-    reviews = snapshot.docs.map((doc) => ({
+    reviews = snapshot.docs.map(doc => ({
       id: doc.id,
       ...doc.data()
     }));
+
+    currentIndex = 0;
 
     updateStatistics();
     renderReview();
@@ -177,6 +228,16 @@ onSnapshot(
     console.error("Error loading reviews:", error);
   }
 );
+
+// Re-render when switching between mobile and desktop
+const mobileQuery = window.matchMedia("(max-width: 600px)");
+
+mobileQuery.addEventListener("change", () => {
+  currentIndex = 0;
+  renderReview();
+});
+
+// Desktop auto-slide
 if (autoSlideTimer) {
   clearInterval(autoSlideTimer);
 }
@@ -184,6 +245,5 @@ if (autoSlideTimer) {
 autoSlideTimer = setInterval(() => {
   if (window.innerWidth < 769 || reviews.length <= 2) return;
 
-  currentIndex = (currentIndex + 2) % reviews.length;
-  renderReview();
+  moveReviews(1);
 }, 3500);
