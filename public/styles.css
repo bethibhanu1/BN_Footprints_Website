@@ -8657,3 +8657,30 @@
     overflow-wrap: anywhere !important;
   }
 }
+
+/* BN FOOTPRINTS - RESTORE MOBILE VERTICAL SCROLL */
+
+@media (max-width: 768px) {
+  html {
+    height: auto !important;
+    min-height: 100% !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    height: auto !important;
+    min-height: 100vh !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    position: relative !important;
+    touch-action: pan-y !important;
+  }
+
+  main {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+}
