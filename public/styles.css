@@ -8928,3 +8928,24 @@
     line-height: 1.55 !important;
   }
 }
+/* Mobile review card height fix */
+@media (max-width: 600px) {
+
+  #reviewsList .home-review-card {
+    height: 300px !important;
+    min-height: 300px !important;
+    max-height: 300px !important;
+    padding: 16px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  #reviewsList .home-review-message {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical !important;
+    -webkit-line-clamp: 5 !important;
+    overflow: hidden !important;
+  }
+}
