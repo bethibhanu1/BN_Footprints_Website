@@ -8158,4 +8158,44 @@
   box-sizing: border-box !important;
 }
 
+/* BN FOOTPRINTS - FINAL DESKTOP REVIEW CARD FIX */
+@media screen and (min-width: 769px) {
+
+  .bn-review-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.5fr) !important;
+    gap: 28px !important;
+    align-items: start !important;
+  }
+
+  .bn-review-layout .reviews-display {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  #reviewsList {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+    width: 100% !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList .home-review-card {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    flex: initial !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  #reviewsList .home-review-card * {
+    word-break: normal !important;
+    overflow-wrap: anywhere !important;
+    white-space: normal !important;
+  }
+}
+
   
