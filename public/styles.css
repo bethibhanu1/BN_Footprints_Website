@@ -9136,3 +9136,56 @@
   }
 }
 
+/* BN FOOTPRINTS - FINAL DESKTOP REVIEW LAYOUT */
+
+@media (min-width: 601px) {
+
+  #reviewsList > .home-reviews-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    align-items: stretch !important;
+    width: 100% !important;
+  }
+
+  #reviewsList .home-review-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 26px !important;
+  }
+
+  #reviewsList .home-review-top {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 12px !important;
+    width: 100% !important;
+  }
+
+  #reviewsList .home-review-avatar {
+    flex: 0 0 48px !important;
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  #reviewsList .home-review-details {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  #reviewsList .home-review-name {
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+
+  #reviewsList .home-review-message {
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical !important;
+    -webkit-line-clamp: 5 !important;
+    overflow: hidden !important;
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+}
+
