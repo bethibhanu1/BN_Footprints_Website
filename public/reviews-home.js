@@ -243,7 +243,7 @@ if (autoSlideTimer) {
 }
 
 autoSlideTimer = setInterval(() => {
-  if (window.innerWidth < 769 || reviews.length <= 2) return;
+ if (reviews.length <= getVisibleCount()) return;
 
   moveReviews(1);
 }, 3500);
