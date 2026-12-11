@@ -8197,5 +8197,35 @@
     white-space: normal !important;
   }
 }
+/* FINAL DESKTOP REVIEW SLIDER FIX */
+@media screen and (min-width: 769px) {
 
+  #reviewsList {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 20px !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scroll-behavior: smooth;
+  }
+
+  #reviewsList .home-review-card {
+    flex: 0 0 calc((100% - 40px) / 3) !important;
+    width: calc((100% - 40px) / 3) !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+    writing-mode: horizontal-tb !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+  }
+
+  #reviewsList .home-review-card * {
+    writing-mode: horizontal-tb !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+}
   
