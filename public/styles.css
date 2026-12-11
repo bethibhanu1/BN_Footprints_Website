@@ -8618,3 +8618,43 @@
     line-clamp: unset !important;
   }
 }
+/* BN FOOTPRINTS - REVIEW CARD TEXT NOT CUTTING */
+@media screen and (min-width: 769px) {
+
+  .reviews-display {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList > .home-reviews-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    align-items: stretch !important;
+  }
+
+  #reviewsList .home-review-card {
+    height: auto !important;
+    min-height: 450px !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  #reviewsList .home-review-message {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+}
