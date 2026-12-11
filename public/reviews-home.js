@@ -177,22 +177,26 @@ onSnapshot(
   }
 );
 
-/* AUTOMATIC REVIEW SLIDER */
-setInterval(() => {
+/* DESKTOP: AUTO SLIDE 3 REVIEWS AT A TIME */
+if (window.reviewAutoSlider) {
+  clearInterval(window.reviewAutoSlider);
+}
+
+window.reviewAutoSlider = setInterval(() => {
+  if (window.innerWidth < 769) return;
+
   const list = document.querySelector("#reviewsList");
   if (!list) return;
 
   const cards = list.querySelectorAll(".home-review-card");
-  if (cards.length < 2) return;
+  if (cards.length <= 3) return;
 
-  const nextPosition = list.scrollLeft + list.clientWidth;
+  const next = list.scrollLeft + list.clientWidth;
 
-  if (nextPosition >= list.scrollWidth - 5) {
+  if (next >= list.scrollWidth - 5) {
     list.scrollTo({ left: 0, behavior: "smooth" });
   } else {
-    list.scrollTo({
-      left: nextPosition,
-      behavior: "smooth"
-    });
+    list.scrollTo({ left: next, behavior: "smooth" });
   }
 }, 3500);
+
