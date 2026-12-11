@@ -8531,3 +8531,90 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* BN FOOTPRINTS - FINAL COMPLETE REVIEW DISPLAY FIX */
+
+@media screen and (min-width: 769px) {
+
+  .bn-review-layout {
+    align-items: start !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .bn-review-layout .reviews-display {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList > .home-reviews-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 18px !important;
+    height: auto !important;
+  }
+
+  #reviewsList > .home-reviews-grid > .home-review-card {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList .home-review-message {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    -webkit-line-clamp: unset !important;
+    line-clamp: unset !important;
+  }
+}
+
+/* MOBILE */
+@media screen and (max-width: 768px) {
+
+  .bn-review-layout .reviews-display {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList > .home-reviews-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+  }
+
+  #reviewsList .home-review-card {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #reviewsList .home-review-message {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    -webkit-line-clamp: unset !important;
+    line-clamp: unset !important;
+  }
+}
