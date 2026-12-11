@@ -8903,3 +8903,28 @@
   }
 }
 
+@media (max-width: 600px) {
+
+  #reviewsList .home-review-top,
+  #reviewsList .home-review-avatar,
+  #reviewsList .home-review-details,
+  #reviewsList .home-review-name,
+  #reviewsList .home-review-trip,
+  #reviewsList .home-review-stars,
+  #reviewsList .home-review-quote,
+  #reviewsList .home-review-message {
+    display: revert !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #4b5563 !important;
+  }
+
+  #reviewsList .home-review-name {
+    color: #102d43 !important;
+  }
+
+  #reviewsList .home-review-message {
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+  }
+}
